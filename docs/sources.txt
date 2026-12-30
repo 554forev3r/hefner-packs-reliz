@@ -1,0 +1,92 @@
+Alya — Alya_Pack_1.0.1.zip
+{
+  "pack": {
+    "pack_format": 64,
+    "description": "§f➜ Tensura-Pack §3By Shymaa",
+    "supported_formats": {
+      "min_inclusive": 30,
+      "max_inclusive": 999
+    }
+  }
+}
+
+Femme — femme-soul-v2.zip
+{
+  "pack": {
+    "description": "§dlFemme-Soule §r§7+ §f2.zip §r§d+ pink netherite",
+    "min_format": [75, 0],
+    "max_format": [2147483647, 0]
+  }
+}
+
+
+Darkness — Darkness_.zip
+{
+  "pack": {
+    "description": "A custom Minecraft resource pack made for pvp. That gives a dark void type theme to the game.",
+    "pack_format": 84,
+    "min_format": [
+      84,
+      0
+    ],
+    "max_format": [
+      97,
+      0
+    ]
+  }
+}
+
+Blood — Blood-Netherite-Sword.zip
+{
+  "pack": {
+    "pack_format": 88,
+    "description": "Turns the Orignal Netherite Sword Blood Red - createtextures.com",
+    "min_format": [
+      88,
+      0
+    ],
+    "max_format": [
+      88,
+      0
+    ]
+  }
+}
+
+Sayaka — Sayaka Miki Sword 1.21.11.zip
+{
+    "pack": {
+        "description": [
+          "§dBy HN_niner§r"
+],
+        "min_format":75,
+        "max_format":75
+    }
+}
+
+Falchion — falchion_knife_freehand-1.0.0.zip
+{
+  "pack": {
+    "pack_format": 64,
+    "description": "Falchion Knife Freehand"
+  }
+}
+
+Carbon — Carbon PvP Pack [2.3][26.1-26.1.1].zip
+{
+  "pack": {
+    "pack_format": 84,
+    "supported_formats": [0, 84],
+    "min_format": 0,
+    "max_format": 84,
+    "description": "§6Carbon PvP Pack [2.3] \n§3By §3STM19"
+  }
+}
+
+CM — CM_Larger_Swords.zip
+{
+  "pack": {
+    "pack_format": 15,
+    "description": "Composite Material Resoucepack :Makes some handheld sword models in looks bigger."
+  }
+}
+

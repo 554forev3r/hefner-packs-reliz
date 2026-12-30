@@ -1,0 +1,4 @@
+assets/minecraft/textures/gui/sprites/hud/crosshair.png
+assets/minecraft/textures/gui/sprites/hud/crosshair_attack_indicator_background.png
+assets/minecraft/textures/gui/sprites/hud/crosshair_attack_indicator_full.png
+assets/minecraft/textures/gui/sprites/hud/crosshair_attack_indicator_progress.png

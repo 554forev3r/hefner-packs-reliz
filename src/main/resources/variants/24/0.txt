@@ -1,0 +1,10 @@
+assets/minecraft/textures/entity/equipment/humanoid/chainmail.png
+assets/minecraft/textures/entity/equipment/humanoid/gold.png
+assets/minecraft/textures/entity/equipment/humanoid/iron.png
+assets/minecraft/textures/entity/equipment/humanoid/leather.png
+assets/minecraft/textures/entity/equipment/humanoid/leather_overlay.png
+assets/minecraft/textures/entity/equipment/humanoid_leggings/chainmail.png
+assets/minecraft/textures/entity/equipment/humanoid_leggings/gold.png
+assets/minecraft/textures/entity/equipment/humanoid_leggings/iron.png
+assets/minecraft/textures/entity/equipment/humanoid_leggings/leather.png
+assets/minecraft/textures/entity/equipment/humanoid_leggings/leather_overlay.png

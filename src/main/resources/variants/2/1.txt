@@ -2,11 +2,11 @@ assets/minecraft/textures/item/mace.png
 assets/minecraft/models/item/mace.json
 assets/minecraft/textures/item/mace_glint.png
 assets/minecraft/textures/item/mace_glint.png.mcmeta
-assets/minecraft/models/item/handheld.json
-assets/minecraft/models/item/generated.json
+assets/texturemenu/models/item/internal/s2_v1/handheld.json
+assets/texturemenu/models/item/internal/s2_v1/generated.json
 assets/minecraft/items/mace.json
 assets/minecraft/models/item/mace_density.json
 assets/minecraft/textures/item/mace_density.png
-assets/minecraft/models/item/handheld_mace.json
+assets/texturemenu/models/item/internal/s2_v1/handheld_mace.json
 assets/minecraft/models/item/mace_breach.json
 assets/minecraft/textures/item/mace_breach.png

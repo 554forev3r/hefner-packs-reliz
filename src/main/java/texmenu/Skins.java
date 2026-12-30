@@ -12,21 +12,27 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.server.packs.repository.PackRepository;
 
 final class Skins {
-    static final String[] SLOTS = {"sword_d", "sword_n", "mace", "totem", "apple", "armor_d", "armor_n", "sky"};
+    static final String[] SLOTS = Catalog.SLOT_KEYS;
     private static final java.util.List<java.util.List<String>> NAMES = loadNames();
 
     private static java.util.List<java.util.List<String>> loadNames() {
         java.util.List<java.util.List<String>> list = new java.util.ArrayList<>();
-        for (int i = 0; i < 8; i++) list.add(new java.util.ArrayList<>());
+        for (int i = 0; i < SLOTS.length; i++) list.add(new java.util.ArrayList<>());
         for (String line : read("/variants/index.txt").split("\n")) {
-            String[] p = line.trim().split("\\|");
-            if (p.length == 3) list.get(Integer.parseInt(p[0])).add(p[2]);
+            String[] p = line.trim().split("\\|", 3);
+            if (p.length != 3) continue;
+            int slot = Integer.parseInt(p[0]);
+            int index = Integer.parseInt(p[1]);
+            if (slot < 0 || slot >= SLOTS.length || index != list.get(slot).size())
+                throw new IllegalStateException("Invalid variant index: " + line);
+            list.get(slot).add(p[2]);
         }
         return list;
     }
 
     private static String read(String resource) {
         try (InputStream in = Skins.class.getResourceAsStream(resource)) {
+            if (in == null) throw new java.io.IOException("Missing resource: " + resource);
             return new String(in.readAllBytes(), java.nio.charset.StandardCharsets.UTF_8);
         } catch (Exception e) {
             e.printStackTrace();
@@ -65,11 +71,12 @@ final class Skins {
     }
 
     static void choose(int slot, int skin) {
-        CHOICE.setProperty(SLOTS[slot], Integer.toString(skin));
+        if (skin >= -1 && skin < count(slot)) CHOICE.setProperty(SLOTS[slot], Integer.toString(skin));
     }
 
     static void apply(Minecraft client) {
         try {
+            Files.createDirectories(CONFIG.getParent());
             try (Writer out = Files.newBufferedWriter(CONFIG)) {
                 CHOICE.store(out, null);
             }
@@ -81,15 +88,18 @@ final class Skins {
                 }
             }
             Files.writeString(pack.resolve("pack.mcmeta"),
-                    "{\"pack\":{\"description\":\"Texture Menu\",\"min_format\":75,\"max_format\":75}}");
+                    "{\"pack\":{\"description\":\"Hefner Packs\",\"min_format\":[75,0],\"max_format\":[75,0]}}");
             for (int slot = 0; slot < SLOTS.length; slot++) {
                 int skin = chosen(slot);
                 if (skin < 0) continue;
                 String base = "/variants/" + slot + "/" + skin;
                 for (String line : read(base + ".txt").split("\n")) {
-                    Path file = pack.resolve(line.trim());
+                    if (line.isBlank()) continue;
+                    Path file = pack.resolve(line.trim()).normalize();
+                    if (!file.startsWith(pack.resolve("assets"))) throw new java.io.IOException("Invalid asset path: " + line);
                     Files.createDirectories(file.getParent());
                     try (InputStream in = Skins.class.getResourceAsStream(base + "/" + line.trim())) {
+                        if (in == null) throw new java.io.IOException("Missing asset: " + base + "/" + line.trim());
                         Files.copy(in, file, StandardCopyOption.REPLACE_EXISTING);
                     }
                 }

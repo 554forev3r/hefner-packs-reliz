@@ -1,0 +1,11 @@
+assets/minecraft/textures/block/glowstone.png
+assets/minecraft/textures/block/obsidian.png
+assets/minecraft/textures/block/respawn_anchor_bottom.png
+assets/minecraft/textures/block/respawn_anchor_side0.png
+assets/minecraft/textures/block/respawn_anchor_side1.png
+assets/minecraft/textures/block/respawn_anchor_side2.png
+assets/minecraft/textures/block/respawn_anchor_side3.png
+assets/minecraft/textures/block/respawn_anchor_side4.png
+assets/minecraft/textures/block/respawn_anchor_top.png
+assets/minecraft/textures/block/respawn_anchor_top.png.mcmeta
+assets/minecraft/textures/block/respawn_anchor_top_off.png

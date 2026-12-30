@@ -1,0 +1,8 @@
+assets/minecraft/textures/entity/equipment/horse_body/diamond.png
+assets/minecraft/textures/entity/equipment/horse_body/netherite.png
+assets/minecraft/textures/entity/equipment/nautilus_body/diamond.png
+assets/minecraft/textures/entity/equipment/nautilus_body/netherite.png
+assets/minecraft/textures/item/diamond_horse_armor.png
+assets/minecraft/textures/item/diamond_nautilus_armor.png
+assets/minecraft/textures/item/netherite_horse_armor.png
+assets/minecraft/textures/item/netherite_nautilus_armor.png

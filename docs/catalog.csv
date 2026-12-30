@@ -1,0 +1,1187 @@
+﻿Архив;Категория;Путь внутри ZIP;Байт;Статус
+Alya_Pack_1.0.1.zip;Прочее;Pack.png;22482;В запасе: нет подтверждённого независимого применения в меню
+Alya_Pack_1.0.1.zip;Луки / арбалеты / стрелы;assets/minecraft/models/item/bow.json;1290;Встроено: bows / Alya
+Alya_Pack_1.0.1.zip;Прочее;assets/minecraft/models/item/generated.json;787;Не встроено: глобальная модель изменяла бы все предметы
+Alya_Pack_1.0.1.zip;Прочее;assets/minecraft/models/item/handheld.json;756;Не встроено: глобальная модель изменяла бы все предметы
+Alya_Pack_1.0.1.zip;Щиты;assets/minecraft/models/item/shield.json;1395;Встроено: shields / Alya
+Alya_Pack_1.0.1.zip;Щиты;assets/minecraft/models/item/shield_blocking.json;950;Встроено: shields / Alya
+Alya_Pack_1.0.1.zip;Тотемы;assets/minecraft/models/item/totem_of_undying.json;861;Встроено: totem / Alya
+Alya_Pack_1.0.1.zip;Трезубцы;assets/minecraft/models/item/trident_in_hand.json;1375;Встроено: trident / Alya
+Alya_Pack_1.0.1.zip;Прочее;assets/minecraft/optifine/color.properties;30;Отложено: нестандартная функция / эмиссивность
+Alya_Pack_1.0.1.zip;Небо;assets/minecraft/optifine/sky/world0/sky6.properties;139;"Отложено: формат OptiFine, не Nuit; требуется конвертация / тест"
+Alya_Pack_1.0.1.zip;Небо;assets/minecraft/optifine/sky/world0/starfield.png;26720370;"Отложено: формат OptiFine, не Nuit; требуется конвертация / тест"
+Alya_Pack_1.0.1.zip;Звуки;assets/minecraft/sounds/item/totem/desktop.ini;44;"Не относится к текстурам; звук не импортирован"
+Alya_Pack_1.0.1.zip;Звуки;assets/minecraft/sounds/item/totem/use_totem.ogg;32580;"Не относится к текстурам; звук не импортирован"
+Alya_Pack_1.0.1.zip;Блоки;assets/minecraft/textures/block/glowstone.png;782;Встроено: blocks / Alya
+Alya_Pack_1.0.1.zip;Блоки;assets/minecraft/textures/block/obsidian.png;432;Встроено: blocks / Alya
+Alya_Pack_1.0.1.zip;Блоки;assets/minecraft/textures/block/respawn_anchor_bottom.png;519;Встроено: blocks / Alya
+Alya_Pack_1.0.1.zip;Блоки;assets/minecraft/textures/block/respawn_anchor_side0.png;545;Встроено: blocks / Alya
+Alya_Pack_1.0.1.zip;Блоки;assets/minecraft/textures/block/respawn_anchor_side1.png;562;Встроено: blocks / Alya
+Alya_Pack_1.0.1.zip;Блоки;assets/minecraft/textures/block/respawn_anchor_side2.png;579;Встроено: blocks / Alya
+Alya_Pack_1.0.1.zip;Блоки;assets/minecraft/textures/block/respawn_anchor_side3.png;585;Встроено: blocks / Alya
+Alya_Pack_1.0.1.zip;Блоки;assets/minecraft/textures/block/respawn_anchor_side4.png;585;Встроено: blocks / Alya
+Alya_Pack_1.0.1.zip;Блоки;assets/minecraft/textures/block/respawn_anchor_top.png;14467;Встроено: blocks / Alya
+Alya_Pack_1.0.1.zip;Блоки;assets/minecraft/textures/block/respawn_anchor_top.png.mcmeta;21;Встроено: blocks / Alya
+Alya_Pack_1.0.1.zip;Блоки;assets/minecraft/textures/block/respawn_anchor_top_off.png;335;Встроено: blocks / Alya
+Alya_Pack_1.0.1.zip;Кристаллы;assets/minecraft/textures/entity/end_crystal/.DS_Store;6148;В запасе: нет подтверждённого независимого применения в меню
+Alya_Pack_1.0.1.zip;Кристаллы;assets/minecraft/textures/entity/end_crystal/end_crystal.png;1453;Встроено: crystals / Alya
+Alya_Pack_1.0.1.zip;Броня;assets/minecraft/textures/entity/equipment/humanoid/diamond.png;653;Встроено: armor_d / Alya
+Alya_Pack_1.0.1.zip;Броня;assets/minecraft/textures/entity/equipment/humanoid_leggings/diamond.png;416;Встроено: armor_d / Alya
+Alya_Pack_1.0.1.zip;HUD / интерфейс;assets/minecraft/textures/gui/container/inventory.png;622195;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+Alya_Pack_1.0.1.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/effect_background.png;4215;Встроено: hud / Alya
+Alya_Pack_1.0.1.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/effect_background_ambient.png;4238;Встроено: hud / Alya
+Alya_Pack_1.0.1.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/experience_bar_background.png;151;Встроено: hud / Alya
+Alya_Pack_1.0.1.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/experience_bar_progress.png;822;Встроено: hud / Alya
+Alya_Pack_1.0.1.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/full.png;220;Встроено: hud / Alya
+Alya_Pack_1.0.1.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/full_blinking.png;211;Встроено: hud / Alya
+Alya_Pack_1.0.1.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/half.png;198;Встроено: hud / Alya
+Alya_Pack_1.0.1.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/half_blinking.png;198;Встроено: hud / Alya
+Alya_Pack_1.0.1.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/hotbar.png;40090;Встроено: hud / Alya
+Alya_Pack_1.0.1.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/hotbar_offhand_left.png;6191;Встроено: hud / Alya
+Alya_Pack_1.0.1.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/hotbar_selection.png;8950;Встроено: hud / Alya
+Alya_Pack_1.0.1.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/button.png;461;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+Alya_Pack_1.0.1.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/button_highlighted.png;460;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+Alya_Pack_1.0.1.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/button.png;268;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+Alya_Pack_1.0.1.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/button.png.mcmeta;164;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+Alya_Pack_1.0.1.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/button_disabled.png;1142;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+Alya_Pack_1.0.1.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/button_disabled.png.mcmeta;164;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+Alya_Pack_1.0.1.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/button_highlighted.png;266;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+Alya_Pack_1.0.1.zip;HUD / интерфейс;assets/minecraft/textures/gui/title/background/panorama_overlay.png;5033725;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+Alya_Pack_1.0.1.zip;HUD / интерфейс;assets/minecraft/textures/gui/title/edition.png;371;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+Alya_Pack_1.0.1.zip;HUD / интерфейс;assets/minecraft/textures/gui/title/minecraft.png;594435;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+Alya_Pack_1.0.1.zip;Жемчуг Эндера;assets/minecraft/textures/item/ender_pearl.png;753;Встроено: pearls / Alya
+Alya_Pack_1.0.1.zip;Жемчуг Эндера;assets/minecraft/textures/item/ender_pearl.png.mcmeta;214;Встроено: pearls / Alya
+Alya_Pack_1.0.1.zip;Яблоки;assets/minecraft/textures/item/golden_apple.png;413;Встроено: apple / Alya
+Alya_Pack_1.0.1.zip;Прочее;assets/minecraft/textures/item/golden_carrot.png;2041;Встроено: food / Alya
+Alya_Pack_1.0.1.zip;Мечи;assets/minecraft/textures/item/netherite_sword.png;354;Встроено: sword_n / Alya
+Alya_Pack_1.0.1.zip;Тотемы;assets/minecraft/textures/item/totem_of_undying.png;293877;Встроено: totem / Alya
+Alya_Pack_1.0.1.zip;Блеск чар;assets/minecraft/textures/misc/enchanted_glint_armor.png;20138;Встроено: glint / Alya
+Alya_Pack_1.0.1.zip;Блеск чар;assets/minecraft/textures/misc/enchanted_glint_armor.png.mcmeta;42;Встроено: glint / Alya
+Alya_Pack_1.0.1.zip;Блеск чар;assets/minecraft/textures/misc/enchanted_glint_item.png;20138;Встроено: glint / Alya
+Alya_Pack_1.0.1.zip;Блеск чар;assets/minecraft/textures/misc/enchanted_glint_item.png.mcmeta;40;Встроено: glint / Alya
+Alya_Pack_1.0.1.zip;Частицы;assets/minecraft/textures/particle/critical_hit.png;332;Встроено: particles / Alya
+Alya_Pack_1.0.1.zip;Частицы;assets/minecraft/textures/particle/damage.png;363;Встроено: particles / Alya
+Alya_Pack_1.0.1.zip;Прочее;pack.mcmeta;193;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Прочее;abcxyz.txt;1486;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Шрифты;assets/minecraft/font/ascii.png;6976;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Шрифты;assets/minecraft/font/ascii_sga.png;4196;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Небо;assets/minecraft/font/environment/clouds.png;164375;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Небо;assets/minecraft/font/environment/end_sky.png;43274;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Небо;assets/minecraft/font/environment/moon_phases.png;154030;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Небо;assets/minecraft/font/environment/rain.png;2674;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Небо;assets/minecraft/font/environment/snow.png;1419;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Небо;assets/minecraft/font/environment/sun.png;13383;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Шрифты;assets/minecraft/font/glyph_sizes.bin;65536;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Прочее;assets/minecraft/lang/ru_ru.lang;253;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Яблоки;assets/minecraft/models/item/enchanted_golden_apple.json;126;Встроено: apple / Femme
+femme-soul-v2.zip;Яблоки;assets/minecraft/models/item/golden_apple.json;116;Встроено: apple / Femme
+femme-soul-v2.zip;Прочее;assets/minecraft/models/item/handheld.json;622;Не встроено: глобальная модель изменяла бы все предметы
+femme-soul-v2.zip;Щиты;assets/minecraft/models/item/shield.json;1382;Встроено: shields / Femme
+femme-soul-v2.zip;Щиты;assets/minecraft/models/item/shield_blocking.json;906;Встроено: shields / Femme
+femme-soul-v2.zip;Небо;assets/minecraft/optifine/sky/world0/cloud1.png;21363528;"Отложено: формат OptiFine, не Nuit; требуется конвертация / тест"
+femme-soul-v2.zip;Небо;assets/minecraft/optifine/sky/world0/sky3.properties;132;"Отложено: формат OptiFine, не Nuit; требуется конвертация / тест"
+femme-soul-v2.zip;Небо;assets/minecraft/optifine/sky/world0/sky4.properties;97;"Отложено: формат OptiFine, не Nuit; требуется конвертация / тест"
+femme-soul-v2.zip;Небо;assets/minecraft/optifine/sky/world0/sky5.properties;122;"Отложено: формат OptiFine, не Nuit; требуется конвертация / тест"
+femme-soul-v2.zip;Небо;assets/minecraft/optifine/sky/world0/sky6.properties;122;"Отложено: формат OptiFine, не Nuit; требуется конвертация / тест"
+femme-soul-v2.zip;Небо;assets/minecraft/optifine/sky/world0/starfield03.png;22790988;"Отложено: формат OptiFine, не Nuit; требуется конвертация / тест"
+femme-soul-v2.zip;Частицы;assets/minecraft/particles/totem_of_undying.json;286;Встроено: particles / Femme
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds.json;418;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/damage/hit1.ogg;11775;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/damage/hit2.ogg;10427;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/damage/hit3.ogg;10409;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/cloth1.ogg;5135;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/cloth2.ogg;5061;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/cloth3.ogg;5473;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/cloth4.ogg;5135;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/grass1.ogg;5135;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/grass2.ogg;5061;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/grass3.ogg;5473;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/grass4.ogg;5135;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/gravel1.ogg;5135;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/gravel2.ogg;5061;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/gravel3.ogg;5473;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/gravel4.ogg;5135;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/sand1.ogg;5135;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/sand2.ogg;5061;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/sand3.ogg;5473;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/sand4.ogg;5135;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/snow1.ogg;5135;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/snow2.ogg;5061;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/snow3.ogg;5473;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/snow4.ogg;5135;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/stone1.ogg;5530;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/stone2.ogg;5231;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/stone3.ogg;5187;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/stone4.ogg;5530;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/wood1.ogg;5135;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/wood2.ogg;5061;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/wood3.ogg;5473;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/dig/wood4.ogg;5135;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/entity/item/pickup.ogg;5430;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/entity/player/attack/crit1.ogg;18120;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/entity/player/attack/crit2.ogg;18120;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/entity/player/attack/crit3.ogg;18120;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/entity/player/attack/sweep1.ogg;8730;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/entity/player/attack/sweep2.ogg;8730;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/entity/player/attack/sweep3.ogg;8730;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/entity/player/attack/sweep4.ogg;8730;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/entity/player/attack/sweep5.ogg;8730;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/entity/player/attack/sweep6.ogg;8730;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/entity/player/attack/sweep7.ogg;8730;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/entity/splash_potion/break.ogg;6551;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/item/pickup.ogg;14879;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/item/totem/use_totem.ogg;31064;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/portal/portal.ogg;205528;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/portal/travel.ogg;8838;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/portal/trigger.ogg;114625;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/anvil_break.ogg;87642;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/anvil_land.ogg;45343;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/anvil_use.ogg;25693;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/bow.ogg;9389;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/bowhit1.ogg;18000;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/bowhit2.ogg;15944;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/bowhit3.ogg;14538;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/bowhit4.ogg;9388;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/break.ogg;31096;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/burp.ogg;6422;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/chestclosed.ogg;8743;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/chestopen.ogg;8898;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/click.ogg;7069;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/click_old.ogg;5649;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/creeperfuse.ogg;28018;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/door_close.ogg;12301;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/door_open.ogg;12627;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/drink.ogg;7929;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/eat1.ogg;13732;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/eat2.ogg;14519;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/eat3.ogg;10735;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/explode1.ogg;18137;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/explode2.ogg;18137;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/explode3.ogg;18137;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/explode4.ogg;18137;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/fizz.ogg;17002;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/fuse.ogg;28282;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/glass1.ogg;7443;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/glass2.ogg;7532;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/glass3.ogg;7592;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/levelup.ogg;16851;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/orb.ogg;72003;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/pop.ogg;9357;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Звуки;assets/minecraft/sounds/random/successful_hit.ogg;9302;"Не относится к текстурам; звук не импортирован"
+femme-soul-v2.zip;Прочее;assets/minecraft/texts/splashes.txt;0;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/ancient_debris_side.png;1001;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/ancient_debris_top.png;1075;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/bedrock.png;514;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/coal_ore.png;1972;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/coarse_dirt.png;820;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/cobblestone.png;736;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/copper_ore.png;2251;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/crimson_nylium_side.png;649;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/crying_obsidian.png;3358;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/deepslate_coal_ore.png;2010;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/deepslate_copper_ore.png;2260;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/deepslate_diamond_ore.png;2083;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/deepslate_emerald_ore.png;1996;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/deepslate_gold_ore.png;2034;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/deepslate_iron_ore.png;2007;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/deepslate_lapis_ore.png;2072;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/deepslate_redstone_ore.png;2025;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/diamond_block.png;318;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/diamond_ore.png;6067;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/diamond_ore.png.mcmeta;21;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/dirt.png;804;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/dirt_path_side.png;732;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/dirt_path_top.png;258;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/emerald_ore.png;1994;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/end_stone.png;760;Встроено: blocks / Femme
+femme-soul-v2.zip;Огонь;assets/minecraft/textures/block/fire_0.png;130042;Встроено: fire / Femme
+femme-soul-v2.zip;Огонь;assets/minecraft/textures/block/fire_0.png.mcmeta;195;Встроено: fire / Femme
+femme-soul-v2.zip;Огонь;assets/minecraft/textures/block/fire_1.png;130042;Встроено: fire / Femme
+femme-soul-v2.zip;Огонь;assets/minecraft/textures/block/fire_1.png.mcmeta;355;Встроено: fire / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/gold_ore.png;2036;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/grass_block_side.png;16701;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/grass_block_side_overlay.png;232;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/grass_block_top.png;15649;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/iron_ore.png;1963;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/lapis_ore.png;2090;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/nether_gold_ore.png;2012;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/nether_quartz_ore.png;2073;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/netherite_block.png;336;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/netherrack.png;631;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/redstone_ore.png;1986;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/rooted_dirt.png;802;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/stone.png;407;Встроено: blocks / Femme
+femme-soul-v2.zip;Блоки;assets/minecraft/textures/block/warped_nylium_side.png;710;Встроено: blocks / Femme
+femme-soul-v2.zip;Элитры;assets/minecraft/textures/entity/elytra.png;5751;Встроено: elytra / Femme (путь -> assets/minecraft/textures/entity/equipment/wings/elytra.png)
+femme-soul-v2.zip;Кристаллы;assets/minecraft/textures/entity/end_crystal/end_crystal.png;2685;Встроено: crystals / Femme
+femme-soul-v2.zip;Броня животных;assets/minecraft/textures/entity/equipment/horse_body/diamond.png;1140;Встроено: animal_armor / Femme
+femme-soul-v2.zip;Броня животных;assets/minecraft/textures/entity/equipment/horse_body/netherite.png;1206;Встроено: animal_armor / Femme
+femme-soul-v2.zip;Броня;assets/minecraft/textures/entity/equipment/humanoid/diamond.png;715;Встроено: armor_d / Femme
+femme-soul-v2.zip;Броня;assets/minecraft/textures/entity/equipment/humanoid/netherite.png;756;Встроено: armor_n / Femme
+femme-soul-v2.zip;Броня;assets/minecraft/textures/entity/equipment/humanoid_leggings/diamond.png;417;Встроено: armor_d / Femme
+femme-soul-v2.zip;Броня;assets/minecraft/textures/entity/equipment/humanoid_leggings/netherite.png;405;Встроено: armor_n / Femme
+femme-soul-v2.zip;Броня животных;assets/minecraft/textures/entity/equipment/nautilus_body/diamond.png;1343;Встроено: animal_armor / Femme
+femme-soul-v2.zip;Броня животных;assets/minecraft/textures/entity/equipment/nautilus_body/netherite.png;1367;Встроено: animal_armor / Femme
+femme-soul-v2.zip;Прочее;assets/minecraft/textures/entity/villager/profession_level/diamond.png;184;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Прочее;assets/minecraft/textures/entity/zombie_villager/profession_level/diamond.png;184;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Шрифты;assets/minecraft/textures/font/accented.png;179171;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Шрифты;assets/minecraft/textures/font/ascii.png;17984;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Шрифты;assets/minecraft/textures/font/ascii_sga.png;5508;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Шрифты;assets/minecraft/textures/font/nonlatin_european.png;119371;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Шрифты;assets/minecraft/textures/font/unicode_page_00.png;9797;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Шрифты;assets/minecraft/textures/font/unicode_page_01.png;5359;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Шрифты;assets/minecraft/textures/font/unicode_page_03.png;4191;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Шрифты;assets/minecraft/textures/font/unicode_page_04.png;10149;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Шрифты;assets/minecraft/textures/font/unicode_page_25.png;3302;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/accessibility.png;137;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/bars.png;2391;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/container/anvil.png;1740361;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/container/beacon.png;4003355;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/container/blast_furnace.png;1319172;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/container/brewing_stand.png;1544066;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/container/cartography_table.png;1501834;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/container/crafter.png;1778477;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/container/crafting_table.png;2191398;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/container/creative_inventory/tab_inventory.png;1801595;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/container/creative_inventory/tab_item_search.png;2297369;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/container/creative_inventory/tab_items.png;2308560;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/container/dispenser.png;2077570;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/container/enchanting_table.png;2853367;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/container/furnace.png;1816229;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/container/gamemode_switcher.png;780;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/container/generic_54.png;2111862;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/container/grindstone.png;2330064;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/container/hopper.png;2557843;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/container/horse.png;1476210;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/container/inventory.png;2062850;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/container/loom.png;1508433;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/container/nautilus.png;3275303;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/container/shulker_box.png;1526052;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/container/smithing.png;1568250;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/container/smoker.png;2166212;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/container/stonecutter.png;1822830;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/container/villager.png;1108432;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/icons.png;10444;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/options_background.png;35375;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/recipe_book.png;1394744;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/recipe_button.png;355;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/resource_packs.png;3937;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/server_selection.png;3923;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/anvil/error.png;267;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/anvil/text_field.png;108;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/anvil/text_field_disabled.png;108;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/beacon/button.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/beacon/button_disabled.png;93;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/beacon/button_highlighted.png;97;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/beacon/button_selected.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/beacon/cancel.png;148;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/beacon/confirm.png;139;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/blast_furnace/burn_progress.png;179;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/blast_furnace/lit_progress.png;312;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/brewing_stand/brew_progress.png;140;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/brewing_stand/bubbles.png;205;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/brewing_stand/fuel_length.png;164;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/bundle/bundle_progressbar_border.png;89;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/bundle/bundle_progressbar_border.png.mcmeta;163;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/bundle/bundle_progressbar_fill.png;81;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/bundle/bundle_progressbar_fill.png.mcmeta;161;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/bundle/bundle_progressbar_full.png;81;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/bundle/bundle_progressbar_full.png.mcmeta;161;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/bundle/slot_background.png;101;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/bundle/slot_background.png.mcmeta;163;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/bundle/slot_highlight_back.png;88;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/bundle/slot_highlight_back.png.mcmeta;163;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/bundle/slot_highlight_front.png;88;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/bundle/slot_highlight_front.png.mcmeta;163;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/cartography_table/duplicated_map.png;283;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/cartography_table/error.png;267;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/cartography_table/locked.png;179;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/cartography_table/map.png;109;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/cartography_table/scaled_map.png;424;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/crafter/disabled_slot.png;83;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/crafter/powered_redstone.png;140;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/crafter/unpowered_redstone.png;128;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_1.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_2.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_3.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_4.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_5.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_6.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_7.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_1.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_2.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_3.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_4.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_5.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_6.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_7.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_1.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_2.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_3.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_4.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_5.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_6.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_7.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_1.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_2.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_3.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_4.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_5.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_6.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_7.png;84;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/enchanting_table/enchantment_slot.png;108;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/enchanting_table/enchantment_slot_disabled.png;108;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/enchanting_table/enchantment_slot_highlighted.png;146;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/enchanting_table/level_1.png;190;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/enchanting_table/level_1_disabled.png;181;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/enchanting_table/level_2.png;206;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/enchanting_table/level_2_disabled.png;194;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/enchanting_table/level_3.png;208;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/enchanting_table/level_3_disabled.png;199;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/furnace/burn_progress.png;179;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/furnace/lit_progress.png;312;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/grindstone/error.png;267;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/horse/chest_slots.png;112;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/inventory/effect_background.png;83;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/inventory/effect_background.png.mcmeta;135;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/inventory/effect_background_ambient.png;83;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/inventory/effect_background_ambient.png.mcmeta;135;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/inventory/effect_background_large.png;108;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/inventory/effect_background_small.png;96;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/loom/error.png;76;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/loom/pattern.png;116;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/loom/pattern_highlighted.png;112;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/loom/pattern_selected.png;89;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/loom/scroller.png;87;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/loom/scroller_disabled.png;87;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot.png;83;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot/amethyst_shard.png;107;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot/axe.png;105;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot/banner.png;88;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot/banner_pattern.png;108;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot/boots.png;103;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot/brewing_fuel.png;125;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot/chestplate.png;104;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot/diamond.png;120;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot/dye.png;119;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot/emerald.png;115;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot/helmet.png;108;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot/hoe.png;96;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot/horse_armor.png;103;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot/ingot.png;125;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot/lapis_lazuli.png;116;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot/leggings.png;93;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot/llama_armor.png;92;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot/pickaxe.png;115;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot/potion.png;107;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot/quartz.png;130;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot/redstone_dust.png;116;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot/saddle.png;117;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot/shield.png;112;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot/shovel.png;102;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot/smithing_template_armor_trim.png;124;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot/smithing_template_netherite_upgrade.png;90;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot/sword.png;116;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot_highlight_back.png;82;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot_highlight_back.png.mcmeta;163;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot_highlight_front.png;82;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/slot_highlight_front.png.mcmeta;163;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/smithing/error.png;267;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/smoker/burn_progress.png;179;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/smoker/lit_progress.png;312;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/stonecutter/recipe.png;92;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/stonecutter/recipe_highlighted.png;92;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/stonecutter/recipe_selected.png;92;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/stonecutter/scroller.png;87;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/stonecutter/scroller_disabled.png;87;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/villager/discount_strikethrough.png;80;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/villager/experience_bar_background.png;201;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/villager/experience_bar_current.png;132;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/villager/experience_bar_result.png;143;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/villager/out_of_stock.png;267;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/villager/scroller.png;89;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/villager/scroller_disabled.png;87;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/villager/trade_arrow.png;95;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/container/villager/trade_arrow_out_of_stock.png;122;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/gamemode_switcher/selection.png;134;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/gamemode_switcher/slot.png;9722;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/gamemode_switcher/slot.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/air.png;122;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/air_bursting.png;109;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/air_empty.png;96;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/armor_empty.png;1406;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/armor_full.png;40568;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/armor_full.png.mcmeta;74;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/armor_half.png;25756;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/armor_half.png.mcmeta;74;Встроено: hud / Femme
+femme-soul-v2.zip;Прицел;assets/minecraft/textures/gui/sprites/hud/crosshair.png;81;Встроено: crosshair / Femme
+femme-soul-v2.zip;Прицел;assets/minecraft/textures/gui/sprites/hud/crosshair_attack_indicator_background.png;86;Встроено: crosshair / Femme
+femme-soul-v2.zip;Прицел;assets/minecraft/textures/gui/sprites/hud/crosshair_attack_indicator_full.png;120;Встроено: crosshair / Femme
+femme-soul-v2.zip;Прицел;assets/minecraft/textures/gui/sprites/hud/crosshair_attack_indicator_progress.png;103;Встроено: crosshair / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/effect_background.png;83;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/effect_background_ambient.png;83;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/experience_bar_background.png;12644;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/experience_bar_background.png.mcmeta;111;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/experience_bar_progress.png;6790;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/experience_bar_progress.png.mcmeta;111;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/food_empty.png;1478;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/food_empty_hunger.png;1449;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/food_full.png;23512;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/food_full.png.mcmeta;74;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/food_full_hunger.png;24113;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/food_full_hunger.png.mcmeta;74;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/food_half.png;16700;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/food_half.png.mcmeta;74;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/food_half_hunger.png;17641;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/food_half_hunger.png.mcmeta;74;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/absorbing_full.png;36870;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/absorbing_full.png.mcmeta;74;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/absorbing_full_blinking.png;32334;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/absorbing_full_blinking.png.mcmeta;74;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/absorbing_half.png;23792;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/absorbing_half.png.mcmeta;74;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/absorbing_half_blinking.png;21053;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/absorbing_half_blinking.png.mcmeta;74;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/container.png;1058;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/container_blinking.png;1002;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/frozen_full.png;863;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/frozen_full_blinking.png;863;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/frozen_half.png;863;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/frozen_half_blinking.png;863;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/frozen_hardcore_full.png;863;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/frozen_hardcore_full_blinking.png;863;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/frozen_hardcore_half.png;863;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/frozen_hardcore_half_blinking.png;863;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/full.png;17283;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/full.png.mcmeta;74;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/full_blinking.png;15064;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/full_blinking.png.mcmeta;74;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/half.png;11466;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/half.png.mcmeta;74;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/half_blinking.png;10203;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/heart/half_blinking.png.mcmeta;74;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/hotbar.png;12741;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/hotbar.png.mcmeta;112;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/hotbar_attack_indicator_background.png;85;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/hotbar_attack_indicator_progress.png;85;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/hotbar_offhand_left.png;6567;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/hotbar_offhand_left.png.mcmeta;111;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/hotbar_offhand_right.png;6125;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/hotbar_offhand_right.png.mcmeta;111;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/hotbar_selection.png;10554;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/hotbar_selection.png.mcmeta;111;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/jump_bar_background.png;210;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/jump_bar_cooldown.png;137;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/jump_bar_progress.png;1245;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/locator_bar_arrow_down.png;85;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/locator_bar_arrow_down.png.mcmeta;246;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/locator_bar_arrow_up.png;86;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/locator_bar_arrow_up.png.mcmeta;246;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/locator_bar_background.png;183;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/hud/locator_bar_background.png.mcmeta;285;Встроено: hud / Femme
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/accessibility.png;6476;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/accessibility.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/chat_modified.png;2615;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/chat_modified.png.mcmeta;109;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/checkmark.png;3086;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/checkmark.png.mcmeta;109;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/draft_report.png;6184;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/draft_report.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/info.png;12589;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/info.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/invite.png;7126;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/invite.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/language.png;6676;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/language.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/link.png;5391;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/link.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/link_highlighted.png;4205;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/link_highlighted.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/music_notes.png;1847;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/music_notes.png.mcmeta;52;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/new_realm.png;14632;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/new_realm.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/news.png;7660;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/news.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/ping_1.png;2778;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/ping_1.png.mcmeta;110;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/ping_2.png;2768;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/ping_2.png.mcmeta;110;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/ping_3.png;2789;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/ping_3.png.mcmeta;110;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/ping_4.png;2789;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/ping_4.png.mcmeta;110;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/ping_5.png;2730;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/ping_5.png.mcmeta;110;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/ping_unknown.png;3521;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/ping_unknown.png.mcmeta;110;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/search.png;4783;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/search.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/trial_available.png;1099;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/trial_available.png.mcmeta;557;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/unseen_notification.png;4121;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/unseen_notification.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/video_link.png;5033;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/video_link.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/video_link_highlighted.png;3803;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/icon/video_link_highlighted.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/pending_invite/accept.png;149;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/pending_invite/accept_highlighted.png;149;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/pending_invite/reject.png;146;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/pending_invite/reject_highlighted.png;146;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/popup/background.png;108;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/popup/background.png.mcmeta;164;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/button.png;423;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/button_highlighted.png;423;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/crafting_overlay.png;118;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/crafting_overlay_disabled.png;133;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/crafting_overlay_disabled_highlighted.png;138;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/crafting_overlay_highlighted.png;140;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/filter_disabled.png;345;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/filter_disabled_highlighted.png;210;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/filter_enabled.png;329;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/filter_enabled_highlighted.png;207;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/furnace_filter_disabled.png;225;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/furnace_filter_disabled_highlighted.png;228;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/furnace_filter_enabled.png;357;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/furnace_filter_enabled_highlighted.png;228;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/furnace_overlay.png;119;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/furnace_overlay_disabled.png;135;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/furnace_overlay_disabled_highlighted.png;139;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/furnace_overlay_highlighted.png;142;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/overlay_recipe.png;122;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/overlay_recipe.png.mcmeta;163;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/page_backward.png;120;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/page_backward_highlighted.png;149;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/page_forward.png;124;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/page_forward_highlighted.png;147;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/slot_craftable.png;173;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/slot_many_craftable.png;169;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/slot_many_uncraftable.png;95;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/slot_uncraftable.png;95;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/tab.png;97;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/recipe_book/tab_selected.png;97;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/incompatible.png;3450;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/incompatible.png.mcmeta;110;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/join.png;9026;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/join.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/join_highlighted.png;7091;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/join_highlighted.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/move_down.png;3277;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/move_down.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/move_down_highlighted.png;2572;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/move_down_highlighted.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/move_up.png;2925;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/move_up.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/move_up_highlighted.png;2373;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/move_up_highlighted.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/ping_1.png;2778;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/ping_1.png.mcmeta;110;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/ping_2.png;2768;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/ping_2.png.mcmeta;110;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/ping_3.png;2789;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/ping_3.png.mcmeta;110;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/ping_4.png;2789;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/ping_4.png.mcmeta;110;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/ping_5.png;2730;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/ping_5.png.mcmeta;110;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/pinging_1.png;2777;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/pinging_1.png.mcmeta;110;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/pinging_2.png;2775;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/pinging_2.png.mcmeta;110;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/pinging_3.png;2807;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/pinging_3.png.mcmeta;110;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/pinging_4.png;2821;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/pinging_4.png.mcmeta;110;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/pinging_5.png;2775;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/pinging_5.png.mcmeta;110;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/unreachable.png;3450;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/server_list/unreachable.png.mcmeta;110;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/social_interactions/background.png;108;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/social_interactions/background.png.mcmeta;164;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/social_interactions/mute_button.png;360;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/social_interactions/mute_button_highlighted.png;359;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/social_interactions/report_button.png;379;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/social_interactions/report_button_disabled.png;221;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/social_interactions/report_button_highlighted.png;378;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/social_interactions/unmute_button.png;385;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/social_interactions/unmute_button_highlighted.png;368;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/button.png;18376;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/button.png.mcmeta;180;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/button_disabled.png;3675;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/button_disabled.png.mcmeta;245;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/button_highlighted.png;16814;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/button_highlighted.png.mcmeta;180;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/checkbox.png;8168;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/checkbox.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/checkbox_highlighted.png;6885;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/checkbox_highlighted.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/checkbox_selected.png;8203;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/checkbox_selected.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/checkbox_selected_highlighted.png;8119;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/checkbox_selected_highlighted.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/cross_button.png;9483;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/cross_button.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/cross_button_highlighted.png;7328;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/cross_button_highlighted.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/locked_button.png;8868;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/locked_button.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/locked_button_disabled.png;920;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/locked_button_disabled.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/locked_button_highlighted.png;7530;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/locked_button_highlighted.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/page_backward.png;7651;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/page_backward.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/page_backward_highlighted.png;6307;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/page_backward_highlighted.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/page_forward.png;7670;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/page_forward.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/page_forward_highlighted.png;6239;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/page_forward_highlighted.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/scroller.png;9273;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/scroller.png.mcmeta;241;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/scroller_background.png;411;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/scroller_background.png.mcmeta;241;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/slider.png;18376;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/slider.png.mcmeta;245;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/slider_handle.png;8342;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/slider_handle.png.mcmeta;331;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/slider_handle_highlighted.png;6593;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/slider_handle_highlighted.png.mcmeta;331;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/slider_highlighted.png;16917;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/slider_highlighted.png.mcmeta;245;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/slot_frame.png;876;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/slot_frame.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/tab.png;11967;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/tab.png.mcmeta;335;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/tab_highlighted.png;10550;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/tab_highlighted.png.mcmeta;335;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/tab_selected.png;10550;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/tab_selected.png.mcmeta;335;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/tab_selected_highlighted.png;10550;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/tab_selected_highlighted.png.mcmeta;335;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/text_field.png;11281;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/text_field.png.mcmeta;245;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/text_field_highlighted.png;10208;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/text_field_highlighted.png.mcmeta;245;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/unlocked_button.png;8663;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/unlocked_button.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/unlocked_button_disabled.png;920;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/unlocked_button_disabled.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/unlocked_button_highlighted.png;7375;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/sprites/widget/unlocked_button_highlighted.png.mcmeta;111;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/title/background/panorama_overlay.png;3770725;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/title/edition.png;1146;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/title/minecraft.png;1146;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/title/mojangstudios.png;1285;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;HUD / интерфейс;assets/minecraft/textures/gui/widgets.png;2934;"Не входит в новые HUD-варианты; отдельный интерфейс пака"
+femme-soul-v2.zip;Прочее;assets/minecraft/textures/item/chorus_fruit.png;2904;Встроено: food / Femme
+femme-soul-v2.zip;Прочее;assets/minecraft/textures/item/cooked_beef.png;406;Встроено: food / Femme
+femme-soul-v2.zip;Прочее;assets/minecraft/textures/item/cooked_porkchop.png;406;Встроено: food / Femme
+femme-soul-v2.zip;Прочее;assets/minecraft/textures/item/diamond.png;284;Встроено: materials / Femme
+femme-soul-v2.zip;Топоры;assets/minecraft/textures/item/diamond_axe.png;243;Встроено: axes / Femme
+femme-soul-v2.zip;Броня;assets/minecraft/textures/item/diamond_boots.png;228;Встроено: armor_d / Femme
+femme-soul-v2.zip;Броня;assets/minecraft/textures/item/diamond_chestplate.png;267;Встроено: armor_d / Femme
+femme-soul-v2.zip;Броня;assets/minecraft/textures/item/diamond_helmet.png;217;Встроено: armor_d / Femme
+femme-soul-v2.zip;Инструменты;assets/minecraft/textures/item/diamond_hoe.png;215;Встроено: tools / Femme
+femme-soul-v2.zip;Броня животных;assets/minecraft/textures/item/diamond_horse_armor.png;254;Встроено: animal_armor / Femme
+femme-soul-v2.zip;Броня;assets/minecraft/textures/item/diamond_leggings.png;238;Встроено: armor_d / Femme
+femme-soul-v2.zip;Броня животных;assets/minecraft/textures/item/diamond_nautilus_armor.png;262;Встроено: animal_armor / Femme
+femme-soul-v2.zip;Инструменты;assets/minecraft/textures/item/diamond_pickaxe.png;252;Встроено: tools / Femme
+femme-soul-v2.zip;Инструменты;assets/minecraft/textures/item/diamond_shovel.png;212;Встроено: tools / Femme
+femme-soul-v2.zip;Копья;assets/minecraft/textures/item/diamond_spear.png;258;Встроено: spears / Femme
+femme-soul-v2.zip;Копья;assets/minecraft/textures/item/diamond_spear_in_hand.png;310;Встроено: spears / Femme
+femme-soul-v2.zip;Мечи;assets/minecraft/textures/item/diamond_sword.png;250;Встроено: sword_d / Femme
+femme-soul-v2.zip;Яблоки;assets/minecraft/textures/item/enchanted_golden_apple.png;991;Встроено: apple / Femme
+femme-soul-v2.zip;Жемчуг Эндера;assets/minecraft/textures/item/ender_pearl.png;2295;Встроено: pearls / Femme
+femme-soul-v2.zip;Жемчуг Эндера;assets/minecraft/textures/item/ender_pearl.png.mcmeta;312;Встроено: pearls / Femme
+femme-soul-v2.zip;Прочее;assets/minecraft/textures/item/glass_bottle.png;165;Встроено: potions / Femme
+femme-soul-v2.zip;Яблоки;assets/minecraft/textures/item/golden_apple.png;1048;Встроено: apple / Femme
+femme-soul-v2.zip;Прочее;assets/minecraft/textures/item/golden_carrot.png;261;Встроено: food / Femme
+femme-soul-v2.zip;Мечи;assets/minecraft/textures/item/golden_sword.png;271;Встроено: sword_other / Femme
+femme-soul-v2.zip;Мечи;assets/minecraft/textures/item/iron_sword.png;297;Встроено: sword_other / Femme
+femme-soul-v2.zip;Прочее;assets/minecraft/textures/item/leather.png;325;Встроено: materials / Femme
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/item/lingering_potion.png;240;Встроено: potions / Femme
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/item/long_regeneration_linger.png;645;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/item/long_regeneration_potion.png;628;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/item/long_regeneration_splash.png;658;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/item/long_turtle_master_linger.png;545;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/item/long_turtle_master_potion.png;536;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/item/long_turtle_master_splash.png;537;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Булавы;assets/minecraft/textures/item/mace.png;274;Встроено: mace / Femme
+femme-soul-v2.zip;Топоры;assets/minecraft/textures/item/netherite_axe.png;245;Встроено: axes / Femme
+femme-soul-v2.zip;Броня;assets/minecraft/textures/item/netherite_boots.png;236;Встроено: armor_n / Femme
+femme-soul-v2.zip;Броня;assets/minecraft/textures/item/netherite_chestplate.png;304;Встроено: armor_n / Femme
+femme-soul-v2.zip;Броня;assets/minecraft/textures/item/netherite_helmet.png;220;Встроено: armor_n / Femme
+femme-soul-v2.zip;Инструменты;assets/minecraft/textures/item/netherite_hoe.png;231;Встроено: tools / Femme
+femme-soul-v2.zip;Броня животных;assets/minecraft/textures/item/netherite_horse_armor.png;255;Встроено: animal_armor / Femme
+femme-soul-v2.zip;Прочее;assets/minecraft/textures/item/netherite_ingot.png;283;Встроено: materials / Femme
+femme-soul-v2.zip;Броня;assets/minecraft/textures/item/netherite_leggings.png;240;Встроено: armor_n / Femme
+femme-soul-v2.zip;Броня животных;assets/minecraft/textures/item/netherite_nautilus_armor.png;271;Встроено: animal_armor / Femme
+femme-soul-v2.zip;Инструменты;assets/minecraft/textures/item/netherite_pickaxe.png;250;Встроено: tools / Femme
+femme-soul-v2.zip;Прочее;assets/minecraft/textures/item/netherite_scrap.png;267;Встроено: materials / Femme
+femme-soul-v2.zip;Инструменты;assets/minecraft/textures/item/netherite_shovel.png;217;Встроено: tools / Femme
+femme-soul-v2.zip;Копья;assets/minecraft/textures/item/netherite_spear.png;248;Встроено: spears / Femme
+femme-soul-v2.zip;Копья;assets/minecraft/textures/item/netherite_spear_in_hand.png;294;Встроено: spears / Femme
+femme-soul-v2.zip;Мечи;assets/minecraft/textures/item/netherite_sword.png;342;Встроено: sword_n / Femme
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/item/potion.png;165;Встроено: potions / Femme
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/item/potion_overlay.png;144;Встроено: potions / Femme
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/item/regeneration_linger.png;645;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/item/regeneration_overlay.png;420;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/item/regeneration_potion.png;628;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/item/regeneration_splash.png;658;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/item/splash_potion.png;260;Встроено: potions / Femme
+femme-soul-v2.zip;Мечи;assets/minecraft/textures/item/stone_sword.png;312;Встроено: sword_other / Femme
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/item/strong_regeneration_linger.png;645;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/item/strong_regeneration_potion.png;628;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/item/strong_regeneration_splash.png;658;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/item/strong_turtle_master_linger.png;544;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/item/strong_turtle_master_potion.png;536;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/item/strong_turtle_master_splash.png;537;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/tipped_arrow_base.png;185;Встроено: bows / Femme
+femme-soul-v2.zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/tipped_arrow_head.png;167;Встроено: bows / Femme
+femme-soul-v2.zip;Тотемы;assets/minecraft/textures/item/totem_of_undying.png;91302;Встроено: totem / Femme
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/item/turtle_master_linger.png;545;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/item/turtle_master_overlay.png;408;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/item/turtle_master_potion.png;536;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/item/turtle_master_splash.png;537;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Мечи;assets/minecraft/textures/item/wooden_sword.png;312;Встроено: sword_other / Femme
+femme-soul-v2.zip;Блеск чар;assets/minecraft/textures/misc/enchanted_item_glint.png;445;Встроено: glint / Femme (путь -> assets/minecraft/textures/misc/enchanted_glint_item.png)
+femme-soul-v2.zip;Блеск чар;assets/minecraft/textures/misc/enchanted_item_glint.png.mcmeta;40;Встроено: glint / Femme (путь -> assets/minecraft/textures/misc/enchanted_glint_item.png.mcmeta)
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/absorption.png;6006;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/absorption.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/bad_omen.png;5288;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/bad_omen.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/blindness.png;4978;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/blindness.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/breath_of_the_nautilus.png;6254;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/breath_of_the_nautilus.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/conduit_power.png;5094;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/conduit_power.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/darkness.png;5061;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/darkness.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/dolphins_grace.png;3882;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/dolphins_grace.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Огонь;assets/minecraft/textures/mob_effect/fire_resistance.png;5746;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Огонь;assets/minecraft/textures/mob_effect/fire_resistance.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/glowing.png;3481;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/glowing.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/haste.png;4878;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/haste.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/health_boost.png;6483;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/health_boost.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/hero_of_the_village.png;3854;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/hero_of_the_village.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/hunger.png;2806;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/hunger.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/infested.png;5886;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/infested.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/instant_damage.png;2297;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/instant_damage.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/instant_health.png;2790;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/instant_health.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/invisibility.png;4210;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/invisibility.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/jump_boost.png;3248;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/jump_boost.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/levitation.png;3274;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/levitation.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/luck.png;5792;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/luck.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/mining_fatigue.png;4085;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/mining_fatigue.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/nausea.png;2796;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/nausea.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/night_vision.png;3687;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/night_vision.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/oozing.png;4737;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/oozing.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/poison.png;2909;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/poison.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/raid_omen.png;7084;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/raid_omen.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/regeneration.png;4834;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/regeneration.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/resistance.png;5548;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/resistance.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/saturation.png;4022;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/saturation.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/slow_falling.png;2683;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/slow_falling.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/slowness.png;4180;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/slowness.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/speed.png;5188;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/speed.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/strength.png;2914;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/strength.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/trial_omen.png;5348;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/trial_omen.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/unluck.png;4652;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/unluck.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/water_breathing.png;447;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/water_breathing.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/weakness.png;2299;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/weakness.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/weaving.png;8690;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/weaving.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/wind_charged.png;7756;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/wind_charged.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/wither.png;5569;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Зелья / эффекты;assets/minecraft/textures/mob_effect/wither.png.mcmeta;111;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Броня;assets/minecraft/textures/models/armor/chainmail_layer_1.png;394;Встроено: armor_other / Femme (путь -> assets/minecraft/textures/entity/equipment/humanoid/chainmail.png)
+femme-soul-v2.zip;Броня;assets/minecraft/textures/models/armor/chainmail_layer_2.png;265;Встроено: armor_other / Femme (путь -> assets/minecraft/textures/entity/equipment/humanoid_leggings/chainmail.png)
+femme-soul-v2.zip;Броня;assets/minecraft/textures/models/armor/diamond_layer_1.png;1280;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Броня;assets/minecraft/textures/models/armor/diamond_layer_2.png;699;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Броня;assets/minecraft/textures/models/armor/gold_layer_1.png;480;Встроено: armor_other / Femme (путь -> assets/minecraft/textures/entity/equipment/humanoid/gold.png)
+femme-soul-v2.zip;Броня;assets/minecraft/textures/models/armor/gold_layer_2.png;1290;Встроено: armor_other / Femme (путь -> assets/minecraft/textures/entity/equipment/humanoid_leggings/gold.png)
+femme-soul-v2.zip;Броня;assets/minecraft/textures/models/armor/iron_layer_1.png;1784;Встроено: armor_other / Femme (путь -> assets/minecraft/textures/entity/equipment/humanoid/iron.png)
+femme-soul-v2.zip;Броня;assets/minecraft/textures/models/armor/iron_layer_2.png;1475;Встроено: armor_other / Femme (путь -> assets/minecraft/textures/entity/equipment/humanoid_leggings/iron.png)
+femme-soul-v2.zip;Броня;assets/minecraft/textures/models/armor/leather_layer_1.png;476;Встроено: armor_other / Femme (путь -> assets/minecraft/textures/entity/equipment/humanoid/leather.png)
+femme-soul-v2.zip;Броня;assets/minecraft/textures/models/armor/leather_layer_1_overlay.png;1131;Встроено: armor_other / Femme (путь -> assets/minecraft/textures/entity/equipment/humanoid/leather_overlay.png)
+femme-soul-v2.zip;Броня;assets/minecraft/textures/models/armor/leather_layer_2.png;287;Встроено: armor_other / Femme (путь -> assets/minecraft/textures/entity/equipment/humanoid_leggings/leather.png)
+femme-soul-v2.zip;Броня;assets/minecraft/textures/models/armor/leather_layer_2_overlay.png;627;Встроено: armor_other / Femme (путь -> assets/minecraft/textures/entity/equipment/humanoid_leggings/leather_overlay.png)
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/bubble.png;72;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/bubble_pop_2.png;72;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/bubble_pop_3.png;72;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/bubble_pop_4.png;72;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/critical_hit.png;15322;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/damage.png;72;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/enchanted_hit.png;15322;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/explosion_0.png;1670;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/explosion_1.png;1670;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/explosion_10.png;1670;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/explosion_11.png;1670;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/explosion_12.png;1670;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/explosion_13.png;1670;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/explosion_14.png;1670;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/explosion_15.png;1670;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/explosion_2.png;1670;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/explosion_3.png;1670;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/explosion_4.png;1670;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/explosion_5.png;1670;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/explosion_6.png;1670;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/explosion_7.png;1670;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/explosion_8.png;1670;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/explosion_9.png;1670;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/totem_sparkle_0.png;127;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/totem_sparkle_1.png;139;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/totem_sparkle_2.png;146;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/totem_sparkle_3.png;152;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/totem_sparkle_4.png;157;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/totem_sparkle_5.png;162;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/totem_sparkle_6.png;157;Встроено: particles / Femme
+femme-soul-v2.zip;Частицы;assets/minecraft/textures/particle/totem_sparkle_7.png;162;Встроено: particles / Femme
+femme-soul-v2.zip;Отделка брони;assets/minecraft/textures/trims/color_palettes/diamond.png;151;Встроено: trims / Femme
+femme-soul-v2.zip;Отделка брони;assets/minecraft/textures/trims/color_palettes/diamond_darker.png;149;Встроено: trims / Femme
+femme-soul-v2.zip;Отделка брони;assets/minecraft/textures/trims/color_palettes/netherite.png;149;Встроено: trims / Femme
+femme-soul-v2.zip;Отделка брони;assets/minecraft/textures/trims/color_palettes/netherite_darker.png;149;Встроено: trims / Femme
+femme-soul-v2.zip;Прочее;pack.mcmeta;159;В запасе: нет подтверждённого независимого применения в меню
+femme-soul-v2.zip;Прочее;pack.png;441483;В запасе: нет подтверждённого независимого применения в меню
+Darkness_.zip;Прочее;assets/minecraft/lang/en_us.json;59;В запасе: нет подтверждённого независимого применения в меню
+Darkness_.zip;Мечи;assets/minecraft/textures/item/netherite_sword.png;281;Встроено: sword_n / Darkness
+Darkness_.zip;Частицы;assets/minecraft/textures/particle/critical_hit.png;176;Встроено: particles / Darkness
+Darkness_.zip;Прочее;pack.mcmeta;247;В запасе: нет подтверждённого независимого применения в меню
+Blood-Netherite-Sword.zip;Огонь;assets/minecraft/models/block/fire_floor1.json;118;Встроено: fire / Blood
+Blood-Netherite-Sword.zip;Огонь;assets/minecraft/models/block/fire_side1.json;117;Встроено: fire / Blood
+Blood-Netherite-Sword.zip;Огонь;assets/minecraft/models/block/fire_side_alt1.json;121;Встроено: fire / Blood
+Blood-Netherite-Sword.zip;Огонь;assets/minecraft/models/block/fire_up1.json;115;Встроено: fire / Blood
+Blood-Netherite-Sword.zip;Огонь;assets/minecraft/models/block/fire_up_alt1.json;119;Встроено: fire / Blood
+Blood-Netherite-Sword.zip;Мечи;assets/minecraft/models/item/diamond_sword.json;611;В запасе: нет подтверждённого независимого применения в меню
+Blood-Netherite-Sword.zip;Прочее;assets/minecraft/optifine/emissive.properties;188;Отложено: нестандартная функция / эмиссивность
+Blood-Netherite-Sword.zip;Огонь;assets/minecraft/textures/block/fire_1.png;9394;Встроено: fire / Blood
+Blood-Netherite-Sword.zip;Огонь;assets/minecraft/textures/block/fire_1.png.mcmeta;21;Встроено: fire / Blood
+Blood-Netherite-Sword.zip;Огонь;assets/minecraft/textures/block/fire_1_placed.png;8347;Встроено: fire / Blood
+Blood-Netherite-Sword.zip;Огонь;assets/minecraft/textures/block/fire_1_placed.png.mcmeta;21;Встроено: fire / Blood
+Blood-Netherite-Sword.zip;Мечи;assets/minecraft/textures/item/netherite_sword.png;339;Встроено: sword_n / Blood
+Blood-Netherite-Sword.zip;Мечи;assets/minecraft/textures/item/netherite_sword_e.png;167;Отложено: нестандартная функция / эмиссивность
+Blood-Netherite-Sword.zip;Прочее;download.png;339;В запасе: нет подтверждённого независимого применения в меню
+Blood-Netherite-Sword.zip;Прочее;pack.mcmeta;218;В запасе: нет подтверждённого независимого применения в меню
+Blood-Netherite-Sword.zip;Прочее;pack.png;1307;В запасе: нет подтверждённого независимого применения в меню
+Sayaka Miki Sword 1.21.11.zip;Мечи;assets/minecraft/models/item/netherite_sword.json;8455;Встроено: sword_n / Sayaka 3D
+Sayaka Miki Sword 1.21.11.zip;Мечи;assets/minecraft/textures/item/blade.png;608;Встроено: sword_n / Sayaka 3D
+Sayaka Miki Sword 1.21.11.zip;Мечи;assets/minecraft/textures/item/handle.png;630;Встроено: sword_n / Sayaka 3D
+Sayaka Miki Sword 1.21.11.zip;Мечи;assets/minecraft/textures/item/shaft.png;700;Встроено: sword_n / Sayaka 3D
+Sayaka Miki Sword 1.21.11.zip;Прочее;brokey/Miki Sayaka's Sword 1.20-1.20.1.zip;6531;"Старая вложенная версия; не используется"
+Sayaka Miki Sword 1.21.11.zip;Прочее;pack.mcmeta;130;В запасе: нет подтверждённого независимого применения в меню
+Sayaka Miki Sword 1.21.11.zip;Прочее;pack.png;1134;В запасе: нет подтверждённого независимого применения в меню
+Sayaka Miki Sword 1.21.11.zip;Прочее;versions/Miki Sayaka Sword 1.20.zip;6525;"Старая вложенная версия; не используется"
+Sayaka Miki Sword 1.21.11.zip;Прочее;versions/Miki Sayaka's Sword 1.16.5.zip;6524;"Старая вложенная версия; не используется"
+Sayaka Miki Sword 1.21.11.zip;Прочее;versions/Miki Sayaka's Sword 1.17.zip;6524;"Старая вложенная версия; не используется"
+Sayaka Miki Sword 1.21.11.zip;Прочее;versions/Miki Sayaka's Sword 1.18.zip;6524;"Старая вложенная версия; не используется"
+Sayaka Miki Sword 1.21.11.zip;Прочее;versions/Miki Sayaka's Sword 1.19.4.zip;6525;"Старая вложенная версия; не используется"
+Sayaka Miki Sword 1.21.11.zip;Прочее;versions/Miki Sayaka's Sword 1.19.zip;6524;"Старая вложенная версия; не используется"
+Sayaka Miki Sword 1.21.11.zip;Прочее;versions/Miki Sayaka's Sword 1.20.2.zip;6525;"Старая вложенная версия; не используется"
+Sayaka Miki Sword 1.21.11.zip;Прочее;versions/[Puella Magi Madoka Magica] Miki Sayaka's Sword (Netherite Sword) 1.20.3-1.20.4.zip;6548;"Старая вложенная версия; не используется"
+Sayaka Miki Sword 1.21.11.zip;Прочее;versions/[Puella Magi Madoka Magica] Miki Sayaka's Sword (Netherite Sword) 1.20.5-1.20.6.zip;6548;"Старая вложенная версия; не используется"
+Sayaka Miki Sword 1.21.11.zip;Прочее;versions/[Puella Magi Madoka Magica] Miki Sayaka's Sword (Netherite Sword) 1.21-1.21.1.zip;6548;"Старая вложенная версия; не используется"
+Sayaka Miki Sword 1.21.11.zip;Прочее;versions/[Puella Magi Madoka Magica] Miki Sayaka's Sword (Netherite Sword) 1.21.2-1.21.3.zip;6548;"Старая вложенная версия; не используется"
+Sayaka Miki Sword 1.21.11.zip;Прочее;versions/[Puella Magi Madoka Magica] Miki Sayaka's Sword (Netherite Sword) 1.21.4.zip;6548;"Старая вложенная версия; не используется"
+falchion_knife_freehand-1.0.0.zip;Прицел;assets/minecraft/textures/gui/sprites/hud/crosshair.png;79;Встроено: crosshair / Falchion
+falchion_knife_freehand-1.0.0.zip;Топоры;assets/minecraft/textures/item/diamond_axe.png;86505;Встроено: axes / Falchion (нормализовано до квадрата ≤256px)
+falchion_knife_freehand-1.0.0.zip;Инструменты;assets/minecraft/textures/item/diamond_pickaxe.png;71108;Встроено: tools / Falchion (нормализовано до квадрата ≤256px)
+falchion_knife_freehand-1.0.0.zip;Мечи;assets/minecraft/textures/item/diamond_sword.png;404238;Встроено: sword_d / Falchion (нормализовано до квадрата ≤256px)
+falchion_knife_freehand-1.0.0.zip;Мечи;assets/minecraft/textures/item/iron_sword.png;84292;Встроено: sword_other / Falchion (нормализовано до квадрата ≤256px)
+falchion_knife_freehand-1.0.0.zip;Топоры;assets/minecraft/textures/item/netherite_axe.png;1987972;Встроено: axes / Falchion (нормализовано до квадрата ≤256px)
+falchion_knife_freehand-1.0.0.zip;Инструменты;assets/minecraft/textures/item/netherite_hoe.png;25071;Встроено: tools / Falchion (нормализовано до квадрата ≤256px)
+falchion_knife_freehand-1.0.0.zip;Инструменты;assets/minecraft/textures/item/netherite_pickaxe.png;101532;Встроено: tools / Falchion (нормализовано до квадрата ≤256px)
+falchion_knife_freehand-1.0.0.zip;Мечи;assets/minecraft/textures/item/netherite_sword.png;61660;Встроено: sword_n / Falchion (нормализовано до квадрата ≤256px)
+falchion_knife_freehand-1.0.0.zip;Топоры;assets/minecraft/textures/item/wooden_axe.png;66962;Встроено: axes / Falchion (нормализовано до квадрата ≤256px)
+falchion_knife_freehand-1.0.0.zip;Инструменты;assets/minecraft/textures/item/wooden_pickaxe.png;71989;Встроено: tools / Falchion (нормализовано до квадрата ≤256px)
+falchion_knife_freehand-1.0.0.zip;Мечи;assets/minecraft/textures/item/wooden_sword.png;50292;Встроено: sword_other / Falchion (нормализовано до квадрата ≤256px)
+falchion_knife_freehand-1.0.0.zip;Прочее;pack.mcmeta;87;В запасе: нет подтверждённого независимого применения в меню
+falchion_knife_freehand-1.0.0.zip;Прочее;pack.png;7089;В запасе: нет подтверждённого независимого применения в меню
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Прочее;CREDIT.txt;1572;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Прочее;License.txt;1577;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Прочее;assets/minecraft/optifine/color.properties;220;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Прочее;assets/minecraft/optifine/emissive.properties;18;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/entity/arrow.png;229;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Элитры;assets/minecraft/textures/entity/elytra.png;486;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Элитры;assets/minecraft/textures/entity/elytra_g.png;486;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Кристаллы;assets/minecraft/textures/entity/end_crystal/end_crystal.png;2139;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Кристаллы;assets/minecraft/textures/entity/end_crystal/end_crystal_beam.png;1014;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/entity/equipment/horse_body/diamond.png;957;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/entity/equipment/horse_body/diamond_g.png;957;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/entity/equipment/horse_body/gold.png;921;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/entity/equipment/horse_body/gold_g.png;921;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/entity/equipment/horse_body/iron.png;923;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/entity/equipment/horse_body/iron_g.png;923;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/entity/equipment/horse_body/leather.png;1070;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/entity/equipment/horse_body/leather_g.png;1070;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/entity/equipment/humanoid/chainmail.png;14949;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/entity/equipment/humanoid/diamond.png;1890;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/entity/equipment/humanoid/diamond_g.png;1890;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/entity/equipment/humanoid/gold.png;1934;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/entity/equipment/humanoid/gold_g.png;1934;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/entity/equipment/humanoid/iron.png;1838;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/entity/equipment/humanoid/iron_g.png;1838;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/entity/equipment/humanoid/leather.png;413;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/entity/equipment/humanoid/leather_overlay.png;138;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/entity/equipment/humanoid/netherite.png;1833;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/entity/equipment/humanoid/netherite_g.png;1833;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/entity/equipment/humanoid/turtle_scute.png;476;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/entity/equipment/humanoid/turtle_scute_g.png;476;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/entity/equipment/humanoid_leggings/chainmail.png;14851;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/entity/equipment/humanoid_leggings/diamond.png;847;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/entity/equipment/humanoid_leggings/diamond_g.png;847;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/entity/equipment/humanoid_leggings/gold.png;842;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/entity/equipment/humanoid_leggings/gold_g.png;842;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/entity/equipment/humanoid_leggings/iron.png;775;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/entity/equipment/humanoid_leggings/iron_g.png;775;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/entity/equipment/humanoid_leggings/leather.png;14626;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/entity/equipment/humanoid_leggings/leather_overlay.png;138;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/entity/equipment/humanoid_leggings/netherite.png;805;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/entity/equipment/humanoid_leggings/netherite_g.png;805;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/entity/equipment/llama_body/black.png;494;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/entity/equipment/llama_body/blue.png;521;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/entity/equipment/llama_body/brown.png;473;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/entity/equipment/llama_body/cyan.png;577;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/entity/equipment/llama_body/gray.png;358;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/entity/equipment/llama_body/green.png;447;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/entity/equipment/llama_body/light_blue.png;489;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/entity/equipment/llama_body/light_gray.png;688;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/entity/equipment/llama_body/lime.png;506;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/entity/equipment/llama_body/magenta.png;577;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/entity/equipment/llama_body/orange.png;612;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/entity/equipment/llama_body/pink.png;498;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/entity/equipment/llama_body/purple.png;433;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/entity/equipment/llama_body/red.png;479;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/entity/equipment/llama_body/trader_llama.png;335;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/entity/equipment/llama_body/white.png;536;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/entity/equipment/llama_body/yellow.png;746;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Элитры;assets/minecraft/textures/entity/equipment/wings/elytra.png;486;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Элитры;assets/minecraft/textures/entity/equipment/wings/elytra_g.png;486;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/entity/equipment/wolf_body/armadillo_scute.png;417;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/entity/equipment/wolf_body/armadillo_scute_overlay.png;242;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/entity/projectiles/arrow.png;210;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/entity/projectiles/spectral_arrow.png;210;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/entity/projectiles/tipped_arrow.png;210;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Щиты;assets/minecraft/textures/entity/shield_base.png;501;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Щиты;assets/minecraft/textures/entity/shield_base_g.png;501;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Щиты;assets/minecraft/textures/entity/shield_base_nopattern.png;501;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Щиты;assets/minecraft/textures/entity/shield_base_nopattern_g.png;501;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Трезубцы;assets/minecraft/textures/entity/trident.png;312;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Трезубцы;assets/minecraft/textures/entity/trident_g.png;312;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Трезубцы;assets/minecraft/textures/entity/trident_riptide.png;436;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Трезубцы;assets/minecraft/textures/entity/trident_riptide_g.png;436;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;HUD / интерфейс;assets/minecraft/textures/gui/title/mojangstudios.png;19829;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Прочее;assets/minecraft/textures/item/apple.png;207;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/arrow.png;230;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/arrow_g.png;164;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/bow.png;466;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/bow_g.png;466;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/bow_pulling_0.png;535;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/bow_pulling_0_g.png;535;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/bow_pulling_1.png;549;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/bow_pulling_1_g.png;549;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/bow_pulling_2.png;514;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/bow_pulling_2_g.png;514;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Элитры;assets/minecraft/textures/item/broken_elytra.png;327;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Элитры;assets/minecraft/textures/item/broken_elytra_g.png;327;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/chainmail_boots.png;1103;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/chainmail_chestplate.png;1110;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/chainmail_helmet.png;1093;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/chainmail_leggings.png;1098;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/crossbow_arrow.png;598;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/crossbow_arrow_g.png;598;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/crossbow_firework.png;589;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/crossbow_firework_g.png;589;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/crossbow_pulling_0.png;577;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/crossbow_pulling_0_g.png;577;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/crossbow_pulling_1.png;600;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/crossbow_pulling_1_g.png;600;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/crossbow_pulling_2.png;556;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/crossbow_pulling_2_g.png;556;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/crossbow_standby.png;577;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/crossbow_standby_g.png;577;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Топоры;assets/minecraft/textures/item/diamond_axe.png;255;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Топоры;assets/minecraft/textures/item/diamond_axe_g.png;255;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/diamond_boots.png;288;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/diamond_boots_g.png;288;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/diamond_chestplate.png;443;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/diamond_chestplate_g.png;443;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/diamond_helmet.png;318;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/diamond_helmet_g.png;318;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/diamond_hoe.png;251;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/diamond_hoe_g.png;251;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/item/diamond_horse_armor.png;299;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/item/diamond_horse_armor_g.png;299;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/diamond_leggings.png;289;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/diamond_leggings_g.png;289;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/diamond_pickaxe.png;270;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/diamond_pickaxe_g.png;270;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/diamond_shovel.png;257;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/diamond_shovel_g.png;257;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Мечи;assets/minecraft/textures/item/diamond_sword.png;265;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Мечи;assets/minecraft/textures/item/diamond_sword_g.png;265;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Элитры;assets/minecraft/textures/item/elytra.png;310;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Элитры;assets/minecraft/textures/item/elytra_g.png;310;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Кристаллы;assets/minecraft/textures/item/end_crystal.png;323;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Яблоки;assets/minecraft/textures/item/golden_apple.png;296;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Яблоки;assets/minecraft/textures/item/golden_apple_g.png;296;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Топоры;assets/minecraft/textures/item/golden_axe.png;270;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Топоры;assets/minecraft/textures/item/golden_axe_g.png;270;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/golden_boots.png;286;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/golden_boots_g.png;286;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/golden_chestplate.png;454;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/golden_chestplate_g.png;454;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/golden_helmet.png;320;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/golden_helmet_g.png;320;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/golden_hoe.png;294;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/golden_hoe_g.png;294;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/item/golden_horse_armor.png;304;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/item/golden_horse_armor_g.png;304;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/golden_leggings.png;295;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/golden_leggings_g.png;295;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/golden_pickaxe.png;288;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/golden_pickaxe_g.png;288;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/golden_shovel.png;271;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/golden_shovel_g.png;271;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Мечи;assets/minecraft/textures/item/golden_sword.png;283;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Мечи;assets/minecraft/textures/item/golden_sword_g.png;283;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Топоры;assets/minecraft/textures/item/iron_axe.png;256;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Топоры;assets/minecraft/textures/item/iron_axe_g.png;256;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/iron_boots.png;275;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/iron_boots_g.png;275;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/iron_chestplate.png;400;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/iron_chestplate_g.png;400;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/iron_helmet.png;331;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/iron_helmet_g.png;331;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/iron_hoe.png;251;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/iron_hoe_g.png;251;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/item/iron_horse_armor.png;327;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/item/iron_horse_armor_g.png;327;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/iron_leggings.png;278;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/iron_leggings_g.png;278;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/iron_pickaxe.png;278;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/iron_pickaxe_g.png;278;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/iron_shovel.png;245;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/iron_shovel_g.png;245;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Мечи;assets/minecraft/textures/item/iron_sword.png;259;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Мечи;assets/minecraft/textures/item/iron_sword_g.png;259;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/leather_boots.png;205;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/leather_boots_overlay.png;126;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/leather_chestplate.png;233;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/leather_chestplate_overlay.png;74;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/leather_helmet.png;203;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/leather_helmet_overlay.png;126;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/item/leather_horse_armor.png;351;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня животных;assets/minecraft/textures/item/leather_horse_armor_g.png;351;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/leather_leggings.png;194;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/leather_leggings_overlay.png;126;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Топоры;assets/minecraft/textures/item/netherite_axe.png;253;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Топоры;assets/minecraft/textures/item/netherite_axe_g.png;253;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/netherite_boots.png;211;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/netherite_boots_g.png;211;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/netherite_chestplate.png;328;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/netherite_chestplate_g.png;328;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/netherite_helmet.png;279;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/netherite_helmet_g.png;279;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/netherite_hoe.png;258;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/netherite_hoe_g.png;258;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/netherite_leggings.png;246;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/item/netherite_leggings_g.png;246;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/netherite_pickaxe.png;268;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/netherite_pickaxe_g.png;268;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/netherite_shovel.png;244;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/netherite_shovel_g.png;244;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Мечи;assets/minecraft/textures/item/netherite_sword.png;252;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Мечи;assets/minecraft/textures/item/netherite_sword_g.png;252;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/spectral_arrow.png;229;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/spectral_arrow_g.png;229;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Топоры;assets/minecraft/textures/item/stone_axe.png;15021;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/stone_hoe.png;15032;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/stone_pickaxe.png;15021;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/stone_shovel.png;15034;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Мечи;assets/minecraft/textures/item/stone_sword.png;15037;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/tipped_arrow_base.png;188;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/tipped_arrow_head.png;228;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Луки / арбалеты / стрелы;assets/minecraft/textures/item/tipped_arrow_head_g.png;164;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Тотемы;assets/minecraft/textures/item/totem_of_undying.png;507;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Тотемы;assets/minecraft/textures/item/totem_of_undying.png.mcmeta;70;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Тотемы;assets/minecraft/textures/item/totem_of_undying_g.png;507;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Тотемы;assets/minecraft/textures/item/totem_of_undying_g.png.mcmeta;70;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Трезубцы;assets/minecraft/textures/item/trident.png;324;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Трезубцы;assets/minecraft/textures/item/trident_g.png;324;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Топоры;assets/minecraft/textures/item/wooden_axe.png;15449;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/wooden_hoe.png;15011;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/wooden_pickaxe.png;15001;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Инструменты;assets/minecraft/textures/item/wooden_shovel.png;15445;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Мечи;assets/minecraft/textures/item/wooden_sword.png;15017;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/models/armor/chainmail_layer_1.png;14949;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/models/armor/chainmail_layer_2.png;14851;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/models/armor/chainmail_piglin_helmet.png;14938;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/models/armor/diamond_layer_1.png;1890;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/models/armor/diamond_layer_1_g.png;1890;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/models/armor/diamond_layer_2.png;847;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/models/armor/diamond_layer_2_g.png;847;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/models/armor/gold_layer_1.png;1934;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/models/armor/gold_layer_1_g.png;1934;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/models/armor/gold_layer_2.png;842;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/models/armor/gold_layer_2_g.png;842;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/models/armor/iron_layer_1.png;1838;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/models/armor/iron_layer_1_g.png;1838;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/models/armor/iron_layer_2.png;775;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/models/armor/iron_layer_2_g.png;775;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/models/armor/leather_layer_1.png;413;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/models/armor/leather_layer_1_overlay.png;138;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/models/armor/leather_layer_2.png;254;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/models/armor/leather_layer_2_overlay.png;138;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/models/armor/netherite_layer_1.png;1833;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/models/armor/netherite_layer_1_g.png;1833;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/models/armor/netherite_layer_2.png;805;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/models/armor/netherite_layer_2_g.png;805;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/models/armor/turtle_layer_1.png;278;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Броня;assets/minecraft/textures/models/armor/turtle_layer_1_g.png;278;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Прочее;pack.mcmeta;190;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+Carbon PvP Pack [2.3][26.1-26.1.1].zip;Прочее;pack.png;7726;Не встроено: автор STM19 запретил извлечение и использование в других проектах
+CM_Larger_Swords.zip;Мечи;assets/composite_material/models/item/dungeon_sword.json;434;Не встроено: зависимость Composite Material, текстуры отсутствуют в ZIP
+CM_Larger_Swords.zip;Мечи;assets/composite_material/models/item/dungeon_sword_handheld.json;725;Не встроено: зависимость Composite Material, текстуры отсутствуют в ZIP
+CM_Larger_Swords.zip;Мечи;assets/composite_material/models/item/dungeon_sword_item.json;116;Не встроено: зависимость Composite Material, текстуры отсутствуют в ZIP
+CM_Larger_Swords.zip;Мечи;assets/composite_material/models/item/etherite_sword.json;438;Не встроено: зависимость Composite Material, текстуры отсутствуют в ZIP
+CM_Larger_Swords.zip;Мечи;assets/composite_material/models/item/etherite_sword_handheld.json;726;Не встроено: зависимость Composite Material, текстуры отсутствуют в ZIP
+CM_Larger_Swords.zip;Мечи;assets/composite_material/models/item/etherite_sword_item.json;117;Не встроено: зависимость Composite Material, текстуры отсутствуют в ZIP
+CM_Larger_Swords.zip;Мечи;assets/composite_material/models/item/obsidian_sword.json;438;Не встроено: зависимость Composite Material, текстуры отсутствуют в ZIP
+CM_Larger_Swords.zip;Мечи;assets/composite_material/models/item/obsidian_sword_handheld.json;726;Не встроено: зависимость Composite Material, текстуры отсутствуют в ZIP
+CM_Larger_Swords.zip;Мечи;assets/composite_material/models/item/obsidian_sword_item.json;117;Не встроено: зависимость Composite Material, текстуры отсутствуют в ZIP
+CM_Larger_Swords.zip;Прочее;pack.mcmeta;152;Не встроено: зависимость Composite Material, текстуры отсутствуют в ZIP
+CM_Larger_Swords.zip;Прочее;pack.png;2421;Не встроено: зависимость Composite Material, текстуры отсутствуют в ZIP

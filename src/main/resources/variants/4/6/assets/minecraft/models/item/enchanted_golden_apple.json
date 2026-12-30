@@ -1,0 +1,7 @@
+{
+	"credit": "fertikplugg",
+	"parent": "item/generated",
+	"textures": {
+		"layer0": "item/enchanted_golden_apple"
+        }
+}

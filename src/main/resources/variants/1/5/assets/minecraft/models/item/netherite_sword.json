@@ -1,6 +1,6 @@
 {
-    "parent": "item/sword_util",
-    "textures": {
-        "layer0": "item/netherite_sword"
-    }
+  "parent": "texturemenu:item/internal/s1_v5/sword_util",
+  "textures": {
+    "layer0": "item/netherite_sword"
+  }
 }

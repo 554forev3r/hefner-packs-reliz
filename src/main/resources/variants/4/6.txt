@@ -1,0 +1,4 @@
+assets/minecraft/models/item/enchanted_golden_apple.json
+assets/minecraft/models/item/golden_apple.json
+assets/minecraft/textures/item/enchanted_golden_apple.png
+assets/minecraft/textures/item/golden_apple.png

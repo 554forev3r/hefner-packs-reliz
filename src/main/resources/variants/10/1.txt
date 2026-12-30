@@ -1,0 +1,4 @@
+assets/minecraft/textures/item/diamond_pickaxe.png
+assets/minecraft/textures/item/netherite_hoe.png
+assets/minecraft/textures/item/netherite_pickaxe.png
+assets/minecraft/textures/item/wooden_pickaxe.png

@@ -1,0 +1,2 @@
+assets/minecraft/textures/particle/critical_hit.png
+assets/minecraft/textures/particle/damage.png

@@ -1,2 +1,2 @@
+assets/minecraft/models/item/totem_of_undying.json
 assets/minecraft/textures/item/totem_of_undying.png
-assets/minecraft/sounds/item/totem/use_totem.ogg

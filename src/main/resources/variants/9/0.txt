@@ -1,0 +1,2 @@
+assets/minecraft/textures/item/diamond_axe.png
+assets/minecraft/textures/item/netherite_axe.png

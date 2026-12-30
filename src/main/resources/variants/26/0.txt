@@ -1,0 +1,11 @@
+assets/minecraft/textures/gui/sprites/hud/effect_background.png
+assets/minecraft/textures/gui/sprites/hud/effect_background_ambient.png
+assets/minecraft/textures/gui/sprites/hud/experience_bar_background.png
+assets/minecraft/textures/gui/sprites/hud/experience_bar_progress.png
+assets/minecraft/textures/gui/sprites/hud/heart/full.png
+assets/minecraft/textures/gui/sprites/hud/heart/full_blinking.png
+assets/minecraft/textures/gui/sprites/hud/heart/half.png
+assets/minecraft/textures/gui/sprites/hud/heart/half_blinking.png
+assets/minecraft/textures/gui/sprites/hud/hotbar.png
+assets/minecraft/textures/gui/sprites/hud/hotbar_offhand_left.png
+assets/minecraft/textures/gui/sprites/hud/hotbar_selection.png

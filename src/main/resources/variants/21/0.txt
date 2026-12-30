@@ -1,0 +1,5 @@
+assets/minecraft/textures/item/glass_bottle.png
+assets/minecraft/textures/item/lingering_potion.png
+assets/minecraft/textures/item/potion.png
+assets/minecraft/textures/item/potion_overlay.png
+assets/minecraft/textures/item/splash_potion.png

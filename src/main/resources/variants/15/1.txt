@@ -1,0 +1,2 @@
+assets/minecraft/textures/item/ender_pearl.png
+assets/minecraft/textures/item/ender_pearl.png.mcmeta

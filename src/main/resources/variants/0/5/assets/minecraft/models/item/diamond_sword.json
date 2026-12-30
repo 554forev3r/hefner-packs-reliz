@@ -1,6 +1,6 @@
 {
-    "parent": "item/sword_util",
-    "textures": {
-        "layer0": "item/diamond_sword"
-    }
+  "parent": "texturemenu:item/internal/s0_v5/sword_util",
+  "textures": {
+    "layer0": "item/diamond_sword"
+  }
 }

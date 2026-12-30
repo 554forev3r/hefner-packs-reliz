@@ -1,0 +1,479 @@
+[
+  {
+    "pack": "Alya_Pack_1.0.1.zip",
+    "slot": 1,
+    "category": "Мечи: незеритовые",
+    "index": 6,
+    "label": "Alya",
+    "files": 1,
+    "path": "variants/1/6"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 0,
+    "category": "Мечи: алмазные",
+    "index": 6,
+    "label": "Femme",
+    "files": 1,
+    "path": "variants/0/6"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 1,
+    "category": "Мечи: незеритовые",
+    "index": 7,
+    "label": "Femme",
+    "files": 1,
+    "path": "variants/1/7"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 8,
+    "category": "Мечи: другие",
+    "index": 0,
+    "label": "Femme",
+    "files": 4,
+    "path": "variants/8/0"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 9,
+    "category": "Топоры",
+    "index": 0,
+    "label": "Femme",
+    "files": 2,
+    "path": "variants/9/0"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 10,
+    "category": "Инструменты",
+    "index": 0,
+    "label": "Femme",
+    "files": 6,
+    "path": "variants/10/0"
+  },
+  {
+    "pack": "Darkness_.zip",
+    "slot": 1,
+    "category": "Мечи: незеритовые",
+    "index": 8,
+    "label": "Darkness",
+    "files": 1,
+    "path": "variants/1/8"
+  },
+  {
+    "pack": "Blood-Netherite-Sword.zip",
+    "slot": 1,
+    "category": "Мечи: незеритовые",
+    "index": 9,
+    "label": "Blood",
+    "files": 1,
+    "path": "variants/1/9"
+  },
+  {
+    "pack": "falchion_knife_freehand-1.0.0.zip",
+    "slot": 0,
+    "category": "Мечи: алмазные",
+    "index": 7,
+    "label": "Falchion",
+    "files": 1,
+    "path": "variants/0/7"
+  },
+  {
+    "pack": "falchion_knife_freehand-1.0.0.zip",
+    "slot": 1,
+    "category": "Мечи: незеритовые",
+    "index": 10,
+    "label": "Falchion",
+    "files": 1,
+    "path": "variants/1/10"
+  },
+  {
+    "pack": "falchion_knife_freehand-1.0.0.zip",
+    "slot": 8,
+    "category": "Мечи: другие",
+    "index": 1,
+    "label": "Falchion",
+    "files": 2,
+    "path": "variants/8/1"
+  },
+  {
+    "pack": "falchion_knife_freehand-1.0.0.zip",
+    "slot": 9,
+    "category": "Топоры",
+    "index": 1,
+    "label": "Falchion",
+    "files": 3,
+    "path": "variants/9/1"
+  },
+  {
+    "pack": "falchion_knife_freehand-1.0.0.zip",
+    "slot": 10,
+    "category": "Инструменты",
+    "index": 1,
+    "label": "Falchion",
+    "files": 4,
+    "path": "variants/10/1"
+  },
+  {
+    "pack": "Sayaka Miki Sword 1.21.11.zip",
+    "slot": 1,
+    "category": "Мечи: незеритовые",
+    "index": 11,
+    "label": "Sayaka 3D",
+    "files": 5,
+    "path": "variants/1/11"
+  },
+  {
+    "pack": "Alya_Pack_1.0.1.zip",
+    "slot": 3,
+    "category": "Тотемы",
+    "index": 4,
+    "label": "Alya",
+    "files": 2,
+    "path": "variants/3/4"
+  },
+  {
+    "pack": "Alya_Pack_1.0.1.zip",
+    "slot": 4,
+    "category": "Яблоки",
+    "index": 5,
+    "label": "Alya",
+    "files": 1,
+    "path": "variants/4/5"
+  },
+  {
+    "pack": "Alya_Pack_1.0.1.zip",
+    "slot": 5,
+    "category": "Броня: алмазная",
+    "index": 7,
+    "label": "Alya",
+    "files": 2,
+    "path": "variants/5/7"
+  },
+  {
+    "pack": "Alya_Pack_1.0.1.zip",
+    "slot": 11,
+    "category": "Щиты",
+    "index": 0,
+    "label": "Alya",
+    "files": 2,
+    "path": "variants/11/0"
+  },
+  {
+    "pack": "Alya_Pack_1.0.1.zip",
+    "slot": 12,
+    "category": "Луки / стрелы",
+    "index": 0,
+    "label": "Alya",
+    "files": 1,
+    "path": "variants/12/0"
+  },
+  {
+    "pack": "Alya_Pack_1.0.1.zip",
+    "slot": 13,
+    "category": "Кристаллы",
+    "index": 0,
+    "label": "Alya",
+    "files": 1,
+    "path": "variants/13/0"
+  },
+  {
+    "pack": "Alya_Pack_1.0.1.zip",
+    "slot": 15,
+    "category": "Жемчуг Эндера",
+    "index": 0,
+    "label": "Alya",
+    "files": 2,
+    "path": "variants/15/0"
+  },
+  {
+    "pack": "Alya_Pack_1.0.1.zip",
+    "slot": 16,
+    "category": "Блоки",
+    "index": 0,
+    "label": "Alya",
+    "files": 11,
+    "path": "variants/16/0"
+  },
+  {
+    "pack": "Alya_Pack_1.0.1.zip",
+    "slot": 19,
+    "category": "Еда",
+    "index": 0,
+    "label": "Alya",
+    "files": 1,
+    "path": "variants/19/0"
+  },
+  {
+    "pack": "Alya_Pack_1.0.1.zip",
+    "slot": 26,
+    "category": "HUD",
+    "index": 0,
+    "label": "Alya",
+    "files": 11,
+    "path": "variants/26/0"
+  },
+  {
+    "pack": "Alya_Pack_1.0.1.zip",
+    "slot": 27,
+    "category": "Трезубцы",
+    "index": 0,
+    "label": "Alya",
+    "files": 1,
+    "path": "variants/27/0"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 2,
+    "category": "Булавы",
+    "index": 5,
+    "label": "Femme",
+    "files": 1,
+    "path": "variants/2/5"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 3,
+    "category": "Тотемы",
+    "index": 5,
+    "label": "Femme",
+    "files": 1,
+    "path": "variants/3/5"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 4,
+    "category": "Яблоки",
+    "index": 6,
+    "label": "Femme",
+    "files": 4,
+    "path": "variants/4/6"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 5,
+    "category": "Броня: алмазная",
+    "index": 8,
+    "label": "Femme",
+    "files": 6,
+    "path": "variants/5/8"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 6,
+    "category": "Броня: незеритовая",
+    "index": 7,
+    "label": "Femme",
+    "files": 6,
+    "path": "variants/6/7"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 11,
+    "category": "Щиты",
+    "index": 1,
+    "label": "Femme",
+    "files": 2,
+    "path": "variants/11/1"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 12,
+    "category": "Луки / стрелы",
+    "index": 1,
+    "label": "Femme",
+    "files": 2,
+    "path": "variants/12/1"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 13,
+    "category": "Кристаллы",
+    "index": 1,
+    "label": "Femme",
+    "files": 1,
+    "path": "variants/13/1"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 15,
+    "category": "Жемчуг Эндера",
+    "index": 1,
+    "label": "Femme",
+    "files": 2,
+    "path": "variants/15/1"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 16,
+    "category": "Блоки",
+    "index": 1,
+    "label": "Femme",
+    "files": 39,
+    "path": "variants/16/1"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 19,
+    "category": "Еда",
+    "index": 1,
+    "label": "Femme",
+    "files": 4,
+    "path": "variants/19/1"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 20,
+    "category": "Копья",
+    "index": 0,
+    "label": "Femme",
+    "files": 4,
+    "path": "variants/20/0"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 21,
+    "category": "Зелья",
+    "index": 0,
+    "label": "Femme",
+    "files": 5,
+    "path": "variants/21/0"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 23,
+    "category": "Броня животных",
+    "index": 0,
+    "label": "Femme",
+    "files": 8,
+    "path": "variants/23/0"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 25,
+    "category": "Огонь",
+    "index": 0,
+    "label": "Femme",
+    "files": 4,
+    "path": "variants/25/0"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 26,
+    "category": "HUD",
+    "index": 1,
+    "label": "Femme",
+    "files": 69,
+    "path": "variants/26/1"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 28,
+    "category": "Материалы",
+    "index": 0,
+    "label": "Femme",
+    "files": 4,
+    "path": "variants/28/0"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 29,
+    "category": "Отделка брони",
+    "index": 0,
+    "label": "Femme",
+    "files": 4,
+    "path": "variants/29/0"
+  },
+  {
+    "pack": "Alya_Pack_1.0.1.zip",
+    "slot": 14,
+    "category": "Частицы",
+    "index": 0,
+    "label": "Alya",
+    "files": 2,
+    "path": "variants/14/0"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 14,
+    "category": "Частицы",
+    "index": 1,
+    "label": "Femme",
+    "files": 32,
+    "path": "variants/14/1"
+  },
+  {
+    "pack": "Darkness_.zip",
+    "slot": 14,
+    "category": "Частицы",
+    "index": 2,
+    "label": "Darkness",
+    "files": 1,
+    "path": "variants/14/2"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 18,
+    "category": "Прицел",
+    "index": 0,
+    "label": "Femme",
+    "files": 4,
+    "path": "variants/18/0"
+  },
+  {
+    "pack": "falchion_knife_freehand-1.0.0.zip",
+    "slot": 18,
+    "category": "Прицел",
+    "index": 1,
+    "label": "Falchion",
+    "files": 1,
+    "path": "variants/18/1"
+  },
+  {
+    "pack": "Alya_Pack_1.0.1.zip",
+    "slot": 17,
+    "category": "Блеск чар",
+    "index": 0,
+    "label": "Alya",
+    "files": 4,
+    "path": "variants/17/0"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 17,
+    "category": "Блеск чар",
+    "index": 1,
+    "label": "Femme",
+    "files": 4,
+    "path": "variants/17/1"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 22,
+    "category": "Элитры",
+    "index": 0,
+    "label": "Femme",
+    "files": 1,
+    "path": "variants/22/0"
+  },
+  {
+    "pack": "femme-soul-v2.zip",
+    "slot": 24,
+    "category": "Броня: другая",
+    "index": 0,
+    "label": "Femme",
+    "files": 10,
+    "path": "variants/24/0"
+  },
+  {
+    "pack": "Blood-Netherite-Sword.zip",
+    "slot": 25,
+    "category": "Огонь",
+    "index": 1,
+    "label": "Blood",
+    "files": 9,
+    "path": "variants/25/1"
+  }
+]

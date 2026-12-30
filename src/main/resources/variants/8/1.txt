@@ -1,0 +1,2 @@
+assets/minecraft/textures/item/iron_sword.png
+assets/minecraft/textures/item/wooden_sword.png

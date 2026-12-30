@@ -1,0 +1,2 @@
+assets/minecraft/textures/entity/equipment/humanoid/diamond.png
+assets/minecraft/textures/entity/equipment/humanoid_leggings/diamond.png

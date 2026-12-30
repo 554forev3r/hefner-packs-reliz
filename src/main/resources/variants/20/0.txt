@@ -1,0 +1,4 @@
+assets/minecraft/textures/item/diamond_spear.png
+assets/minecraft/textures/item/diamond_spear_in_hand.png
+assets/minecraft/textures/item/netherite_spear.png
+assets/minecraft/textures/item/netherite_spear_in_hand.png

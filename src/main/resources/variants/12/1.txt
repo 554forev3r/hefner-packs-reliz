@@ -1,0 +1,2 @@
+assets/minecraft/textures/item/tipped_arrow_base.png
+assets/minecraft/textures/item/tipped_arrow_head.png

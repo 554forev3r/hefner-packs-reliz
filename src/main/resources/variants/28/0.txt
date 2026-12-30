@@ -1,0 +1,4 @@
+assets/minecraft/textures/item/diamond.png
+assets/minecraft/textures/item/leather.png
+assets/minecraft/textures/item/netherite_ingot.png
+assets/minecraft/textures/item/netherite_scrap.png

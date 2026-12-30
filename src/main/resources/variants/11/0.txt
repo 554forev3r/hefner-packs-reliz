@@ -1,0 +1,2 @@
+assets/minecraft/models/item/shield.json
+assets/minecraft/models/item/shield_blocking.json

@@ -1,6 +1,6 @@
 {
   "credit": "Made with Blockbench",
-  "parent": "item/handheld",
+  "parent": "texturemenu:item/internal/s2_v1/handheld",
   "textures": {
     "layer0": "item/mace",
     "layer1": "item/mace_glint"

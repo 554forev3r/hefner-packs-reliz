@@ -1,0 +1,5 @@
+assets/minecraft/items/netherite_sword.json
+assets/minecraft/models/item/netherite_sword.json
+assets/minecraft/textures/item/blade.png
+assets/minecraft/textures/item/handle.png
+assets/minecraft/textures/item/shaft.png
