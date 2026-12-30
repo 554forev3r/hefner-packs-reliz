@@ -119,7 +119,7 @@ public class MenuScreen extends Screen {
 
     @Override public void render(GuiGraphics g,int mx,int my,float delta) {
         mouseX=localX(mx); mouseY=localY(my);
-        renderBackground(g,mx,my,delta);
+        // Minecraft 1.21.11 already requests the screen blur before render().
         g.fill(0,0,width,height,0x44070411);
         g.pose().pushMatrix();
         g.pose().translate(left(),top());
