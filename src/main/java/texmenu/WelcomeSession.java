@@ -18,15 +18,28 @@ final class WelcomeSession {
         observe(active);
         if(active==null||shown)return null;
         shown=true;
-        return new Greeting(name,city,System.nanoTime(),WeatherService.request(city));
+        return new Greeting(name,city,WeatherService.request(city));
     }
-    record Greeting(String name,int city,long started,CompletableFuture<WeatherService.Weather> weather){
-        float fade(){
-            double seconds=(System.nanoTime()-started)/1_000_000_000.0;
-            return (float)Math.max(0,Math.min(1,(5-seconds)/.65));
+    static final class Greeting {
+        private final String name;
+        private final int city;
+        private final CompletableFuture<WeatherService.Weather> weather;
+        // Start the five-second hold with the first visible frame, not with
+        // the keypress or network request. Resizing doesn't reset the clock.
+        private long firstFrame=Long.MIN_VALUE;
+        Greeting(String name,int city,CompletableFuture<WeatherService.Weather> weather){
+            this.name=name;this.city=city;this.weather=weather;
         }
-        boolean visible(){return fade()>0;}
-        String time(){return LocalTime.now(MOSCOW).format(CLOCK)+" МСК";}
+        void beginFrame(){
+            if(firstFrame==Long.MIN_VALUE)firstFrame=System.nanoTime();
+        }
+        long elapsed(){
+            return firstFrame==Long.MIN_VALUE?0L:System.nanoTime()-firstFrame;
+        }
+        String name(){return name;}
+        int city(){return city;}
+        String clock(){return LocalTime.now(MOSCOW).format(CLOCK);}
+        String time(){return clock()+" МСК";}
         WeatherService.Weather forecast(){return weather.getNow(new WeatherService.Weather("Загрузка…",""));}
         String cityName(){return city==0?"":WeatherService.CITIES[city].name();}
     }

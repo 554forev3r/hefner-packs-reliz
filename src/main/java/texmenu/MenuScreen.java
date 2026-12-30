@@ -130,11 +130,17 @@ public class MenuScreen extends Screen {
     }
 
     @Override public void render(GuiGraphics g,int mx,int my,float delta) {
-        mouseX=localX(mx); mouseY=localY(my);
+        if(greeting!=null)greeting.beginFrame();
+        float reveal=WelcomeIntro.reveal(greeting);
+        mouseX=reveal<1f?-10000:localX(mx); mouseY=reveal<1f?-10000:localY(my);
         // Minecraft 1.21.11 already requests the screen blur before render().
         g.fill(0,0,width,height,0x44070411);
+        if(reveal<1f){
+            WelcomeIntro.render(g,width,height,greeting,reveal);
+            if(reveal<=0f)return;
+        }
         g.pose().pushMatrix();
-        g.pose().translate(left(),top());
+        g.pose().translate(left(),top()+height*(1f-reveal));
         g.pose().scale(scale(),scale());
         int radius=UiSettings.radius;
         if (UiSettings.glow) {
@@ -249,9 +255,7 @@ public class MenuScreen extends Screen {
     private void drawRight(GuiGraphics g) {
         int x=RIGHT+7;
         art(g,"emblem",x+17,settings?66:78,63,63,126,126);
-        if(!settings && greeting!=null && greeting.visible()){
-            drawGreeting(g,x+46);
-        } else if(!settings){
+        if(!settings){
             center(g,"Hefner packs",x+46,151,accent());
             g.fill(x+8,165,W-10,166,alpha(accent(),130));
             center(g,"Лучшие паки",x+46,177,WHITE);
@@ -267,19 +271,6 @@ public class MenuScreen extends Screen {
         float factor=Math.min(1f,maxWidth/(float)Math.max(1,font.width(text)));
         g.pose().pushMatrix();g.pose().translate(x,y);g.pose().scale(factor,factor);
         g.drawCenteredString(font,text,0,0,color);g.pose().popMatrix();
-    }
-    private void drawGreeting(GuiGraphics g,int x){
-        int a=Math.round(greeting.fade()*255);
-        if(a<5)return;
-        scaledCenter(g,"Welcome,",x,148,88,alpha(accent(),a));
-        scaledCenter(g,greeting.name(),x,164,90,alpha(WHITE,a));
-        g.fill(x-39,178,x+39,179,alpha(accent(),a/2));
-        center(g,greeting.time(),x,187,alpha(WHITE,a));
-        WeatherService.Weather weather=greeting.forecast();
-        scaledCenter(g,greeting.cityName(),x,209,88,alpha(MUTED,a));
-        scaledCenter(g,weather.temperature(),x,222,88,alpha(WHITE,a));
-        scaledCenter(g,weather.conditions(),x,235,88,alpha(MUTED,a));
-        if(greeting.city()!=0)scaledCenter(g,"Open-Meteo",x,248,88,alpha(MUTED,a));
     }
     private float signProgress(){
         float t=Math.max(0,Math.min(1,(System.nanoTime()-signChanged)/250_000_000f));
@@ -406,7 +397,7 @@ public class MenuScreen extends Screen {
         round(g,0,0,W,H,UiSettings.radius,0xB5080610);
         outline(g,145,99,290,125,12,accent(),0xFF181127);
         title(g,"Hefner packs",164,116,1.6f,accent());
-        label(g,"Версия 1.3.0 • Minecraft 1.21.11",164,143,WHITE);
+        label(g,"Версия 1.3.1 • Minecraft 1.21.11",164,143,WHITE);
         label(g,"Fabric • Открыть меню: Right Shift",164,159,MUTED);
         button(g,251,187,78,22,"Закрыть",true);
     }
@@ -422,6 +413,7 @@ public class MenuScreen extends Screen {
     }
 
     @Override public boolean mouseClicked(MouseButtonEvent event,boolean doubleClick) {
+        if(WelcomeIntro.reveal(greeting)<1f)return true;
         if(event.button()!=0)return false;
         int x=localX(event.x()),y=localY(event.y());
         if(info){if(inside(x,y,251,187,78,22)||!inside(x,y,145,99,290,125))info=false;return true;}
@@ -450,7 +442,7 @@ public class MenuScreen extends Screen {
             if(inside(x,y,LEFT+12,257,167,20)){UiSettings.reset();status("Сброшено");return true;}
             if(inside(x,y,LEFT+184,257,169,20)){status(UiSettings.save()?"Сохранено":"Ошибка записи");return true;}
             if(inside(x,y,LEFT+12,281,167,20)){info=true;return true;}
-            if(inside(x,y,LEFT+184,281,169,20)){UiSettings.classic=true;UiSettings.save();minecraft.setScreen(new LegacyMenuScreen(changed,greeting));return true;}
+            if(inside(x,y,LEFT+184,281,169,20)){UiSettings.classic=true;UiSettings.save();minecraft.setScreen(new LegacyMenuScreen(changed));return true;}
             return false;
         }
         int[] slots=TAB_SLOTS[tab];

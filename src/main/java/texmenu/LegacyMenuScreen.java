@@ -50,6 +50,15 @@ public class LegacyMenuScreen extends Screen {
     }
 
     @Override public void render(GuiGraphics g,int mouseX,int mouseY,float delta){
+        if(greeting!=null)greeting.beginFrame();
+        float reveal=WelcomeIntro.reveal(greeting);
+        if(reveal<1f){
+            WelcomeIntro.render(g,width,height,greeting,reveal);
+            if(reveal<=0f)return;
+            mouseX=mouseY=-10000;
+        }
+        g.pose().pushMatrix();
+        g.pose().translate(0f,height*(1f-reveal));
         int x=left(),y=top();
         box(g,x,y,W,28,0xF0100C18);box(g,x,y+34,W,H-34,0xEC100C18);
         button(g,x+3,y+4,17,20,"<",false);button(g,x+310,y+4,17,20,">",false);
@@ -82,23 +91,15 @@ public class LegacyMenuScreen extends Screen {
         }else g.drawString(font,"Вариантов: "+count,x+11,y+251,0xFFB98CFF);
         button(g,x+196,y+246,62,18,"Обычная",false);
         button(g,x+268,y+246,54,18,"Готово",true);
-        if(greeting!=null&&greeting.visible()){
-            int a=Math.round(255*greeting.fade()),gx=Math.max(4,width-165),gy=4;
-            int ink=a<<24|0xF5F0FF;
-            box(g,gx,gy,161,49,(a*9/10)<<24|0x221635);
-            g.drawCenteredString(font,fit("Welcome, "+greeting.name(),154),gx+80,gy+5,ink);
-            g.drawCenteredString(font,greeting.time(),gx+80,gy+16,ink);
-            var weather=greeting.forecast();
-            g.drawCenteredString(font,fit((greeting.cityName().isEmpty()?"":greeting.cityName()+" · ")+weather.temperature(),154),gx+80,gy+27,ink);
-            g.drawCenteredString(font,fit(weather.conditions()+(greeting.city()!=0?" · Open-Meteo":""),154),gx+80,gy+38,ink);
-        }
+        g.pose().popMatrix();
     }
 
     @Override public boolean mouseClicked(MouseButtonEvent event,boolean doubleClick){
+        if(WelcomeIntro.reveal(greeting)<1f)return true;
         if(event.button()!=0)return false;
         double mx=event.x(),my=event.y();int x=left(),y=top();
         if(inside(mx,my,x+240,y+36,80,15)){
-            UiSettings.classic=false;UiSettings.save();minecraft.setScreen(new MenuScreen(changed,greeting));return true;
+            UiSettings.classic=false;UiSettings.save();minecraft.setScreen(new MenuScreen(changed));return true;
         }
         if(inside(mx,my,x+3,y+4,17,20)){sidePage=(sidePage+Catalog.tabPages()-1)%Catalog.tabPages();return true;}
         if(inside(mx,my,x+310,y+4,17,20)){sidePage=(sidePage+1)%Catalog.tabPages();return true;}
