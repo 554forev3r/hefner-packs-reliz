@@ -11,7 +11,6 @@ final class UiSettings {
     private static final Path FILE = FabricLoader.getInstance().getConfigDir().resolve("hefner-ui.properties");
     static int opacity = 80, size = 100, snow = 100, radius = 12, theme = 0;
     static boolean glow = true, classic = false, secretTotem = false;
-    static int weatherCity = 1;
     static final String[] THEMES = {"Фиолетовая", "Голубая", "Красная", "Белая"};
     static final int[] COLORS = {0xFFB347FF, 0xFF39B8FF, 0xFFFF506D, 0xFFE1F3FF};
 
@@ -28,7 +27,6 @@ final class UiSettings {
                 glow = Boolean.parseBoolean(p.getProperty("glow", "true"));
                 classic = Boolean.parseBoolean(p.getProperty("classic", "false"));
                 secretTotem = Boolean.parseBoolean(p.getProperty("secretTotem", "false"));
-                weatherCity = number(p, "weatherCity", 1, 0, WeatherService.CITIES.length - 1);
             } catch (Exception e) { e.printStackTrace(); }
         }
     }
@@ -39,7 +37,7 @@ final class UiSettings {
     }
 
     static void reset() {
-        opacity = 80; size = 100; snow = 100; radius = 12; theme = 0; glow = true; classic = false; weatherCity = 1;
+        opacity = 80; size = 100; snow = 100; radius = 12; theme = 0; glow = true; classic = false;
     }
 
     static boolean save() {
@@ -52,7 +50,6 @@ final class UiSettings {
         p.setProperty("glow", "" + glow);
         p.setProperty("classic", "" + classic);
         p.setProperty("secretTotem", "" + secretTotem);
-        p.setProperty("weatherCity", "" + weatherCity);
         try {
             Files.createDirectories(FILE.getParent());
             try (Writer out = Files.newBufferedWriter(FILE)) { p.store(out, "Hefner packs UI"); }

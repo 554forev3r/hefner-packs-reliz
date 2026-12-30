@@ -14,7 +14,6 @@ public class MenuScreen extends Screen {
     private static final int WHITE = 0xFFF5F0FF, MUTED = 0xFFBEB2D4;
     private static final String[] TABS = Catalog.TABS;
     private static final int[][] TAB_SLOTS = Catalog.TAB_SLOTS;
-    private static final String[] TAB_ART = {"sword","mace","totem","apple","armor","cloud"};
     private static final float[] SNOW_X = new float[80], SNOW_Y = new float[80], SNOW_SPEED = new float[80];
     static {
         Random random = new Random(554);
@@ -24,11 +23,12 @@ public class MenuScreen extends Screen {
     }
 
     private static int tab = 0;
-    private int sidebarPage = tab / Catalog.TABS_PER_PAGE;
+    private static final int SIDE_TOP=8, SIDE_HEIGHT=199;
+    private final SidebarScroll sidebar=new SidebarScroll(TABS.length,SIDE_HEIGHT,tab);
+    private final OpenMotion motion=new OpenMotion();
     private int section = 0, variantPage = 0;
     private static final int PAGE_SIZE = 20;
     private boolean changed, settings, info;
-    private final WelcomeSession.Greeting greeting;
     private boolean signShown, treeLights, snowBoost;
     private long signChanged, snowballStarted, giftUntil, unlockUntil;
     private float signFrom;
@@ -42,20 +42,18 @@ public class MenuScreen extends Screen {
     private int mouseX, mouseY;
 
     public MenuScreen() { this(false); }
-    public MenuScreen(boolean changed) { this(changed, null); }
-    public MenuScreen(boolean changed, WelcomeSession.Greeting greeting) {
+    public MenuScreen(boolean changed) {
         super(Component.literal("Hefner packs"));
         this.changed = changed;
-        this.greeting = greeting;
     }
 
     private float scale() {
         if (dragging >= 0) return dragScale;
         float fit = Math.min((width - 12f) / W, (height - 12f) / H);
-        return Math.max(0.05f, Math.min(fit, fit * .92f * UiSettings.size / 100f));
+        return Math.max(0.05f, Math.min(fit, fit * .92f * UiSettings.size / 100f)*motion.scale());
     }
     private float left() { return (width - W * scale()) / 2f; }
-    private float top() { return (height - H * scale()) / 2f; }
+    private float top() { return (height - H * scale()) / 2f + motion.lift(); }
     private int localX(double x) { return (int)Math.floor((x - left()) / scale()); }
     private int localY(double y) { return (int)Math.floor((y - top()) / scale()); }
 
@@ -111,13 +109,13 @@ public class MenuScreen extends Screen {
         g.fill(x,y+r,x+1,y+h-r,color);g.fill(x+w-1,y+r,x+w,y+h-r,color);
     }
 
-    private void label(GuiGraphics g, String text, int x, int y, int color) { g.drawString(font,text,x,y,color); }
-    private void center(GuiGraphics g, String text, int x, int y, int color) { g.drawCenteredString(font,text,x,y,color); }
+    private void label(GuiGraphics g, String text, int x, int y, int color) { UiFont.draw(g,font,text,x,y,color); }
+    private void center(GuiGraphics g, String text, int x, int y, int color) { UiFont.center(g,font,text,x,y,color); }
     private void title(GuiGraphics g, String text, int x, int y, float scale, int color) {
         g.pose().pushMatrix();
         g.pose().translate(x,y);
         g.pose().scale(scale,scale);
-        g.drawString(font,text,0,0,color);
+        UiFont.draw(g,font,text,0,0,color);
         g.pose().popMatrix();
     }
     private void art(GuiGraphics g, String name, int x, int y, int w, int h, int sourceW, int sourceH) {
@@ -130,17 +128,13 @@ public class MenuScreen extends Screen {
     }
 
     @Override public void render(GuiGraphics g,int mx,int my,float delta) {
-        if(greeting!=null)greeting.beginFrame();
-        float reveal=WelcomeIntro.reveal(greeting);
-        mouseX=reveal<1f?-10000:localX(mx); mouseY=reveal<1f?-10000:localY(my);
-        // Minecraft 1.21.11 already requests the screen blur before render().
-        g.fill(0,0,width,height,0x44070411);
-        if(reveal<1f){
-            WelcomeIntro.render(g,width,height,greeting,reveal);
-            if(reveal<=0f)return;
-        }
+        motion.beginFrame();
+        sidebar.frame();
+        mouseX=motion.ready()?localX(mx):-10000; mouseY=motion.ready()?localY(my):-10000;
+        // The menu is visible immediately; only its position and size animate.
+        g.fill(0,0,width,height,alpha(0xFF070411,Math.round(68*motion.eased())));
         g.pose().pushMatrix();
-        g.pose().translate(left(),top()+height*(1f-reveal));
+        g.pose().translate(left(),top());
         g.pose().scale(scale(),scale());
         int radius=UiSettings.radius;
         if (UiSettings.glow) {
@@ -183,7 +177,7 @@ public class MenuScreen extends Screen {
     private void drawHeader(GuiGraphics g) {
         title(g,"Hefner packs",LEFT+12,9,1.7f,accent());
         String name=minecraft!=null?minecraft.getUser().getName():"";
-        label(g,settings?"Настройки":"Welcome "+name+" - "+Catalog.role(name),LEFT+12,29,MUTED);
+        label(g,settings?"Настройки":name+" - "+Catalog.role(name),LEFT+12,29,MUTED);
         outline(g,393,8,28,28,14,snowBoost?accent():shade(.32f),hover(393,8,28,28)?shade(.38f):0xFF161027);
         art(g,"cloud",395,10,24,23,52,48);
         iconButton(g,434,8,"gear",settings);
@@ -195,28 +189,30 @@ public class MenuScreen extends Screen {
         art(g,icon,x+4,y+4,20,20,40,40);
     }
     private void drawSidebar(GuiGraphics g) {
-        int start=sidebarPage*Catalog.TABS_PER_PAGE;
-        for(int i=0;i<Catalog.TABS_PER_PAGE && start+i<TABS.length;i++){
-            int t=start+i,y=8+i*30;
-            boolean active=!settings&&t==tab;
-            if(active || hover(8,y,90,28)) outline(g,8,y,90,28,8,active?accent():shade(.32f),active?shade(.66f):shade(.2f));
-            if(t<TAB_ART.length) art(g,TAB_ART[t],13,y+2,26,24,52,48);
-            else if(Skins.count(TAB_SLOTS[t][0])>0) skin(g,TAB_SLOTS[t][0],0,14,y+2,24);
-            label(g,fit(TABS[t],54),44,y+10,WHITE);
-        }
-        button(g,8,190,23,17,"<",false);
-        center(g,(sidebarPage+1)+"/"+Catalog.tabPages(),53,195,MUTED);
-        button(g,75,190,23,17,">",false);
+        g.enableScissor(8,SIDE_TOP,104,SIDE_TOP+SIDE_HEIGHT);
+        try{
+            for(int t=0;t<TABS.length;t++){
+                int y=sidebar.rowY(t,SIDE_TOP);
+                if(y+28<=SIDE_TOP||y>=SIDE_TOP+SIDE_HEIGHT)continue;
+                boolean active=!settings&&t==tab;
+                boolean hovered=mouseY>=SIDE_TOP&&mouseY<SIDE_TOP+SIDE_HEIGHT&&hover(8,y,90,28);
+                if(active||hovered)outline(g,8,y,90,28,8,active?accent():shade(.32f),active?shade(.66f):shade(.2f));
+                CategoryIcons.draw(g,minecraft,t,15,y+3,22);
+                label(g,fit(TABS[t],54),43,y+9,WHITE);
+            }
+        }finally{g.disableScissor();}
+        round(g,100,SIDE_TOP,3,SIDE_HEIGHT,1,shade(.21f));
+        round(g,100,sidebar.thumbY(SIDE_TOP),3,sidebar.thumbHeight(),1,alpha(accent(),185));
     }
 
     private String fit(String value,int maxWidth){
-        if(font.width(value)<=maxWidth)return value;
+        if(UiFont.width(font,value)<=maxWidth)return value;
         String result=value;
-        while(!result.isEmpty() && font.width(result+"…")>maxWidth)result=result.substring(0,result.length()-1);
+        while(!result.isEmpty() && UiFont.width(font,result+"…")>maxWidth)result=result.substring(0,result.length()-1);
         return result+"…";
     }
     private void switchTab(int t){
-        tab=t;sidebarPage=t/Catalog.TABS_PER_PAGE;section=0;variantPage=0;
+        tab=t;section=0;variantPage=0;
     }
     private int currentSlot(){return TAB_SLOTS[tab][section];}
     private int chipWidth(){return (RIGHT-LEFT-28)/TAB_SLOTS[tab].length;}
@@ -268,9 +264,9 @@ public class MenuScreen extends Screen {
         }
     }
     private void scaledCenter(GuiGraphics g,String text,int x,int y,int maxWidth,int color) {
-        float factor=Math.min(1f,maxWidth/(float)Math.max(1,font.width(text)));
+        float factor=Math.min(1f,maxWidth/(float)Math.max(1,UiFont.width(font,text)));
         g.pose().pushMatrix();g.pose().translate(x,y);g.pose().scale(factor,factor);
-        g.drawCenteredString(font,text,0,0,color);g.pose().popMatrix();
+        UiFont.center(g,font,text,0,0,color);g.pose().popMatrix();
     }
     private float signProgress(){
         float t=Math.max(0,Math.min(1,(System.nanoTime()-signChanged)/250_000_000f));
@@ -384,9 +380,7 @@ public class MenuScreen extends Screen {
         }
         center(g,UiSettings.THEMES[UiSettings.theme],SX+116,190,WHITE);
         slider(g,213,"Скругление рамок",UiSettings.radius,0,20,"px");
-        group(g,235,77,"");
-        label(g,"Погода (Open-Meteo)",LEFT+16,241,WHITE);
-        button(g,LEFT+184,238,169,15,fit(WeatherService.CITIES[UiSettings.weatherCity].name()+"  >",160),false);
+        group(g,235,77,"Дополнительно");
         button(g,LEFT+12,257,167,20,"Сброс настроек",false);
         button(g,LEFT+184,257,169,20,"Сохранить настройки",true);
         button(g,LEFT+12,281,167,20,"Информация о версии",false);
@@ -397,7 +391,7 @@ public class MenuScreen extends Screen {
         round(g,0,0,W,H,UiSettings.radius,0xB5080610);
         outline(g,145,99,290,125,12,accent(),0xFF181127);
         title(g,"Hefner packs",164,116,1.6f,accent());
-        label(g,"Версия 1.3.1 • Minecraft 1.21.11",164,143,WHITE);
+        label(g,"Версия 1.3.2 • Minecraft 1.21.11",164,143,WHITE);
         label(g,"Fabric • Открыть меню: Right Shift",164,159,MUTED);
         button(g,251,187,78,22,"Закрыть",true);
     }
@@ -413,7 +407,7 @@ public class MenuScreen extends Screen {
     }
 
     @Override public boolean mouseClicked(MouseButtonEvent event,boolean doubleClick) {
-        if(WelcomeIntro.reveal(greeting)<1f)return true;
+        if(!motion.ready())return true;
         if(event.button()!=0)return false;
         int x=localX(event.x()),y=localY(event.y());
         if(info){if(inside(x,y,251,187,78,22)||!inside(x,y,145,99,290,125))info=false;return true;}
@@ -421,18 +415,11 @@ public class MenuScreen extends Screen {
         if(inside(x,y,544,8,28,28)){onClose();return true;}
         if(inside(x,y,434,8,28,28)){settings=!settings;if(!settings)UiSettings.save();return true;}
         if(inside(x,y,473,8,28,28)){info=true;return true;}
-        if(inside(x,y,8,190,23,17)){sidebarPage=(sidebarPage+Catalog.tabPages()-1)%Catalog.tabPages();return true;}
-        if(inside(x,y,75,190,23,17)){sidebarPage=(sidebarPage+1)%Catalog.tabPages();return true;}
-        for(int i=0;i<Catalog.TABS_PER_PAGE;i++){
-            int target=sidebarPage*Catalog.TABS_PER_PAGE+i;
-            if(target<TABS.length && inside(x,y,8,8+i*30,90,28)){
-                if(settings)UiSettings.save();settings=false;switchTab(target);return true;
-            }
+        if(x>=8&&x<98){
+            int target=sidebar.hit(y,SIDE_TOP);
+            if(target>=0){if(settings)UiSettings.save();settings=false;switchTab(target);return true;}
         }
         if(settings){
-            if(inside(x,y,LEFT+184,238,169,15)){
-                UiSettings.weatherCity=(UiSettings.weatherCity+1)%WeatherService.CITIES.length;UiSettings.save();return true;
-            }
             int[] rows={77,99,143,213};
             for(int i=0;i<rows.length;i++)if(inside(x,y,SX-7,rows[i]-4,SW+14,22)){
                 dragScale=scale();dragging=i;setSlider(i,x);return true;
@@ -461,6 +448,19 @@ public class MenuScreen extends Screen {
         }
         if(inside(x,y,RIGHT-139,H-36,64,22)){Skins.choose(slot,-1);changed=true;return true;}
         if(inside(x,y,RIGHT-69,H-36,63,22)){onClose();return true;}
+        return false;
+    }
+    @Override public boolean mouseScrolled(double mx,double my,double horizontal,double vertical){
+        if(!motion.ready()||info)return true;
+        int x=localX(mx),y=localY(my);
+        if(inside(x,y,8,SIDE_TOP,96,SIDE_HEIGHT)){
+            sidebar.scroll(vertical);return true;
+        }
+        if(!settings&&inside(x,y,LEFT,HEADER,RIGHT-LEFT,H-HEADER)){
+            int pages=Catalog.variantPages(currentSlot(),PAGE_SIZE);
+            if(vertical!=0&&pages>1)variantPage=Math.max(0,Math.min(pages-1,variantPage+(vertical<0?1:-1)));
+            return true;
+        }
         return false;
     }
     @Override public boolean mouseDragged(MouseButtonEvent event,double dx,double dy) {
