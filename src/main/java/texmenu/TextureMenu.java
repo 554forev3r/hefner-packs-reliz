@@ -17,7 +17,7 @@ public class TextureMenu implements ClientModInitializer {
                 "key.texturemenu.open", InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_RIGHT_SHIFT, category));
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             while (key.consumeClick()) {
-                if (client.screen == null) client.setScreen(new MenuScreen());
+                if (client.screen == null) client.setScreen(UiSettings.classic ? new LegacyMenuScreen(false) : new MenuScreen());
             }
         });
     }
