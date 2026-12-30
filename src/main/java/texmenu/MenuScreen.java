@@ -28,6 +28,13 @@ public class MenuScreen extends Screen {
     private int section = 0, variantPage = 0;
     private static final int PAGE_SIZE = 20;
     private boolean changed, settings, info;
+    private final WelcomeSession.Greeting greeting;
+    private boolean signShown, treeLights, snowBoost;
+    private long signChanged, snowballStarted, giftUntil, unlockUntil;
+    private float signFrom;
+    private int logoClicks, giftTotem, giftCaption;
+    private final Random random = new Random();
+    private static final String[] GIFT_CAPTIONS = {"Тотем снова спас!", "Когда осталось полсердца", "План Б: тотем", "Ещё один шанс"};
     private int dragging = -1;
     private float dragScale;
     private String status = "";
@@ -35,9 +42,11 @@ public class MenuScreen extends Screen {
     private int mouseX, mouseY;
 
     public MenuScreen() { this(false); }
-    public MenuScreen(boolean changed) {
+    public MenuScreen(boolean changed) { this(changed, null); }
+    public MenuScreen(boolean changed, WelcomeSession.Greeting greeting) {
         super(Component.literal("Hefner packs"));
         this.changed = changed;
+        this.greeting = greeting;
     }
 
     private float scale() {
@@ -143,6 +152,7 @@ public class MenuScreen extends Screen {
         drawRight(g);
         art(g,"tree",5,H-115,96,110,192,220);
         art(g,"snowman",W-36,H-41,31,37,62,74);
+        drawEasterEggs(g);
         border(g,0,0,W,H,radius,alpha(accent(),220));
         if (info) drawInfo(g);
         g.pose().popMatrix();
@@ -150,9 +160,10 @@ public class MenuScreen extends Screen {
 
     private void drawSnow(GuiGraphics g) {
         double time=System.nanoTime()/1_000_000_000.0;
-        for (int i=0;i<(int)(SNOW_X.length*UiSettings.snow/100f);i++) {
-            int x=8+(int)((SNOW_X[i]*(W-16)+Math.sin(time*.6+i)*5+W)%(W-16));
-            int y=6+(int)((SNOW_Y[i]*(H-16)+time*SNOW_SPEED[i])%(H-16));
+        for (int i=0;i<(int)(SNOW_X.length*(snowBoost?1.6f:1f)*(snowBoost?Math.max(45,UiSettings.snow):UiSettings.snow)/100f);i++) {
+            int n=i%SNOW_X.length;
+            int x=8+(int)((SNOW_X[n]*(W-16)+Math.sin(time*.6+i)*5+W+37*(i/SNOW_X.length))%(W-16));
+            int y=6+(int)((SNOW_Y[n]*(H-16)+time*SNOW_SPEED[n]+53*(i/SNOW_X.length))%(H-16));
             int r=i%5==0?5:i%3==0?3:1;
             int color=alpha(mix(accent(),0xFFDCD9FF,.65f),i%5==0?145:70);
             g.fill(x-r,y,x+r+1,y+1,color); g.fill(x,y-r,x+1,y+r+1,color);
@@ -167,6 +178,8 @@ public class MenuScreen extends Screen {
         title(g,"Hefner packs",LEFT+12,9,1.7f,accent());
         String name=minecraft!=null?minecraft.getUser().getName():"";
         label(g,settings?"Настройки":"Welcome "+name+" - "+Catalog.role(name),LEFT+12,29,MUTED);
+        outline(g,393,8,28,28,14,snowBoost?accent():shade(.32f),hover(393,8,28,28)?shade(.38f):0xFF161027);
+        art(g,"cloud",395,10,24,23,52,48);
         iconButton(g,434,8,"gear",settings);
         iconButton(g,473,8,"info",info);
         iconButton(g,544,8,"close",false);
@@ -236,17 +249,114 @@ public class MenuScreen extends Screen {
     private void drawRight(GuiGraphics g) {
         int x=RIGHT+7;
         art(g,"emblem",x+17,settings?66:78,63,63,126,126);
-        if(!settings){
+        if(!settings && greeting!=null && greeting.visible()){
+            drawGreeting(g,x+46);
+        } else if(!settings){
             center(g,"Hefner packs",x+46,151,accent());
             g.fill(x+8,165,W-10,166,alpha(accent(),130));
             center(g,"Лучшие паки",x+46,177,WHITE);
             center(g,"для твоего",x+46,189,WHITE);
             center(g,"комфорта!",x+46,201,WHITE);
             g.fill(x+8,216,W-10,217,alpha(accent(),130));
-            center(g,"Made with love",x+46,242,accent());
-            center(g,"by sosonut554",x+46,254,accent());
-            center(g,"♥",x+46,268,accent());
+            center(g,"Made with love",x+46,231,accent());
+            center(g,"by sosonut554",x+46,243,accent());
+            center(g,"♥",x+46,255,accent());
         }
+    }
+    private void scaledCenter(GuiGraphics g,String text,int x,int y,int maxWidth,int color) {
+        float factor=Math.min(1f,maxWidth/(float)Math.max(1,font.width(text)));
+        g.pose().pushMatrix();g.pose().translate(x,y);g.pose().scale(factor,factor);
+        g.drawCenteredString(font,text,0,0,color);g.pose().popMatrix();
+    }
+    private void drawGreeting(GuiGraphics g,int x){
+        int a=Math.round(greeting.fade()*255);
+        if(a<5)return;
+        scaledCenter(g,"Welcome,",x,148,88,alpha(accent(),a));
+        scaledCenter(g,greeting.name(),x,164,90,alpha(WHITE,a));
+        g.fill(x-39,178,x+39,179,alpha(accent(),a/2));
+        center(g,greeting.time(),x,187,alpha(WHITE,a));
+        WeatherService.Weather weather=greeting.forecast();
+        scaledCenter(g,greeting.cityName(),x,209,88,alpha(MUTED,a));
+        scaledCenter(g,weather.temperature(),x,222,88,alpha(WHITE,a));
+        scaledCenter(g,weather.conditions(),x,235,88,alpha(MUTED,a));
+        if(greeting.city()!=0)scaledCenter(g,"Open-Meteo",x,248,88,alpha(MUTED,a));
+    }
+    private float signProgress(){
+        float t=Math.max(0,Math.min(1,(System.nanoTime()-signChanged)/250_000_000f));
+        return signFrom+((signShown?1f:0f)-signFrom)*t*t*(3-2*t);
+    }
+    private void drawEasterEggs(GuiGraphics g){
+        // Stone, carved inscription and snow cap, all inside the existing winter window.
+        int x=496,y=H-44;
+        g.fill(x-2,y+35,x+40,y+38,0xFF332B50);
+        g.fill(x+2,y+5,x+36,y+35,0xFF55566B);
+        g.fill(x+5,y+2,x+33,y+35,0xFF9495AB);
+        g.fill(x+7,y+5,x+31,y+34,0xFFB9BACA);
+        g.fill(x+3,y+2,x+35,y+5,0xFFF5F1FF);
+        g.fill(x+8,y,x+30,y+3,0xFFD9D9FA);
+        g.fill(x-1,y+34,x+39,y+37,0xFFE6E3FB);
+        scaledCenter(g,"Fun Time",x+19,y+8,31,0xFF292A3D);
+        scaledCenter(g,"2023",x+19,y+17,30,0xFF292A3D);
+        scaledCenter(g,"RIP",x+19,y+25,30,0xFF292A3D);
+        float sign=signProgress();
+        if(sign>.01f){
+            int sy=H-41-Math.round(22*sign);
+            int a=Math.round(255*sign);
+            g.fill(W-23,sy+14,W-20,sy+29,alpha(0xFF6D432D,a));
+            outline(g,W-81,sy,74,18,3,alpha(0xFFD6AF75,a),alpha(0xFF563D34,a));
+            scaledCenter(g,"sosonut554",W-44,sy+5,66,alpha(WHITE,a));
+        }else if(hover(x-2,y,42,38)){
+            outline(g,W-100,H-65,91,18,5,shade(.42f),0xFF20162E);
+            center(g,"Помним 2023",W-54,H-60,WHITE);
+        }
+        if(treeLights){
+            int[][] lights={{50,230},{39,244},{61,247},{27,262},{70,270},{43,283},{16,294},{80,287}};
+            int[] colors={0xFFFFDD55,0xFFFF5989,0xFF8CFFBD,0xFFC993FF};
+            for(int i=0;i<lights.length;i++){
+                int lx=lights[i][0],ly=lights[i][1],c=colors[i%colors.length];
+                round(g,lx-4,ly-4,9,9,4,alpha(c,80));round(g,lx-2,ly-2,5,5,2,c);
+            }
+        }
+        float ball=(System.nanoTime()-snowballStarted)/650_000_000f;
+        if(snowballStarted!=0&&ball>=0&&ball<1){
+            int tx=Math.max(9,Math.min(W-9,mouseX)),ty=Math.max(9,Math.min(H-9,mouseY));
+            int bx=Math.round(82+(tx-82)*ball),by=Math.max(5,Math.round(290+(ty-290)*ball-(float)Math.sin(ball*Math.PI)*40));
+            round(g,bx-4,by-4,9,9,4,0xFFFAF8FF);g.fill(bx-2,by+2,bx+3,by+4,0xFFCBC1E8);
+        }
+        long now=System.currentTimeMillis();
+        if(now<giftUntil){
+            outline(g,111,H-87,180,47,7,accent(),0xFF211833);
+            skin(g,3,giftTotem,116,H-83,36);
+            label(g,fit(GIFT_CAPTIONS[giftCaption],132),155,H-76,WHITE);
+            label(g,fit(Skins.name(3,giftTotem),128),155,H-63,MUTED);
+        }
+        if(now<unlockUntil){
+            outline(g,190,48,222,24,7,accent(),0xFF20122F);
+            center(g,"Открыт секретный тотем!",301,56,WHITE);
+        }
+    }
+    private boolean clickEasterEgg(int x,int y){
+        if(inside(x,y,W-36,H-41,31,37)){
+            signFrom=signProgress();signShown=!signShown;signChanged=System.nanoTime();return true;
+        }
+        if(inside(x,y,69,H-43,30,38)){
+            snowballStarted=System.nanoTime();return true;
+        }
+        if(inside(x,y,15,H-28,53,24)){
+            giftTotem=random.nextInt(4);giftCaption=random.nextInt(GIFT_CAPTIONS.length);
+            giftUntil=System.currentTimeMillis()+2600;return true;
+        }
+        if(inside(x,y,5,H-115,96,87)){
+            treeLights=!treeLights;return true;
+        }
+        if(inside(x,y,393,8,28,28)){snowBoost=!snowBoost;return true;}
+        if(inside(x,y,LEFT+12,9,180,18)||inside(x,y,RIGHT+24,settings?66:78,63,63)){
+            if(!UiSettings.secretTotem&&++logoClicks>=5){
+                UiSettings.secretTotem=true;UiSettings.save();unlockUntil=System.currentTimeMillis()+3000;
+            }
+            return true;
+        }
+        return false;
     }
     private void button(GuiGraphics g,int x,int y,int w,int h,String name,boolean primary) {
         outline(g,x,y,w,h,Math.min(8,UiSettings.radius),primary?accent():shade(.4f),primary?shade(hover(x,y,w,h)?.8f:.64f):hover(x,y,w,h)?shade(.32f):shade(.12f));
@@ -283,18 +393,20 @@ public class MenuScreen extends Screen {
         }
         center(g,UiSettings.THEMES[UiSettings.theme],SX+116,190,WHITE);
         slider(g,213,"Скругление рамок",UiSettings.radius,0,20,"px");
-        group(g,235,71,"★  Дополнительно");
-        button(g,LEFT+12,253,167,21,"Сброс настроек",false);
-        button(g,LEFT+184,253,169,21,"Сохранить настройки",true);
-        button(g,LEFT+12,279,167,21,"Информация о версии",false);
-        button(g,LEFT+184,279,169,21,"Вернуть стандартный вид",false);
+        group(g,235,77,"");
+        label(g,"Погода (Open-Meteo)",LEFT+16,241,WHITE);
+        button(g,LEFT+184,238,169,15,fit(WeatherService.CITIES[UiSettings.weatherCity].name()+"  >",160),false);
+        button(g,LEFT+12,257,167,20,"Сброс настроек",false);
+        button(g,LEFT+184,257,169,20,"Сохранить настройки",true);
+        button(g,LEFT+12,281,167,20,"Информация о версии",false);
+        button(g,LEFT+184,281,169,20,"Вернуть стандартный вид",false);
         if(System.currentTimeMillis()<statusUntil) center(g,status,RIGHT+50,164,accent());
     }
     private void drawInfo(GuiGraphics g) {
         round(g,0,0,W,H,UiSettings.radius,0xB5080610);
         outline(g,145,99,290,125,12,accent(),0xFF181127);
         title(g,"Hefner packs",164,116,1.6f,accent());
-        label(g,"Версия 1.2.0 • Minecraft 1.21.11",164,143,WHITE);
+        label(g,"Версия 1.3.0 • Minecraft 1.21.11",164,143,WHITE);
         label(g,"Fabric • Открыть меню: Right Shift",164,159,MUTED);
         button(g,251,187,78,22,"Закрыть",true);
     }
@@ -313,6 +425,7 @@ public class MenuScreen extends Screen {
         if(event.button()!=0)return false;
         int x=localX(event.x()),y=localY(event.y());
         if(info){if(inside(x,y,251,187,78,22)||!inside(x,y,145,99,290,125))info=false;return true;}
+        if(clickEasterEgg(x,y))return true;
         if(inside(x,y,544,8,28,28)){onClose();return true;}
         if(inside(x,y,434,8,28,28)){settings=!settings;if(!settings)UiSettings.save();return true;}
         if(inside(x,y,473,8,28,28)){info=true;return true;}
@@ -325,16 +438,19 @@ public class MenuScreen extends Screen {
             }
         }
         if(settings){
+            if(inside(x,y,LEFT+184,238,169,15)){
+                UiSettings.weatherCity=(UiSettings.weatherCity+1)%WeatherService.CITIES.length;UiSettings.save();return true;
+            }
             int[] rows={77,99,143,213};
             for(int i=0;i<rows.length;i++)if(inside(x,y,SX-7,rows[i]-4,SW+14,22)){
                 dragScale=scale();dragging=i;setSlider(i,x);return true;
             }
             if(inside(x,y,SX+SW+11,117,40,17)){UiSettings.glow=!UiSettings.glow;return true;}
             for(int i=0;i<UiSettings.COLORS.length;i++)if(inside(x,y,SX+i*18,187,15,15)){UiSettings.theme=i;return true;}
-            if(inside(x,y,LEFT+12,253,167,21)){UiSettings.reset();status("Сброшено");return true;}
-            if(inside(x,y,LEFT+184,253,169,21)){status(UiSettings.save()?"Сохранено":"Ошибка записи");return true;}
-            if(inside(x,y,LEFT+12,279,167,21)){info=true;return true;}
-            if(inside(x,y,LEFT+184,279,169,21)){UiSettings.classic=true;UiSettings.save();minecraft.setScreen(new LegacyMenuScreen(changed));return true;}
+            if(inside(x,y,LEFT+12,257,167,20)){UiSettings.reset();status("Сброшено");return true;}
+            if(inside(x,y,LEFT+184,257,169,20)){status(UiSettings.save()?"Сохранено":"Ошибка записи");return true;}
+            if(inside(x,y,LEFT+12,281,167,20)){info=true;return true;}
+            if(inside(x,y,LEFT+184,281,169,20)){UiSettings.classic=true;UiSettings.save();minecraft.setScreen(new LegacyMenuScreen(changed,greeting));return true;}
             return false;
         }
         int[] slots=TAB_SLOTS[tab];
@@ -365,7 +481,7 @@ public class MenuScreen extends Screen {
     @Override public void onClose(){
         if(info){info=false;return;}
         if(settings){settings=false;dragging=-1;UiSettings.save();return;}
-        UiSettings.save();super.onClose();if(changed)Skins.apply(minecraft);
+        UiSettings.save();super.onClose();if(changed||Skins.needsRefresh())Skins.apply(minecraft);
     }
     @Override public boolean isPauseScreen(){return false;}
 }

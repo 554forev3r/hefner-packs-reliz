@@ -13,10 +13,12 @@ public class LegacyMenuScreen extends Screen {
     private static int tab=0;
     private int sidePage=tab/Catalog.TABS_PER_PAGE,section=0,page=0;
     private boolean changed;
+    private final WelcomeSession.Greeting greeting;
     private final long opened=System.currentTimeMillis();
 
-    public LegacyMenuScreen(boolean changed){
-        super(Component.literal("Hefner packs"));this.changed=changed;
+    public LegacyMenuScreen(boolean changed){this(changed,null);}
+    public LegacyMenuScreen(boolean changed,WelcomeSession.Greeting greeting){
+        super(Component.literal("Hefner packs"));this.changed=changed;this.greeting=greeting;
     }
     private int left(){return (width-W)/2;}
     private int top(){
@@ -80,13 +82,23 @@ public class LegacyMenuScreen extends Screen {
         }else g.drawString(font,"Вариантов: "+count,x+11,y+251,0xFFB98CFF);
         button(g,x+196,y+246,62,18,"Обычная",false);
         button(g,x+268,y+246,54,18,"Готово",true);
+        if(greeting!=null&&greeting.visible()){
+            int a=Math.round(255*greeting.fade()),gx=Math.max(4,width-165),gy=4;
+            int ink=a<<24|0xF5F0FF;
+            box(g,gx,gy,161,49,(a*9/10)<<24|0x221635);
+            g.drawCenteredString(font,fit("Welcome, "+greeting.name(),154),gx+80,gy+5,ink);
+            g.drawCenteredString(font,greeting.time(),gx+80,gy+16,ink);
+            var weather=greeting.forecast();
+            g.drawCenteredString(font,fit((greeting.cityName().isEmpty()?"":greeting.cityName()+" · ")+weather.temperature(),154),gx+80,gy+27,ink);
+            g.drawCenteredString(font,fit(weather.conditions()+(greeting.city()!=0?" · Open-Meteo":""),154),gx+80,gy+38,ink);
+        }
     }
 
     @Override public boolean mouseClicked(MouseButtonEvent event,boolean doubleClick){
         if(event.button()!=0)return false;
         double mx=event.x(),my=event.y();int x=left(),y=top();
         if(inside(mx,my,x+240,y+36,80,15)){
-            UiSettings.classic=false;UiSettings.save();minecraft.setScreen(new MenuScreen(changed));return true;
+            UiSettings.classic=false;UiSettings.save();minecraft.setScreen(new MenuScreen(changed,greeting));return true;
         }
         if(inside(mx,my,x+3,y+4,17,20)){sidePage=(sidePage+Catalog.tabPages()-1)%Catalog.tabPages();return true;}
         if(inside(mx,my,x+310,y+4,17,20)){sidePage=(sidePage+1)%Catalog.tabPages();return true;}
@@ -111,6 +123,6 @@ public class LegacyMenuScreen extends Screen {
         if(inside(mx,my,x+268,y+246,54,18)){onClose();return true;}
         return false;
     }
-    @Override public void onClose(){super.onClose();if(changed)Skins.apply(minecraft);}
+    @Override public void onClose(){super.onClose();if(changed||Skins.needsRefresh())Skins.apply(minecraft);}
     @Override public boolean isPauseScreen(){return false;}
 }

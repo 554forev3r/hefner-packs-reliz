@@ -96,3 +96,4 @@
 22|0|Femme
 24|0|Femme
 25|1|Blood
+3|6|Winter Secret

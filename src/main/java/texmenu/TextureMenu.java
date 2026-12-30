@@ -16,8 +16,12 @@ public class TextureMenu implements ClientModInitializer {
         KeyMapping key = KeyBindingHelper.registerKeyBinding(new KeyMapping(
                 "key.texturemenu.open", InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_RIGHT_SHIFT, category));
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
+            WelcomeSession.observe(client.getConnection());
             while (key.consumeClick()) {
-                if (client.screen == null) client.setScreen(UiSettings.classic ? new LegacyMenuScreen(false) : new MenuScreen());
+                if (client.screen == null) {
+                    WelcomeSession.Greeting greeting = WelcomeSession.open(client.getConnection(), client.getUser().getName(), UiSettings.weatherCity);
+                    client.setScreen(UiSettings.classic ? new LegacyMenuScreen(false, greeting) : new MenuScreen(false, greeting));
+                }
             }
         });
     }

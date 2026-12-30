@@ -57,11 +57,12 @@ final class Skins {
     }
 
     static int count(int slot) {
-        return NAMES.get(slot).size();
+        return NAMES.get(slot).size() - (slot == 3 && !UiSettings.secretTotem ? 1 : 0);
     }
 
     /** -1 означает обычную текстуру. */
     static int chosen(int slot) {
+        if (!Catalog.visibleSlot(slot)) return -1;
         try {
             int v = Integer.parseInt(CHOICE.getProperty(SLOTS[slot], "-1"));
             return v >= 0 && v < count(slot) ? v : -1;
@@ -71,11 +72,19 @@ final class Skins {
     }
 
     static void choose(int slot, int skin) {
-        if (skin >= -1 && skin < count(slot)) CHOICE.setProperty(SLOTS[slot], Integer.toString(skin));
+        if (Catalog.visibleSlot(slot) && skin >= -1 && skin < count(slot)) CHOICE.setProperty(SLOTS[slot], Integer.toString(skin));
+    }
+
+    static boolean needsRefresh() {
+        for (int slot=0; slot<SLOTS.length; slot++)
+            if (!Catalog.visibleSlot(slot) && !"-1".equals(CHOICE.getProperty(SLOTS[slot], "-1"))) return true;
+        return false;
     }
 
     static void apply(Minecraft client) {
         try {
+            for (int slot=0; slot<SLOTS.length; slot++)
+                if (!Catalog.visibleSlot(slot)) CHOICE.remove(SLOTS[slot]);
             Files.createDirectories(CONFIG.getParent());
             try (Writer out = Files.newBufferedWriter(CONFIG)) {
                 CHOICE.store(out, null);

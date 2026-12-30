@@ -8,18 +8,21 @@ final class Catalog {
         "blocks","glint","crosshair","food","spears","potions","elytra","animal_armor",
         "armor_other","fire","hud","trident","materials","trims"
     };
+    // Removed categories are hidden without renumbering slots or discarding resources.
     static final String[] TABS = {
         "Мечи","Булавы","Тотемы","Яблоки","Броня","Небо",
-        "Топоры","Инструм.","Щиты","Луки","Кристаллы","Частицы",
-        "Жемчуг","Блоки","Свечение","Прицел","Еда","Копья",
-        "Зелья","Элитры","Огонь","HUD","Трезубцы","Материалы"
+        "Щиты","Луки","Жемчуг","Прицел","Еда","Элитры",
+        "Огонь","Трезубцы"
     };
     static final int[][] TAB_SLOTS = {
         {0,1,8},{2},{3},{4},{5,6,24,23,29},{7},
-        {9},{10},{11},{12},{13},{14},
-        {15},{16},{17},{18},{19},{20},
-        {21},{22},{25},{26},{27},{28}
+        {11},{12},{15},{18},{19},{22},{25},{27}
     };
+    static boolean visibleSlot(int slot) {
+        for (int[] group : TAB_SLOTS) for (int id : group) if (slot == id) return true;
+        return false;
+    }
+    static final int SECRET_TOTEM = 6;
     static final String[] SLOT_LABELS = {
         "Алмазные","Незеритовые","Булавы","Тотемы","Яблоки","Алмазная","Незеритовая","Небо",
         "Другие","Топоры","Инструменты","Щиты","Луки / стрелы","Кристаллы","Частицы","Жемчуг Эндера",
