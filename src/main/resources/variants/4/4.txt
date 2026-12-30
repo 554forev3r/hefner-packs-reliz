@@ -1,0 +1,6 @@
+assets/minecraft/textures/item/golden_apple.png
+assets/minecraft/models/item/golden_apple.json
+assets/minecraft/textures/item/golden_apple_glint.png
+assets/minecraft/textures/item/golden_apple_glint.png.mcmeta
+assets/minecraft/textures/item/transparent.png
+assets/minecraft/models/item/smaller_util.json

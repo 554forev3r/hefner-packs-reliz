@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/handheld_mace",
+  "textures": {
+    "layer0": "minecraft:item/mace_breach",
+    "layer1": "item/mace_glint"
+  }
+}

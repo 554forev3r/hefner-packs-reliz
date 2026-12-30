@@ -1,0 +1,2 @@
+assets/minecraft/textures/item/diamond_sword.png
+assets/minecraft/textures/item/netherite_sword.png.mcmeta

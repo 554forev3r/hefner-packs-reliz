@@ -1,0 +1,11 @@
+assets/minecraft/models/item/mace.json
+assets/minecraft/textures/item/texture.png
+assets/minecraft/textures/item/3241.png
+assets/minecraft/textures/item/345.png
+assets/minecraft/textures/item/i67.png
+assets/minecraft/textures/item/rt.png
+assets/minecraft/textures/item/yt.png
+assets/minecraft/textures/item/w.png
+assets/minecraft/textures/item/gj.png
+assets/minecraft/textures/item/hdg.png
+assets/minecraft/textures/item/sdhf.png

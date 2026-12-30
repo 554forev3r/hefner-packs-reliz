@@ -1,0 +1,4 @@
+assets/minecraft/textures/item/totem_of_undying.png
+assets/minecraft/textures/item/totem_of_undying.png.mcmeta
+assets/minecraft/models/item/totem_of_undying.json
+assets/minecraft/models/item/smaller_util.json

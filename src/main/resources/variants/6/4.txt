@@ -1,0 +1,2 @@
+assets/minecraft/textures/entity/equipment/humanoid/netherite.png
+assets/minecraft/textures/entity/equipment/humanoid_leggings/netherite.png

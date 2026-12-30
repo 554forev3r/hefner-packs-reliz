@@ -1,0 +1,4 @@
+assets/minecraft/textures/item/diamond_sword.png
+assets/minecraft/models/item/diamond_sword.json
+assets/minecraft/models/item/sword_util.json
+assets/minecraft/models/item/generated.json

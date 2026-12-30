@@ -1,0 +1,215 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "base": "minecraft:item/mace",
+    "models": [
+      {
+        "type": "minecraft:condition",
+        "property": "minecraft:component",
+        "predicate": "minecraft:enchantments",
+        "value": [
+          {
+            "enchantments": "enchancement:thunderstruck"
+          }
+        ],
+        "on_true": {
+          "type": "minecraft:select",
+          "model": "minecraft:item/mace_t",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "firstperson_righthand",
+                "firstperson_lefthand",
+                "thirdperson_righthand",
+                "thirdperson_lefthand",
+                "head"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/mace_t"
+              }
+            },
+            {
+              "when": [
+                "gui",
+                "ground",
+                "fixed"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/mace_t_in"
+              }
+            }
+          ]
+        },
+        "on_false": {
+          "type": "minecraft:select",
+          "model": "minecraft:item/mace",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "firstperson_righthand",
+                "firstperson_lefthand",
+                "thirdperson_righthand",
+                "thirdperson_lefthand",
+                "head"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/mace"
+              }
+            },
+            {
+              "when": [
+                "gui",
+                "ground",
+                "fixed"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/mace_in"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "minecraft:condition",
+        "property": "minecraft:component",
+        "predicate": "minecraft:enchantments",
+        "value": [
+          {
+            "enchantments": "enchancement:meteor"
+          }
+        ],
+        "on_true": {
+          "type": "minecraft:select",
+          "model": "minecraft:item/mace_m",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "firstperson_righthand",
+                "firstperson_lefthand",
+                "thirdperson_righthand",
+                "thirdperson_lefthand",
+                "head"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/mace_m"
+              }
+            },
+            {
+              "when": [
+                "gui",
+                "ground",
+                "fixed"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/mace_m_in"
+              }
+            }
+          ]
+        },
+        "on_false": {
+          "type": "minecraft:empty",
+          "model": "minecraft:item/mace"
+        }
+      },
+      {
+        "type": "minecraft:condition",
+        "property": "minecraft:component",
+        "predicate": "minecraft:enchantments",
+        "value": [
+          {
+            "enchantments": "minecraft:breach"
+          }
+        ],
+        "on_true": {
+          "type": "minecraft:select",
+          "model": "minecraft:item/mace_b",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "firstperson_righthand",
+                "firstperson_lefthand",
+                "thirdperson_righthand",
+                "thirdperson_lefthand",
+                "head"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/mace_b"
+              }
+            },
+            {
+              "when": [
+                "gui",
+                "ground",
+                "fixed"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/mace_b_in"
+              }
+            }
+          ]
+        },
+        "on_false": {
+          "type": "minecraft:empty",
+          "model": "minecraft:item/mace"
+        }
+      },
+      {
+        "type": "minecraft:condition",
+        "property": "minecraft:component",
+        "predicate": "minecraft:enchantments",
+        "value": [
+          {
+            "enchantments": "minecraft:density"
+          }
+        ],
+        "on_true": {
+          "type": "minecraft:select",
+          "model": "minecraft:item/mace_d",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "firstperson_righthand",
+                "firstperson_lefthand",
+                "thirdperson_righthand",
+                "thirdperson_lefthand",
+                "head"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/mace_d"
+              }
+            },
+            {
+              "when": [
+                "gui",
+                "ground",
+                "fixed"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/mace_d_in"
+              }
+            }
+          ]
+        },
+        "on_false": {
+          "type": "minecraft:empty",
+          "model": "minecraft:item/mace"
+        }
+      }
+    ]
+  }
+}

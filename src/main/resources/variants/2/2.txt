@@ -1,0 +1,2 @@
+assets/minecraft/textures/item/mace.png
+assets/minecraft/models/item/mace.json
