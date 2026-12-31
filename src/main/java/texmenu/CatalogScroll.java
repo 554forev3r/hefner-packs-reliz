@@ -1,0 +1,71 @@
+package texmenu;
+
+import java.util.ArrayList;
+import java.util.List;
+
+/** Shared catalog layout and smooth scroll position for both menu themes.
+ * Each group keeps its own stable slot and selection. Rendering and hit-testing
+ * use the same coordinates, including the rounded animated scroll offset. */
+final class CatalogScroll {
+    static final int COLUMNS=5, HEADER=22, GAP=8, NOTE=14;
+    record Group(int slot,int top,int count,int bodyHeight,boolean note) {
+        int cardTop(int index,int rowStep){return top+HEADER+(index/COLUMNS)*rowStep;}
+        int noteTop(){return top+HEADER+bodyHeight;}
+    }
+    record Hit(int slot,int index) {}
+    private final int viewport,rowStep;
+    private float offset,target;
+    private long lastFrame;
+    private int tab=-1,total,totalCount;
+    private List<Group> groups=List.of();
+    CatalogScroll(int viewport,int rowStep){this.viewport=viewport;this.rowStep=rowStep;}
+    void reset(int tab){this.tab=-1;offset=target=0;lastFrame=0;layout(tab);}
+    void layout(int currentTab){
+        if(tab!=currentTab){tab=currentTab;offset=target=0;lastFrame=0;}
+        int y=0,countAll=0;
+        List<Group> next=new ArrayList<>();
+        for(int slot:Catalog.TAB_SLOTS[tab]){
+            int count=Skins.count(slot);
+            boolean note=false;
+            for(int i=0;i<count;i++)if(VariantPreview.modelOnly(slot,i)){note=true;break;}
+            int body=count==0?20:((count+COLUMNS-1)/COLUMNS)*rowStep;
+            next.add(new Group(slot,y,count,body,note));
+            y+=HEADER+body+(note?NOTE:0)+GAP;
+            countAll+=count;
+        }
+        groups=List.copyOf(next);total=Math.max(0,y-GAP);totalCount=countAll;
+        offset=clamp(offset);target=clamp(target);
+    }
+    int max(){return Math.max(0,total-viewport);}
+    private float clamp(float value){return Math.max(0,Math.min(max(),value));}
+    void wheel(int tab,double delta){layout(tab);if(Double.isFinite(delta))target=clamp(target-(float)delta*rowStep*.9f);}
+    void frame(int tab){
+        layout(tab);
+        long now=System.nanoTime();
+        float dt=lastFrame==0?.016f:Math.max(.001f,Math.min(.1f,(now-lastFrame)/1_000_000_000f));
+        lastFrame=now;
+        offset+=(target-offset)*(1f-(float)Math.exp(-dt*18f));
+        if(Math.abs(target-offset)<.25f)offset=target;
+    }
+    int position(){return Math.round(offset);}
+    int y(int screenTop,int contentY){return screenTop+contentY-position();}
+    List<Group> groups(){return groups;}
+    int count(){return totalCount;}
+    int thumbHeight(){return max()==0?viewport:Math.max(20,viewport*viewport/total);}
+    int thumbY(int top){return max()==0?top:top+Math.round(offset/max()*(viewport-thumbHeight()));}
+    boolean visible(int y,int height,int top){return y+height>top&&y<top+viewport;}
+    Hit hit(int tab,int x,int y,int screenTop,int left,int colStep,int cardW,int cardH,int resetX,int resetW){
+        layout(tab);
+        if(y<screenTop||y>=screenTop+viewport)return null;
+        int contentY=y-screenTop+position();
+        for(Group group:groups){
+            if(x>=resetX&&x<resetX+resetW&&contentY>=group.top()+1&&contentY<group.top()+18)
+                return new Hit(group.slot(),-1);
+            for(int i=0;i<group.count();i++){
+                int tx=left+(i%COLUMNS)*colStep, ty=group.cardTop(i,rowStep);
+                if(x>=tx&&x<tx+cardW&&contentY>=ty&&contentY<ty+cardH)return new Hit(group.slot(),i);
+            }
+        }
+        return null;
+    }
+}

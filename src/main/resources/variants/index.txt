@@ -97,3 +97,57 @@
 24|0|Femme
 25|1|Blood
 3|6|Winter Secret
+0|8|Frost
+1|12|Frost
+8|2|Frost
+2|6|Frost
+3|7|Frost Owl
+4|7|Frost
+5|9|Frost
+6|8|Frost
+24|1|Frost
+7|5|Frost
+11|2|Frost
+12|2|Frost
+15|2|Frost
+18|2|Frost Dot
+19|2|Frost
+22|1|Frost
+25|2|Frost
+27|1|Frost
+0|9|Nebula
+1|13|Nebula
+8|3|Nebula
+2|7|Nebula
+3|8|Nebula Golem
+4|8|Nebula
+5|10|Nebula
+6|9|Nebula
+24|2|Nebula
+7|6|Nebula
+11|3|Nebula
+12|3|Nebula
+15|3|Nebula
+18|3|Nebula Corners
+19|3|Nebula
+22|2|Nebula
+25|3|Nebula
+27|2|Nebula
+0|10|Ember
+1|14|Ember
+8|4|Ember
+2|8|Ember
+3|9|Ember Fox
+4|9|Ember
+5|11|Ember
+6|10|Ember
+24|3|Ember
+7|7|Ember
+11|4|Ember
+12|4|Ember
+15|4|Ember
+18|4|Ember Diamond
+19|4|Ember
+22|3|Ember
+25|4|Ember
+27|3|Ember

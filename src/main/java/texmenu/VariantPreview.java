@@ -15,6 +15,7 @@ final class VariantPreview {
         return -1;
     }
     static String detail(int slot,int index) {
+        if(Skins.localSword(slot,index))return "ZIP";
         if(slot==11 && index==0)return "×0.625";
         if(slot==11 && index==1)return "×1.25";
         if(slot==12 && index==0)return "×0.34";
@@ -24,12 +25,15 @@ final class VariantPreview {
     }
     static boolean modelOnly(int slot,int index){return modelCategory(slot,index)>=0;}
     static void draw(GuiGraphics g,Minecraft minecraft,int slot,int index,int x,int y,int size){
+        if(Skins.localSword(slot,index)){
+            LocalSwordPreview.draw(g,minecraft,slot,x,y,size);return;
+        }
         int category=modelCategory(slot,index);
         if(category>=0){
             CategoryIcons.draw(g,minecraft,category,x,y,size);
             return;
         }
-        Identifier id=Identifier.fromNamespaceAndPath("texturemenu","textures/gui/skins/"+slot+"_"+index+".png");
+        Identifier id=Identifier.fromNamespaceAndPath("texturemenu","textures/gui/skins/"+slot+"_"+Skins.resourceIndex(slot,index)+".png");
         g.blit(RenderPipelines.GUI_TEXTURED,id,x,y,0,0,size,size,32,32,32,32);
     }
     private VariantPreview(){}

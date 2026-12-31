@@ -1,2 +1,1 @@
 assets/minecraft/textures/item/totem_of_undying.png
-assets/minecraft/textures/item/totem_of_undying.png.mcmeta

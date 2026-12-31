@@ -9,7 +9,9 @@ import net.minecraft.resources.Identifier;
 /** Local-only smooth TrueType typography; does not change Minecraft's global font. */
 final class UiFont {
     private static final FontDescription FONT = new FontDescription.Resource(Identifier.fromNamespaceAndPath("texturemenu","ui"));
+    private static final FontDescription TITLE = new FontDescription.Resource(Identifier.fromNamespaceAndPath("texturemenu","ui_bold"));
     private static Component text(String s){return Component.literal(s).withStyle(style -> style.withFont(FONT));}
+    static void title(GuiGraphics g,Font font,String s,int x,int y,int color){g.drawString(font,Component.literal(s).withStyle(style -> style.withFont(TITLE)),x,y,color,false);}
     static int width(Font font,String s){return font.width(text(s));}
     static void draw(GuiGraphics g,Font font,String s,int x,int y,int color){g.drawString(font,text(s),x,y,color,false);}
     static void center(GuiGraphics g,Font font,String s,int x,int y,int color){

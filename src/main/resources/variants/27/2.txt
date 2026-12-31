@@ -1,0 +1,2 @@
+assets/minecraft/textures/item/trident.png
+assets/minecraft/textures/entity/trident.png

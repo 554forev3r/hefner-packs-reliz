@@ -41,7 +41,8 @@ final class Skins {
     }
 
     static String name(int slot, int i) {
-        return NAMES.get(slot).get(i);
+        if (localSword(slot, i)) return LocalSwordImports.name(slot);
+        return NAMES.get(slot).get(resourceIndex(slot, i));
     }
     private static final Path CONFIG = FabricLoader.getInstance().getConfigDir().resolve("texturemenu.properties");
     private static final Properties CHOICE = new Properties();
@@ -50,41 +51,81 @@ final class Skins {
         if (Files.exists(CONFIG)) {
             try (Reader in = Files.newBufferedReader(CONFIG)) {
                 CHOICE.load(in);
+                // RC1/RC2 saved a local ZIP as the last numeric index. Preserve it
+                // before adding new built-ins at those same numeric positions.
+                if (!"2".equals(CHOICE.getProperty("variant_format"))) {
+                    migrateOldLocal(0, 8);
+                    migrateOldLocal(1, 12);
+                    migrateOldLocal(8, 2);
+                }
             } catch (Exception e) {
                 e.printStackTrace();
             }
         }
     }
 
-    static int count(int slot) {
-        return NAMES.get(slot).size() - (slot == 3 && !UiSettings.secretTotem ? 1 : 0);
+    private static void migrateOldLocal(int slot, int oldIndex) {
+        if (Integer.toString(oldIndex).equals(CHOICE.getProperty(SLOTS[slot])))
+            CHOICE.setProperty(SLOTS[slot], "local");
     }
 
-    /** -1 означает обычную текстуру. */
+    private static boolean secretHidden(int slot) {
+        return slot == 3 && !UiSettings.secretTotem && NAMES.get(slot).size() > Catalog.SECRET_TOTEM;
+    }
+
+    private static int builtInCount(int slot) {
+        return NAMES.get(slot).size() - (secretHidden(slot) ? 1 : 0);
+    }
+
+    static int count(int slot) {
+        return builtInCount(slot) + (LocalSwordImports.available(slot) ? 1 : 0);
+    }
+
+    static boolean localSword(int slot, int index) {
+        return LocalSwordImports.available(slot) && index == builtInCount(slot);
+    }
+
+    /** Convert a visible card number to its unchanging resource ID. */
+    static int resourceIndex(int slot, int index) {
+        if (index < 0 || index >= builtInCount(slot)) return -1;
+        return secretHidden(slot) && index >= Catalog.SECRET_TOTEM ? index + 1 : index;
+    }
+
+    /** -1 means the ordinary texture, otherwise the visible card index. */
     static int chosen(int slot) {
         if (!Catalog.visibleSlot(slot)) return -1;
+        String stored = CHOICE.getProperty(SLOTS[slot], "-1");
+        if ("local".equals(stored)) return LocalSwordImports.available(slot) ? builtInCount(slot) : -1;
         try {
-            int v = Integer.parseInt(CHOICE.getProperty(SLOTS[slot], "-1"));
-            return v >= 0 && v < count(slot) ? v : -1;
+            int raw = Integer.parseInt(stored);
+            if (raw < 0 || raw >= NAMES.get(slot).size()) return -1;
+            if (secretHidden(slot)) {
+                if (raw == Catalog.SECRET_TOTEM) return -1;
+                if (raw > Catalog.SECRET_TOTEM) raw--;
+            }
+            return raw;
         } catch (NumberFormatException e) {
             return -1;
         }
     }
 
     static void choose(int slot, int skin) {
-        if (Catalog.visibleSlot(slot) && skin >= -1 && skin < count(slot)) CHOICE.setProperty(SLOTS[slot], Integer.toString(skin));
+        if (!Catalog.visibleSlot(slot) || skin < -1 || skin >= count(slot)) return;
+        CHOICE.setProperty(SLOTS[slot], localSword(slot, skin) ? "local" : Integer.toString(resourceIndex(slot, skin)));
+        CHOICE.setProperty("variant_format", "2");
     }
 
     static boolean needsRefresh() {
         for (int slot=0; slot<SLOTS.length; slot++)
-            if (!Catalog.visibleSlot(slot) && !"-1".equals(CHOICE.getProperty(SLOTS[slot], "-1"))) return true;
+            if ((!Catalog.visibleSlot(slot) || slot==0 || slot==1 || slot==8 || slot==3) && chosen(slot)==-1 && !"-1".equals(CHOICE.getProperty(SLOTS[slot], "-1"))) return true;
         return false;
     }
 
     static void apply(Minecraft client) {
         try {
             for (int slot=0; slot<SLOTS.length; slot++)
-                if (!Catalog.visibleSlot(slot)) CHOICE.remove(SLOTS[slot]);
+                if (!Catalog.visibleSlot(slot) || ((slot==0||slot==1||slot==8||slot==3)&&chosen(slot)<0)) CHOICE.remove(SLOTS[slot]);
+            CHOICE.setProperty("variant_format", "2");
             Files.createDirectories(CONFIG.getParent());
             try (Writer out = Files.newBufferedWriter(CONFIG)) {
                 CHOICE.store(out, null);
@@ -101,7 +142,8 @@ final class Skins {
             for (int slot = 0; slot < SLOTS.length; slot++) {
                 int skin = chosen(slot);
                 if (skin < 0) continue;
-                String base = "/variants/" + slot + "/" + skin;
+                if(localSword(slot,skin)){LocalSwordImports.write(slot,pack);continue;}
+                String base = "/variants/" + slot + "/" + resourceIndex(slot, skin);
                 for (String line : read(base + ".txt").split("\n")) {
                     if (line.isBlank()) continue;
                     Path file = pack.resolve(line.trim()).normalize();

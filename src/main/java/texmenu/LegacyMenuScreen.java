@@ -7,9 +7,10 @@ import net.minecraft.network.chat.Component;
 
 /** Compact alternative: the same continuous category list, without changing saved selections. */
 public class LegacyMenuScreen extends Screen {
-    private static final int W=436,H=268,LEFT=106,PAGE_SIZE=20,SIDE_TOP=8,SIDE_HEIGHT=252;
+    private static final int W=436,H=268,LEFT=106,SIDE_TOP=8,SIDE_HEIGHT=252;
+    private static final int CONTENT_TOP=33,CONTENT_BOTTOM=H-27,CARD_STEP=45;
     private static int tab=0;
-    private int section=0,page=0;
+    private final CatalogScroll catalogScroll=new CatalogScroll(CONTENT_BOTTOM-CONTENT_TOP,CARD_STEP);
     private boolean changed;
     private final SidebarScroll sidebar=new SidebarScroll(Catalog.TABS.length,SIDE_HEIGHT,tab);
     private final OpenMotion motion=new OpenMotion();
@@ -29,10 +30,6 @@ public class LegacyMenuScreen extends Screen {
         while(!s.isEmpty()&&UiFont.width(font,s+"…")>w)s=s.substring(0,s.length()-1);
         return s+"…";
     }
-    private int selectedSlot(){return Catalog.TAB_SLOTS[tab][section];}
-    private int chipWidth(){return 308/Catalog.TAB_SLOTS[tab].length;}
-    private int tileX(int i){return LEFT+11+(i%5)*62;}
-    private int tileY(int i){return 56+(i/5)*45;}
     private void label(GuiGraphics g,String text,int x,int y,int color){UiFont.draw(g,font,text,x,y,color);}
     private void center(GuiGraphics g,String text,int x,int y,int color){UiFont.center(g,font,text,x,y,color);}
     private void button(GuiGraphics g,int x,int y,int w,int h,String text,boolean active){
@@ -40,7 +37,7 @@ public class LegacyMenuScreen extends Screen {
         center(g,fit(text,w-4),x+w/2,y+(h-8)/2,0xFFFFFFFF);
     }
     @Override public void render(GuiGraphics g,int mouseX,int mouseY,float delta){
-        motion.beginFrame();sidebar.frame();
+        motion.beginFrame();sidebar.frame();catalogScroll.frame(tab);
         int mx=motion.ready()?localX(mouseX):-10000,my=motion.ready()?localY(mouseY):-10000;
         g.pose().pushMatrix();g.pose().translate(left(),top());g.pose().scale(scale(),scale());
         box(g,0,0,W,H,0xF0100C18);g.fill(LEFT,1,LEFT+1,H-1,0xFF47365C);
@@ -60,30 +57,40 @@ public class LegacyMenuScreen extends Screen {
         label(g,"Hefner packs",LEFT+11,10,0xFFB98CFF);
         button(g,W-90,6,80,18,"Hefner UI",false);
         g.fill(LEFT+7,28,W-7,29,0xFF47365C);
-        int[] slots=Catalog.TAB_SLOTS[tab];
-        if(slots.length==1)label(g,Catalog.SLOT_LABELS[slots[0]],LEFT+11,39,0xFFB98CFF);
-        else for(int i=0;i<slots.length;i++)button(g,LEFT+11+i*chipWidth(),33,chipWidth()-3,18,Catalog.SLOT_LABELS[slots[i]],i==section);
-        int slot=selectedSlot(),count=Skins.count(slot),pages=Catalog.variantPages(slot,PAGE_SIZE);
-        page=Math.min(page,pages-1);int start=page*PAGE_SIZE;
-        boolean modelCards=false;
-        for(int i=start;i<Math.min(count,start+PAGE_SIZE);i++){
-            int cell=i-start,tx=tileX(cell),ty=tileY(cell);
-            boolean selected=Skins.chosen(slot)==i,hover=inside(mx,my,tx,ty,58,43);
-            g.fill(tx,ty,tx+58,ty+43,selected?0xFF3A2560:hover?0xFF261D36:0xFF19131F);
-            if(selected)g.fill(tx,ty+42,tx+58,ty+43,0xFFB98CFF);
-            String detail=VariantPreview.detail(slot,i);
-            modelCards|=VariantPreview.modelOnly(slot,i);
-            int previewSize=detail.isEmpty()?28:19;
-            VariantPreview.draw(g,minecraft,slot,i,tx+(58-previewSize)/2,ty+1,previewSize);
-            center(g,fit(Skins.name(slot,i),55),tx+29,ty+(detail.isEmpty()?31:21),0xFFD8D0E8);
-            if(!detail.isEmpty())center(g,detail,tx+29,ty+32,0xFFBEB2D4);
+        g.enableScissor(LEFT+8,CONTENT_TOP,W-9,CONTENT_BOTTOM);
+        try{
+            for(CatalogScroll.Group group:catalogScroll.groups()){
+                int slot=group.slot(),headerY=catalogScroll.y(CONTENT_TOP,group.top());
+                if(catalogScroll.visible(headerY,CatalogScroll.HEADER,CONTENT_TOP)){
+                    label(g,fit(Catalog.SLOT_LABELS[slot],W-LEFT-92),LEFT+11,headerY+6,0xFFB98CFF);
+                    button(g,W-80,headerY+1,68,17,"Обычная",Skins.chosen(slot)<0);
+                }
+                if(group.count()==0&&catalogScroll.visible(headerY+CatalogScroll.HEADER,20,CONTENT_TOP))
+                    label(g,"Вариантов пока нет",LEFT+11,headerY+CatalogScroll.HEADER+4,0xFFBEB2D4);
+                for(int i=0;i<group.count();i++){
+                    int tx=LEFT+11+(i%CatalogScroll.COLUMNS)*62, ty=catalogScroll.y(CONTENT_TOP,group.cardTop(i,CARD_STEP));
+                    if(!catalogScroll.visible(ty,43,CONTENT_TOP))continue;
+                    boolean selected=Skins.chosen(slot)==i,hover=my>=CONTENT_TOP&&my<CONTENT_BOTTOM&&inside(mx,my,tx,ty,58,43);
+                    g.fill(tx,ty,tx+58,ty+43,selected?0xFF3A2560:hover?0xFF261D36:0xFF19131F);
+                    if(selected)g.fill(tx,ty+42,tx+58,ty+43,0xFFB98CFF);
+                    String detail=VariantPreview.detail(slot,i);
+                    int previewSize=detail.isEmpty()?28:19;
+                    VariantPreview.draw(g,minecraft,slot,i,tx+(58-previewSize)/2,ty+1,previewSize);
+                    center(g,fit(Skins.name(slot,i),55),tx+29,ty+(detail.isEmpty()?31:21),0xFFD8D0E8);
+                    if(!detail.isEmpty())center(g,detail,tx+29,ty+32,0xFFBEB2D4);
+                }
+                int noteY=catalogScroll.y(CONTENT_TOP,group.noteTop());
+                if(group.note()&&catalogScroll.visible(noteY,14,CONTENT_TOP))
+                    label(g,fit("× — масштаб в руке; текстура обычная",W-LEFT-25),LEFT+11,noteY+2,0xFFBEB2D4);
+            }
+        }finally{g.disableScissor();}
+        if(catalogScroll.max()>0){
+            g.fill(W-7,CONTENT_TOP,W-4,CONTENT_BOTTOM,0xFF302344);
+            int thumb=catalogScroll.thumbY(CONTENT_TOP);
+            g.fill(W-7,thumb,W-4,thumb+catalogScroll.thumbHeight(),0xFFB98CFF);
         }
-        if(modelCards && count<=5)label(g,"× — масштаб в руке; текстура обычная",LEFT+11,105,0xFFBEB2D4);
-        if(pages>1){
-            button(g,LEFT+10,H-24,20,18,"<",false);button(g,LEFT+73,H-24,20,18,">",false);
-            center(g,(page+1)+"/"+pages,LEFT+51,H-19,0xFFB98CFF);
-        }else label(g,"Вариантов: "+count,LEFT+11,H-19,0xFFB98CFF);
-        button(g,W-134,H-24,62,18,"Обычная",false);button(g,W-62,H-24,54,18,"Готово",true);
+        label(g,"Вариантов: "+catalogScroll.count(),LEFT+11,H-19,0xFFB98CFF);
+        button(g,W-62,H-24,54,18,"Готово",true);
         g.pose().popMatrix();
     }
     @Override public boolean mouseClicked(MouseButtonEvent event,boolean doubleClick){
@@ -93,19 +100,9 @@ public class LegacyMenuScreen extends Screen {
         if(inside(mx,my,W-90,6,80,18)){
             UiSettings.classic=false;UiSettings.save();minecraft.setScreen(new MenuScreen(changed));return true;
         }
-        if(mx>=8&&mx<98){int t=sidebar.hit(my,SIDE_TOP);if(t>=0){tab=t;section=0;page=0;return true;}}
-        int[] slots=Catalog.TAB_SLOTS[tab];
-        if(slots.length>1)for(int i=0;i<slots.length;i++)if(inside(mx,my,LEFT+11+i*chipWidth(),33,chipWidth()-3,18)){section=i;page=0;return true;}
-        int slot=selectedSlot(),pages=Catalog.variantPages(slot,PAGE_SIZE);
-        if(pages>1){
-            if(inside(mx,my,LEFT+10,H-24,20,18)){page=Math.max(0,page-1);return true;}
-            if(inside(mx,my,LEFT+73,H-24,20,18)){page=Math.min(pages-1,page+1);return true;}
-        }
-        int start=page*PAGE_SIZE;
-        for(int i=start;i<Math.min(Skins.count(slot),start+PAGE_SIZE);i++){
-            if(inside(mx,my,tileX(i-start),tileY(i-start),58,43)){Skins.choose(slot,i);changed=true;return true;}
-        }
-        if(inside(mx,my,W-134,H-24,62,18)){Skins.choose(slot,-1);changed=true;return true;}
+        if(mx>=8&&mx<98){int t=sidebar.hit(my,SIDE_TOP);if(t>=0){tab=t;catalogScroll.reset(t);return true;}}
+        CatalogScroll.Hit hit=catalogScroll.hit(tab,mx,my,CONTENT_TOP,LEFT+11,62,58,43,W-80,68);
+        if(hit!=null){Skins.choose(hit.slot(),hit.index());changed=true;return true;}
         if(inside(mx,my,W-62,H-24,54,18)){onClose();return true;}
         return false;
     }
@@ -114,8 +111,7 @@ public class LegacyMenuScreen extends Screen {
         int x=localX(mx),y=localY(my);
         if(inside(x,y,8,SIDE_TOP,96,SIDE_HEIGHT)){sidebar.scroll(vertical);return true;}
         if(inside(x,y,LEFT,29,W-LEFT,H-29)){
-            int pages=Catalog.variantPages(selectedSlot(),PAGE_SIZE);
-            if(vertical!=0&&pages>1)page=Math.max(0,Math.min(pages-1,page+(vertical<0?1:-1)));
+            catalogScroll.wheel(tab,vertical);
             return true;
         }
         return false;
