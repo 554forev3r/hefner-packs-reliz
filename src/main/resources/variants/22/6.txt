@@ -1,0 +1,2 @@
+assets/minecraft/textures/entity/equipment/wings/elytra.png
+assets/minecraft/textures/item/elytra.png

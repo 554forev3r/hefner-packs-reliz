@@ -1,0 +1,1 @@
+Hefner Packs 1.3.8: 8 original pixel-art totems (20-27), 10 extra coherent food palettes (2-11). Food variants include golden carrot, chorus fruit, cooked beef and porkchop. Blue chorus silhouette reused across every new color. Source only; compile in GitHub Actions.

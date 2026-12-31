@@ -1,0 +1,4 @@
+assets/minecraft/textures/item/golden_carrot.png
+assets/minecraft/textures/item/chorus_fruit.png
+assets/minecraft/textures/item/cooked_beef.png
+assets/minecraft/textures/item/cooked_porkchop.png

@@ -411,3 +411,44 @@
 27|11|Phantomguard
 27|12|Harpoon
 27|13|Eva Spear
+19|2|Изумруд
+19|3|Аметист
+19|4|Рубин
+19|5|Золото
+19|6|Бирюза
+19|7|Розовый
+19|8|Лайм
+19|9|Лёд
+19|10|Оранжевый
+19|11|Сапфир
+3|20|Самурай
+3|21|Дракон
+3|22|Слайм
+3|23|Рыцарь
+3|24|Феникс
+3|25|Космос
+3|26|Пират
+3|27|Лис
+22|4|Better Elytra
+22|5|Crow Elytra
+22|6|Zerotekz Angel Elytra
+22|7|Zerotekz Blue Demon Elytra
+22|8|Zerotekz Blue Wings
+22|9|Zerotekz Dark Wings
+22|10|Zerotekz Green Dragon Elytra
+22|11|Zerotekz Guardian Elytra
+22|12|Zerotekz Insect Elytra
+22|13|Zerotekz Jet Elytra
+22|14|Zerotekz Leaf Elytra
+22|15|Zerotekz Lesser Demon Elytra
+22|16|Zerotekz Maple Elytra
+22|17|Zerotekz Red Demon Elytra
+22|18|Zerotekz Red Dragon Elytra
+22|19|Zerotekz Red Maple Elytra
+22|20|Zerotekz Ripped Cape
+22|21|Zerotekz Royal Elytra
+22|22|Zerotekz True Demon Elytra
+22|23|Zerotekz White Dragon Wings
+22|24|Zerotekz White Wings
+22|25|Zerotekz Yellow Maple Elytra
+22|26|Zerotekz Yellow Wings
