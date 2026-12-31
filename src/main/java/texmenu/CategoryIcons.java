@@ -24,13 +24,13 @@ final class CategoryIcons {
         "textures/item/netherite_chestplate.png","textures/environment/sun.png",
         null,"textures/item/bow.png","textures/item/ender_pearl.png",
         "textures/gui/sprites/hud/crosshair.png","textures/item/cooked_beef.png",
-        "textures/item/elytra.png","textures/item/fire_charge.png","textures/item/trident.png"
+        "textures/item/elytra.png","textures/item/fire_charge.png","textures/item/trident.png","textures/item/chest.png"
     };
     private static final Item[] ITEMS={
         Items.NETHERITE_SWORD,Items.MACE,Items.TOTEM_OF_UNDYING,Items.GOLDEN_APPLE,
         Items.NETHERITE_CHESTPLATE,Items.SUNFLOWER,Items.SHIELD,Items.BOW,
         Items.ENDER_PEARL,Items.COMPASS,Items.COOKED_BEEF,Items.ELYTRA,
-        Items.FIRE_CHARGE,Items.TRIDENT
+        Items.FIRE_CHARGE,Items.TRIDENT,Items.CHEST
     };
     private record Sprite(Identifier id,int width,int height){}
     private static final Sprite[] cache=new Sprite[PATHS.length];

@@ -42,6 +42,12 @@ public class MenuScreen extends Screen {
     private static final int CONTENT_TOP=HEADER+5, CONTENT_BOTTOM=H-39;
     private final CatalogScroll catalogScroll=new CatalogScroll(CONTENT_BOTTOM-CONTENT_TOP,63,59,4,3,RIGHT-LEFT-22);
     private boolean changed, settings, info;
+    private final WallpaperWheel wheel=new WallpaperWheel();
+    private static final int WHEEL_CX=298, WHEEL_CY=187, WHEEL_RX=135, WHEEL_RY=103;
+    private static final int WHEEL_CARD=37, GRID_COLS=3, GRID_ROWS=4, GRID_X=484, GRID_Y=65, GRID_W=52, GRID_H=55;
+    private boolean wheelTab(){return Catalog.usesWheel(Catalog.TAB_SLOTS[tab][0]);}
+    private void resetWheel(){if(wheelTab())wheel.reset(Skins.count(focusSlot)+1,focusIndex+1);}
+
     private int focusSlot=Catalog.TAB_SLOTS[tab][0], focusIndex=-1, colorPart=0;
     private int cacheSlot=-1,cacheIndex=-1;
     private float hueOverride=-1;
@@ -70,7 +76,7 @@ public class MenuScreen extends Screen {
     private void chooseFocus(int t) {
         focusSlot=Catalog.TAB_SLOTS[t][0];focusIndex=Skins.chosen(focusSlot);
         for(int slot:Catalog.TAB_SLOTS[t])if(Skins.chosen(slot)>=0){focusSlot=slot;focusIndex=Skins.chosen(slot);break;}
-        colorPart=0;hueOverride=-1;cacheSlot=-1;
+        colorPart=0;hueOverride=-1;cacheSlot=-1;resetWheel();
     }
     private void focus(int slot,int index) {
         focusSlot=slot;focusIndex=index;colorPart=0;hueOverride=-1;cacheSlot=-1;
@@ -174,7 +180,7 @@ public class MenuScreen extends Screen {
     @Override public void render(GuiGraphics g,int mx,int my,float delta) {
         motion.beginFrame();
         sidebar.frame();
-        if(!settings) catalogScroll.frame(tab);
+        if(!settings){if(wheelTab())wheel.frame();else catalogScroll.frame(tab);}
         mouseX=motion.ready()?localX(mx):-10000; mouseY=motion.ready()?localY(my):-10000;
         // The menu is visible immediately; only its position and size animate.
         g.fill(0,0,width,height,alpha(0xFF070411,Math.round(68*motion.eased())));
@@ -193,8 +199,7 @@ public class MenuScreen extends Screen {
         art(g,"snowbank",2,H-19,W-4,18,1160,38);
         drawHeader(g);
         drawSidebar(g);
-        if (settings) drawSettings(g); else drawCatalog(g);
-        drawRight(g);
+        if (settings) drawSettings(g); else if(wheelTab())drawWallpaperWheel(g); else {drawCatalog(g);drawRight(g);}
         art(g,"tree",5,H-103,68,100,152,200);
         art(g,"snowman",64,H-43,26,38,62,74);
         art(g,"snowman",91,H-41,24,37,62,74);
@@ -238,7 +243,7 @@ public class MenuScreen extends Screen {
         label(g,fit(name+" - "+Catalog.role(name),LEFT-16),10,43,MUTED);
         title(g,settings?"Настройки":TABS[tab],LEFT+12,9,1.65f,WHITE);
         if(settings)label(g,fit(name+" - "+Catalog.role(name),260),LEFT+12,29,MUTED);
-        else if(tab!=0) {
+        else if(tab!=0&&!wheelTab()) {
             int[] groups=Catalog.TAB_SLOTS[tab];
             int w=Math.min(107,(RIGHT-LEFT-26-(groups.length-1)*4)/groups.length);
             for(int j=0;j<groups.length;j++){
@@ -322,6 +327,87 @@ public class MenuScreen extends Screen {
         }
         label(g,"Вариантов: "+catalogScroll.count(),LEFT+12,H-27,MUTED);
         
+    }
+    /** Hefner's radial picker: a full orbit of miniatures, large live preview,
+     * and an independently scrollable grid. The grid and the orbit select the same ID. */
+    private void chooseWall(int position,boolean reveal){
+        wheel.select(position,reveal);
+        int index=wheel.selected()-1;
+        Skins.choose(focusSlot,index);focus(focusSlot,index);changed=true;
+    }
+    private String wallName(int card){
+        return card==0?"Обычная":Skins.name(focusSlot,card-1);
+    }
+    private void wallArt(GuiGraphics g,int card,int x,int y,int w,int h,boolean slots){
+        WallpaperPreview.draw(g,minecraft,focusSlot,card-1,x,y,w,h,slots);
+    }
+    private int ringX(int offset){return WHEEL_CX+(int)Math.round(WHEEL_RX*Math.sin(wheel.angle(offset)));}
+    private int ringY(int offset){return WHEEL_CY-(int)Math.round(WHEEL_RY*Math.cos(wheel.angle(offset)));}
+    private void drawWallpaperWheel(GuiGraphics g){
+        int sel=wheel.selected();
+        int total=wheel.count();
+        center(g,fit(wallName(sel),RIGHT-LEFT-24),WHEEL_CX,38,WHITE);
+        // Subtle full circle, made from two separate accent bands; no external UI artwork.
+        for(int j=0;j<120;j++){
+            double a=j*Math.PI/60;
+            int x=WHEEL_CX+(int)Math.round(WHEEL_RX*Math.sin(a));
+            int y=WHEEL_CY-(int)Math.round(WHEEL_RY*Math.cos(a));
+            round(g,x-2,y-2,5,5,2,alpha(accent(),45));
+        }
+        int n=Math.min(10,total);
+        for(int j=0;j<n;j++){
+            int off=j-n/2,card=wheel.ringCard(off);
+            int x=ringX(off)-WHEEL_CARD/2,y=ringY(off)-WHEEL_CARD/2;
+            boolean selected=card==sel;
+            outline(g,x,y,WHEEL_CARD,WHEEL_CARD,7,selected?accent():shade(.36f),selected?shade(.5f):0xF0131021);
+            wallArt(g,card,x+3,y+3,WHEEL_CARD-6,WHEEL_CARD-6,false);
+            if(selected)border(g,x-2,y-2,WHEEL_CARD+4,WHEEL_CARD+4,8,accent());
+        }
+        int pw=focusSlot==Catalog.INVENTORY?136:156,ph=focusSlot==Catalog.INVENTORY?128:110;
+        int px=WHEEL_CX-pw/2,py=WHEEL_CY-ph/2;
+        outline(g,px-5,py-5,pw+10,ph+10,9,shade(.62f),0xF0100D1D);
+        wallArt(g,sel,px,py,pw,ph,true);
+        button(g,LEFT+11,176,26,22,"‹",false);
+        button(g,RIGHT-37,176,26,22,"›",false);
+        center(g,(sel==0?"Стандарт":sel+" / "+(total-1)),WHEEL_CX,311,MUTED);
+        label(g,"Колёсико мыши — вращать",LEFT+12,H-24,MUTED);
+        label(g,"Варианты: "+(total-1),GRID_X,48,WHITE);
+        for(int j=0;j<GRID_COLS*GRID_ROWS;j++){
+            int card=wheel.gridStart()+j;
+            if(card>=total)break;
+            int x=GRID_X+(j%GRID_COLS)*56,y=GRID_Y+(j/GRID_COLS)*57;
+            outline(g,x,y,GRID_W,GRID_H,6,card==sel?accent():shade(.32f),card==sel?shade(.47f):hover(x,y,GRID_W,GRID_H)?shade(.28f):0xEE100D1D);
+            wallArt(g,card,x+3,y+3,GRID_W-6,GRID_H-18,false);
+            scaledCenter(g,wallName(card),x+GRID_W/2,y+GRID_H-12,GRID_W-4,WHITE);
+        }
+        if(total>GRID_COLS*GRID_ROWS){
+            button(g,GRID_X,294,52,20,"‹",false);
+            center(g,(wheel.gridStart()/GRID_COLS+1)+" / "+Math.max(1,(total+GRID_COLS-1)/GRID_COLS-GRID_ROWS+1),GRID_X+80,300,MUTED);
+            button(g,GRID_X+112,294,52,20,"›",false);
+        }
+        button(g,GRID_X,H-34,164,24,"Применить",true);
+    }
+    private boolean clickWallpaper(int x,int y){
+        if(inside(x,y,GRID_X,H-34,164,24)){onClose();return true;}
+        if(inside(x,y,LEFT+11,176,26,22)){chooseWall(wheel.selected()-1,true);return true;}
+        if(inside(x,y,RIGHT-37,176,26,22)){chooseWall(wheel.selected()+1,true);return true;}
+        if(inside(x,y,GRID_X,294,52,20)){wheel.scrollGrid(-1);return true;}
+        if(inside(x,y,GRID_X+112,294,52,20)){wheel.scrollGrid(1);return true;}
+        for(int j=0;j<GRID_COLS*GRID_ROWS;j++){
+            int card=wheel.gridStart()+j;
+            if(card>=wheel.count())break;
+            if(inside(x,y,GRID_X+(j%GRID_COLS)*56,GRID_Y+(j/GRID_COLS)*57,GRID_W,GRID_H)){
+                chooseWall(card,false);return true;
+            }
+        }
+        int n=Math.min(10,wheel.count());
+        for(int j=0;j<n;j++){
+            int off=j-n/2;
+            if(inside(x,y,ringX(off)-WHEEL_CARD/2,ringY(off)-WHEEL_CARD/2,WHEEL_CARD,WHEEL_CARD)){
+                chooseWall(wheel.ringCard(off),true);return true;
+            }
+        }
+        return false;
     }
     private void drawRight(GuiGraphics g) {
         if(settings)return;
@@ -494,7 +580,7 @@ public class MenuScreen extends Screen {
         round(g,0,0,W,H,UiSettings.radius,0xB5080610);
         outline(g,145,99,290,125,12,accent(),0xFF181127);
         title(g,"Hefner packs",164,116,1.6f,accent());
-        label(g,"Версия 1.3.13 • Minecraft 1.21.11",164,143,WHITE);
+        label(g,"Версия 1.4.0 • Minecraft 1.21.11",164,143,WHITE);
         label(g,"Fabric • Открыть меню: Right Shift",164,159,MUTED);
         button(g,251,187,78,22,"Закрыть",true);
     }
@@ -544,6 +630,7 @@ public class MenuScreen extends Screen {
             if(inside(x,y,LEFT+255,316,245,20)){UiSettings.classic=true;setSettings(false);minecraft.setScreen(new LegacyMenuScreen(changed));return true;}
             return false;
         }
+        if(wheelTab())return clickWallpaper(x,y);
         int[] groups=Catalog.TAB_SLOTS[tab];
         int w=Math.min(107,(RIGHT-LEFT-26-(groups.length-1)*4)/groups.length);
         for(int j=0;tab!=0&&j<groups.length;j++)if(inside(x,y,LEFT+12+j*(w+4),36,w,18)){
@@ -567,6 +654,13 @@ public class MenuScreen extends Screen {
         int x=localX(mx),y=localY(my);
         if(inside(x,y,8,SIDE_TOP,LEFT-12,SIDE_HEIGHT)){
             sidebar.scroll(vertical);return true;
+        }
+        if(!settings&&wheelTab()&&inside(x,y,LEFT,HEADER,W-LEFT,H-HEADER)){
+            if(!Double.isFinite(vertical)||vertical==0)return true;
+            int dir=vertical>0?-1:1;
+            if(x>=RIGHT)wheel.scrollGrid(dir);
+            else chooseWall(wheel.selected()+dir,true);
+            return true;
         }
         if(!settings&&inside(x,y,LEFT,HEADER,RIGHT-LEFT,H-HEADER)){
             catalogScroll.wheel(tab,vertical);
