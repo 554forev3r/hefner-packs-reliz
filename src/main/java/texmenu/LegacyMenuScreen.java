@@ -8,9 +8,9 @@ import net.minecraft.network.chat.Component;
 /** Compact alternative: the same continuous category list, without changing saved selections. */
 public class LegacyMenuScreen extends Screen {
     private static final int W=436,H=268,LEFT=106,SIDE_TOP=8,SIDE_HEIGHT=252;
-    private static final int CONTENT_TOP=33,CONTENT_BOTTOM=H-27,CARD_STEP=45;
+    private static final int CONTENT_TOP=33,CONTENT_BOTTOM=H-27;
     private static int tab=0;
-    private final CatalogScroll catalogScroll=new CatalogScroll(CONTENT_BOTTOM-CONTENT_TOP,CARD_STEP);
+    private final CatalogScroll catalogScroll=new CatalogScroll(CONTENT_BOTTOM-CONTENT_TOP,58,43,4,2,W-LEFT-20);
     private boolean changed;
     private final SidebarScroll sidebar=new SidebarScroll(Catalog.TABS.length,SIDE_HEIGHT,tab);
     private final OpenMotion motion=new OpenMotion();
@@ -57,6 +57,7 @@ public class LegacyMenuScreen extends Screen {
         label(g,"Hefner packs",LEFT+11,10,0xFFB98CFF);
         button(g,W-90,6,80,18,"Hefner UI",false);
         g.fill(LEFT+7,28,W-7,29,0xFF47365C);
+        int cardW=catalogScroll.cardW(),cardH=catalogScroll.cardH();
         g.enableScissor(LEFT+8,CONTENT_TOP,W-9,CONTENT_BOTTOM);
         try{
             for(CatalogScroll.Group group:catalogScroll.groups()){
@@ -68,16 +69,16 @@ public class LegacyMenuScreen extends Screen {
                 if(group.count()==0&&catalogScroll.visible(headerY+CatalogScroll.HEADER,20,CONTENT_TOP))
                     label(g,"Вариантов пока нет",LEFT+11,headerY+CatalogScroll.HEADER+4,0xFFBEB2D4);
                 for(int i=0;i<group.count();i++){
-                    int tx=LEFT+11+(i%CatalogScroll.COLUMNS)*62, ty=catalogScroll.y(CONTENT_TOP,group.cardTop(i,CARD_STEP));
-                    if(!catalogScroll.visible(ty,43,CONTENT_TOP))continue;
-                    boolean selected=Skins.chosen(slot)==i,hover=my>=CONTENT_TOP&&my<CONTENT_BOTTOM&&inside(mx,my,tx,ty,58,43);
-                    g.fill(tx,ty,tx+58,ty+43,selected?0xFF3A2560:hover?0xFF261D36:0xFF19131F);
-                    if(selected)g.fill(tx,ty+42,tx+58,ty+43,0xFFB98CFF);
+                    int tx=LEFT+11+(i%catalogScroll.columns())*catalogScroll.colStep(), ty=catalogScroll.y(CONTENT_TOP,catalogScroll.cardTop(group,i));
+                    if(!catalogScroll.visible(ty,cardH,CONTENT_TOP))continue;
+                    boolean selected=Skins.chosen(slot)==i,hover=my>=CONTENT_TOP&&my<CONTENT_BOTTOM&&inside(mx,my,tx,ty,cardW,cardH);
+                    g.fill(tx,ty,tx+cardW,ty+cardH,selected?0xFF3A2560:hover?0xFF261D36:0xFF19131F);
+                    if(selected)g.fill(tx,ty+cardH-1,tx+cardW,ty+cardH,0xFFB98CFF);
                     String detail=VariantPreview.detail(slot,i);
-                    int previewSize=detail.isEmpty()?28:19;
-                    VariantPreview.draw(g,minecraft,slot,i,tx+(58-previewSize)/2,ty+1,previewSize);
-                    center(g,fit(Skins.name(slot,i),55),tx+29,ty+(detail.isEmpty()?31:21),0xFFD8D0E8);
-                    if(!detail.isEmpty())center(g,detail,tx+29,ty+32,0xFFBEB2D4);
+                    int previewSize=Math.max(5,Math.min(cardW-4,cardH-(detail.isEmpty()?15:24)));
+                    VariantPreview.draw(g,minecraft,slot,i,tx+(cardW-previewSize)/2,ty+1,previewSize);
+                    center(g,fit(Skins.name(slot,i),cardW-3),tx+cardW/2,ty+cardH-(detail.isEmpty()?12:22),0xFFD8D0E8);
+                    if(!detail.isEmpty())center(g,detail,tx+cardW/2,ty+cardH-11,0xFFBEB2D4);
                 }
                 int noteY=catalogScroll.y(CONTENT_TOP,group.noteTop());
                 if(group.note()&&catalogScroll.visible(noteY,14,CONTENT_TOP))
@@ -101,7 +102,7 @@ public class LegacyMenuScreen extends Screen {
             UiSettings.classic=false;UiSettings.save();minecraft.setScreen(new MenuScreen(changed));return true;
         }
         if(mx>=8&&mx<98){int t=sidebar.hit(my,SIDE_TOP);if(t>=0){tab=t;catalogScroll.reset(t);return true;}}
-        CatalogScroll.Hit hit=catalogScroll.hit(tab,mx,my,CONTENT_TOP,LEFT+11,62,58,43,W-80,68);
+        CatalogScroll.Hit hit=catalogScroll.hit(tab,mx,my,CONTENT_TOP,LEFT+11,W-80,68);
         if(hit!=null){Skins.choose(hit.slot(),hit.index());changed=true;return true;}
         if(inside(mx,my,W-62,H-24,54,18)){onClose();return true;}
         return false;

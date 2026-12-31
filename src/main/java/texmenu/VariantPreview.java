@@ -33,7 +33,13 @@ final class VariantPreview {
             CategoryIcons.draw(g,minecraft,category,x,y,size);
             return;
         }
-        Identifier id=Identifier.fromNamespaceAndPath("texturemenu","textures/gui/skins/"+slot+"_"+Skins.resourceIndex(slot,index)+".png");
+        int resource=Skins.resourceIndex(slot,index);
+        if(slot==3&&resource>=20&&resource<=27){
+            Identifier photo=Identifier.fromNamespaceAndPath("texturemenu","textures/gui/totems/"+resource+".png");
+            g.blit(RenderPipelines.GUI_TEXTURED,photo,x,y,0,0,size,size,128,128,128,128);
+            return;
+        }
+        Identifier id=Identifier.fromNamespaceAndPath("texturemenu","textures/gui/skins/"+slot+"_"+resource+".png");
         g.blit(RenderPipelines.GUI_TEXTURED,id,x,y,0,0,size,size,32,32,32,32);
     }
     private VariantPreview(){}

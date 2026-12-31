@@ -51,6 +51,14 @@ final class Skins {
         if (Files.exists(CONFIG)) {
             try (Reader in = Files.newBufferedReader(CONFIG)) {
                 CHOICE.load(in);
+                // IDs 20–27 now contain new pictures; do not silently apply
+                // a different texture when an older build selected a removed totem.
+                if (!"2".equals(CHOICE.getProperty("totems_revision"))) {
+                    try {
+                        int old=Integer.parseInt(CHOICE.getProperty("totem","-1"));
+                        if(old>=20&&old<=27)CHOICE.setProperty("totem","removed");
+                    } catch(NumberFormatException ignored){}
+                }
                 // RC1/RC2 saved a local ZIP as the last numeric index. Preserve it
                 // before adding new built-ins at those same numeric positions.
                 if (!"2".equals(CHOICE.getProperty("variant_format"))) {
@@ -146,6 +154,7 @@ final class Skins {
             for (int slot=0; slot<SLOTS.length; slot++)
                 if (!Catalog.visibleSlot(slot) || ((slot==0||slot==1||slot==8||slot==3)&&chosen(slot)<0)) CHOICE.remove(SLOTS[slot]);
             CHOICE.setProperty("variant_format", "2");
+            CHOICE.setProperty("totems_revision","2");
             Files.createDirectories(CONFIG.getParent());
             try (Writer out = Files.newBufferedWriter(CONFIG)) {
                 CHOICE.store(out, null);

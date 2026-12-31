@@ -1,0 +1,50 @@
+[
+  {
+    "index": 20,
+    "label": "Привидение",
+    "source": "Изображение пользователя",
+    "path": "variants/3/20/assets/minecraft/textures/item/totem_of_undying.png"
+  },
+  {
+    "index": 21,
+    "label": "Рубиновый король",
+    "source": "Изображение пользователя",
+    "path": "variants/3/21/assets/minecraft/textures/item/totem_of_undying.png"
+  },
+  {
+    "index": 22,
+    "label": "Аметистовый король",
+    "source": "Изображение пользователя",
+    "path": "variants/3/22/assets/minecraft/textures/item/totem_of_undying.png"
+  },
+  {
+    "index": 23,
+    "label": "Ждун",
+    "source": "Изображение пользователя",
+    "path": "variants/3/23/assets/minecraft/textures/item/totem_of_undying.png"
+  },
+  {
+    "index": 24,
+    "label": "Лев-заяц",
+    "source": "Изображение пользователя",
+    "path": "variants/3/24/assets/minecraft/textures/item/totem_of_undying.png"
+  },
+  {
+    "index": 25,
+    "label": "Птица",
+    "source": "Изображение пользователя",
+    "path": "variants/3/25/assets/minecraft/textures/item/totem_of_undying.png"
+  },
+  {
+    "index": 26,
+    "label": "Бирюзовый портрет",
+    "source": "Изображение пользователя",
+    "path": "variants/3/26/assets/minecraft/textures/item/totem_of_undying.png"
+  },
+  {
+    "index": 27,
+    "label": "Портрет в шапке",
+    "source": "Изображение пользователя",
+    "path": "variants/3/27/assets/minecraft/textures/item/totem_of_undying.png"
+  }
+]

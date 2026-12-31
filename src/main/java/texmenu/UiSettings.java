@@ -9,7 +9,7 @@ import net.fabricmc.loader.api.FabricLoader;
 
 final class UiSettings {
     private static final Path FILE = FabricLoader.getInstance().getConfigDir().resolve("hefner-ui.properties");
-    static int opacity = 80, size = 100, snow = 100, radius = 12, theme = 0, fontStyle = 0;
+    static int opacity = 80, size = 100, snow = 100, radius = 12, theme = 0, fontStyle = 0, cardSize = 100;
     static boolean glow = true, classic = false, secretTotem = false;
     static final String[] THEMES = {"Фиолетовая","Голубая","Красная","Белая","Зелёная","Оранжевая","Розовая","Золотая","Бирюзовая","Лайм","Синяя","Тёмная"};
     static final String[] FONTS = {"Manrope", "Minecraft", "Noto Sans"};
@@ -23,6 +23,7 @@ final class UiSettings {
                 opacity = number(p, "opacity", 80, 50, 100);
                 size = number(p, "size", 100, 75, 120);
                 snow = number(p, "snow", 100, 0, 100);
+                cardSize = number(p, "cardSize", 100, 75, 160);
                 radius = number(p, "radius", 12, 0, 20);
                 theme = number(p, "theme", 0, 0, THEMES.length - 1);
                 fontStyle = number(p, "fontStyle", 0, 0, FONTS.length - 1);
@@ -39,13 +40,14 @@ final class UiSettings {
     }
 
     static void reset() {
-        opacity = 80; size = 100; snow = 100; radius = 12; theme = 0; fontStyle = 0; glow = true; classic = false;
+        opacity = 80; size = 100; cardSize = 100; snow = 100; radius = 12; theme = 0; fontStyle = 0; glow = true; classic = false;
     }
 
     static boolean save() {
         Properties p = new Properties();
         p.setProperty("opacity", "" + opacity);
         p.setProperty("size", "" + size);
+        p.setProperty("cardSize", "" + cardSize);
         p.setProperty("snow", "" + snow);
         p.setProperty("radius", "" + radius);
         p.setProperty("theme", "" + theme);

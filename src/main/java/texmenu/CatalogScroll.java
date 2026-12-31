@@ -7,28 +7,45 @@ import java.util.List;
  * Each group keeps its own stable slot and selection. Rendering and hit-testing
  * use the same coordinates, including the rounded animated scroll offset. */
 final class CatalogScroll {
-    static final int COLUMNS=5, HEADER=22, GAP=8, NOTE=14;
+    static final int HEADER=22, GAP=8, NOTE=14;
     record Group(int slot,int top,int count,int bodyHeight,boolean note) {
-        int cardTop(int index,int rowStep){return top+HEADER+(index/COLUMNS)*rowStep;}
+        int cardTop(int index,int rowStep,int columns){return top+HEADER+(index/columns)*rowStep;}
         int noteTop(){return top+HEADER+bodyHeight;}
     }
     record Hit(int slot,int index) {}
-    private final int viewport,rowStep;
+    private final int viewport,baseW,baseH,colGap,rowGap,contentWidth;
+    private int cardW,cardH,colStep,rowStep,columns;
     private float offset,target;
     private long lastFrame;
     private int tab=-1,total,totalCount;
     private List<Group> groups=List.of();
-    CatalogScroll(int viewport,int rowStep){this.viewport=viewport;this.rowStep=rowStep;}
+    CatalogScroll(int viewport,int baseW,int baseH,int colGap,int rowGap,int contentWidth){
+        this.viewport=viewport;this.baseW=baseW;this.baseH=baseH;this.colGap=colGap;this.rowGap=rowGap;this.contentWidth=contentWidth;
+        metrics();
+    }
+    private void metrics(){
+        cardW=Math.round(baseW*UiSettings.cardSize/100f);
+        cardH=Math.round(baseH*UiSettings.cardSize/100f);
+        colStep=cardW+colGap;rowStep=cardH+rowGap;
+        columns=Math.max(1,(contentWidth+colGap)/colStep);
+    }
+    int cardW(){return cardW;} int cardH(){return cardH;}
+    int colStep(){return colStep;} int rowStep(){return rowStep;} int columns(){return columns;}
+    int cardTop(Group group,int index){return group.cardTop(index,rowStep,columns);}
+
     void reset(int tab){this.tab=-1;offset=target=0;lastFrame=0;layout(tab);}
     void layout(int currentTab){
         if(tab!=currentTab){tab=currentTab;offset=target=0;lastFrame=0;}
+        int previousColumns=columns, previousRowStep=rowStep;
+        metrics();
+        if(columns!=previousColumns||rowStep!=previousRowStep){offset=target=0;}
         int y=0,countAll=0;
         List<Group> next=new ArrayList<>();
         for(int slot:Catalog.TAB_SLOTS[tab]){
             int count=Skins.count(slot);
             boolean note=false;
             for(int i=0;i<count;i++)if(VariantPreview.modelOnly(slot,i)){note=true;break;}
-            int body=count==0?20:((count+COLUMNS-1)/COLUMNS)*rowStep;
+            int body=count==0?20:((count+columns-1)/columns)*rowStep;
             next.add(new Group(slot,y,count,body,note));
             y+=HEADER+body+(note?NOTE:0)+GAP;
             countAll+=count;
@@ -55,7 +72,7 @@ final class CatalogScroll {
     int thumbHeight(){return max()==0?viewport:Math.max(20,viewport*viewport/total);}
     int thumbY(int top){return max()==0?top:top+Math.round(offset/max()*(viewport-thumbHeight()));}
     boolean visible(int y,int height,int top){return y+height>top&&y<top+viewport;}
-    Hit hit(int tab,int x,int y,int screenTop,int left,int colStep,int cardW,int cardH,int resetX,int resetW){
+    Hit hit(int tab,int x,int y,int screenTop,int left,int resetX,int resetW){
         layout(tab);
         if(y<screenTop||y>=screenTop+viewport)return null;
         int contentY=y-screenTop+position();
@@ -63,7 +80,7 @@ final class CatalogScroll {
             if(x>=resetX&&x<resetX+resetW&&contentY>=group.top()+1&&contentY<group.top()+18)
                 return new Hit(group.slot(),-1);
             for(int i=0;i<group.count();i++){
-                int tx=left+(i%COLUMNS)*colStep, ty=group.cardTop(i,rowStep);
+                int tx=left+(i%columns)*colStep, ty=cardTop(group,i);
                 if(x>=tx&&x<tx+cardW&&contentY>=ty&&contentY<ty+cardH)return new Hit(group.slot(),i);
             }
         }
