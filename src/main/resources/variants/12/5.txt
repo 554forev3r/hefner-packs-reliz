@@ -1,0 +1,7 @@
+assets/minecraft/textures/item/bow.png
+assets/minecraft/textures/item/bow_pulling_0.png
+assets/minecraft/textures/item/bow_pulling_1.png
+assets/minecraft/textures/item/bow_pulling_2.png
+assets/minecraft/textures/item/arrow.png
+assets/minecraft/textures/item/tipped_arrow_base.png
+assets/minecraft/textures/item/tipped_arrow_head.png

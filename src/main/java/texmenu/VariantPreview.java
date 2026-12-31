@@ -34,7 +34,7 @@ final class VariantPreview {
             return;
         }
         int resource=Skins.resourceIndex(slot,index);
-        if(slot==3&&resource>=20&&resource<=27){
+        if(slot==3&&resource>=20&&resource<=28){
             Identifier photo=Identifier.fromNamespaceAndPath("texturemenu","textures/gui/totems/"+resource+".png");
             g.blit(RenderPipelines.GUI_TEXTURED,photo,x,y,0,0,size,size,128,128,128,128);
             return;

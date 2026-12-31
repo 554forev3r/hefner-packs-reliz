@@ -1,0 +1,1361 @@
+{
+  "retained": [
+    {
+      "slot": 0,
+      "resource_id": 0,
+      "label": "Coal"
+    },
+    {
+      "slot": 1,
+      "resource_id": 0,
+      "label": "Coal"
+    },
+    {
+      "slot": 0,
+      "resource_id": 1,
+      "label": "Akame"
+    },
+    {
+      "slot": 1,
+      "resource_id": 1,
+      "label": "Akame"
+    },
+    {
+      "slot": 0,
+      "resource_id": 2,
+      "label": "Haimiya"
+    },
+    {
+      "slot": 1,
+      "resource_id": 2,
+      "label": "Haimiya"
+    },
+    {
+      "slot": 0,
+      "resource_id": 3,
+      "label": "Marin"
+    },
+    {
+      "slot": 1,
+      "resource_id": 3,
+      "label": "Marin"
+    },
+    {
+      "slot": 0,
+      "resource_id": 4,
+      "label": "Pink"
+    },
+    {
+      "slot": 1,
+      "resource_id": 4,
+      "label": "Pink"
+    },
+    {
+      "slot": 0,
+      "resource_id": 5,
+      "label": "Black"
+    },
+    {
+      "slot": 1,
+      "resource_id": 5,
+      "label": "Black"
+    },
+    {
+      "slot": 1,
+      "resource_id": 6,
+      "label": "Alya"
+    },
+    {
+      "slot": 0,
+      "resource_id": 6,
+      "label": "Femme"
+    },
+    {
+      "slot": 1,
+      "resource_id": 7,
+      "label": "Femme"
+    },
+    {
+      "slot": 8,
+      "resource_id": 0,
+      "label": "Femme"
+    },
+    {
+      "slot": 1,
+      "resource_id": 8,
+      "label": "Darkness"
+    },
+    {
+      "slot": 1,
+      "resource_id": 9,
+      "label": "Blood"
+    },
+    {
+      "slot": 0,
+      "resource_id": 7,
+      "label": "Falchion"
+    },
+    {
+      "slot": 1,
+      "resource_id": 10,
+      "label": "Falchion"
+    },
+    {
+      "slot": 8,
+      "resource_id": 1,
+      "label": "Falchion"
+    },
+    {
+      "slot": 1,
+      "resource_id": 11,
+      "label": "Sayaka 3D"
+    },
+    {
+      "slot": 0,
+      "resource_id": 8,
+      "label": "Frost"
+    },
+    {
+      "slot": 1,
+      "resource_id": 12,
+      "label": "Frost"
+    },
+    {
+      "slot": 8,
+      "resource_id": 2,
+      "label": "Frost"
+    },
+    {
+      "slot": 0,
+      "resource_id": 9,
+      "label": "Nebula"
+    },
+    {
+      "slot": 1,
+      "resource_id": 13,
+      "label": "Nebula"
+    },
+    {
+      "slot": 8,
+      "resource_id": 3,
+      "label": "Nebula"
+    },
+    {
+      "slot": 0,
+      "resource_id": 10,
+      "label": "Ember"
+    },
+    {
+      "slot": 1,
+      "resource_id": 14,
+      "label": "Ember"
+    },
+    {
+      "slot": 8,
+      "resource_id": 4,
+      "label": "Ember"
+    },
+    {
+      "slot": 0,
+      "resource_id": 11,
+      "label": "Vector Ash"
+    },
+    {
+      "slot": 0,
+      "resource_id": 20,
+      "label": "Glacier Ice"
+    },
+    {
+      "slot": 0,
+      "resource_id": 29,
+      "label": "Orbit Ruby"
+    },
+    {
+      "slot": 0,
+      "resource_id": 38,
+      "label": "Warden Mint"
+    },
+    {
+      "slot": 0,
+      "resource_id": 47,
+      "label": "Spectre Void"
+    },
+    {
+      "slot": 0,
+      "resource_id": 56,
+      "label": "Rift Gold"
+    },
+    {
+      "slot": 0,
+      "resource_id": 65,
+      "label": "Apex Rose"
+    },
+    {
+      "slot": 0,
+      "resource_id": 74,
+      "label": "Nova Jade"
+    },
+    {
+      "slot": 0,
+      "resource_id": 75,
+      "label": "Vortex Ash"
+    },
+    {
+      "slot": 0,
+      "resource_id": 84,
+      "label": "Titan Ice"
+    },
+    {
+      "slot": 1,
+      "resource_id": 18,
+      "label": "Vector Mint"
+    },
+    {
+      "slot": 1,
+      "resource_id": 27,
+      "label": "Glacier Void"
+    },
+    {
+      "slot": 1,
+      "resource_id": 36,
+      "label": "Orbit Gold"
+    },
+    {
+      "slot": 1,
+      "resource_id": 45,
+      "label": "Warden Rose"
+    },
+    {
+      "slot": 1,
+      "resource_id": 54,
+      "label": "Spectre Jade"
+    },
+    {
+      "slot": 1,
+      "resource_id": 55,
+      "label": "Rift Ash"
+    },
+    {
+      "slot": 1,
+      "resource_id": 64,
+      "label": "Apex Ice"
+    },
+    {
+      "slot": 1,
+      "resource_id": 73,
+      "label": "Nova Ruby"
+    },
+    {
+      "slot": 1,
+      "resource_id": 82,
+      "label": "Vortex Mint"
+    },
+    {
+      "slot": 1,
+      "resource_id": 91,
+      "label": "Titan Void"
+    },
+    {
+      "slot": 8,
+      "resource_id": 10,
+      "label": "Vector Gold"
+    },
+    {
+      "slot": 8,
+      "resource_id": 19,
+      "label": "Glacier Rose"
+    },
+    {
+      "slot": 8,
+      "resource_id": 28,
+      "label": "Orbit Jade"
+    },
+    {
+      "slot": 8,
+      "resource_id": 29,
+      "label": "Warden Ash"
+    },
+    {
+      "slot": 8,
+      "resource_id": 38,
+      "label": "Spectre Ice"
+    },
+    {
+      "slot": 8,
+      "resource_id": 47,
+      "label": "Rift Ruby"
+    },
+    {
+      "slot": 8,
+      "resource_id": 56,
+      "label": "Apex Mint"
+    },
+    {
+      "slot": 8,
+      "resource_id": 65,
+      "label": "Nova Void"
+    },
+    {
+      "slot": 8,
+      "resource_id": 74,
+      "label": "Vortex Gold"
+    },
+    {
+      "slot": 8,
+      "resource_id": 83,
+      "label": "Titan Rose"
+    }
+  ],
+  "removed": [
+    {
+      "slot": 0,
+      "resource_id": 12,
+      "label": "Vector Ice"
+    },
+    {
+      "slot": 0,
+      "resource_id": 13,
+      "label": "Vector Ruby"
+    },
+    {
+      "slot": 0,
+      "resource_id": 14,
+      "label": "Vector Mint"
+    },
+    {
+      "slot": 0,
+      "resource_id": 15,
+      "label": "Vector Void"
+    },
+    {
+      "slot": 0,
+      "resource_id": 16,
+      "label": "Vector Gold"
+    },
+    {
+      "slot": 0,
+      "resource_id": 17,
+      "label": "Vector Rose"
+    },
+    {
+      "slot": 0,
+      "resource_id": 18,
+      "label": "Vector Jade"
+    },
+    {
+      "slot": 0,
+      "resource_id": 19,
+      "label": "Glacier Ash"
+    },
+    {
+      "slot": 0,
+      "resource_id": 21,
+      "label": "Glacier Ruby"
+    },
+    {
+      "slot": 0,
+      "resource_id": 22,
+      "label": "Glacier Mint"
+    },
+    {
+      "slot": 0,
+      "resource_id": 23,
+      "label": "Glacier Void"
+    },
+    {
+      "slot": 0,
+      "resource_id": 24,
+      "label": "Glacier Gold"
+    },
+    {
+      "slot": 0,
+      "resource_id": 25,
+      "label": "Glacier Rose"
+    },
+    {
+      "slot": 0,
+      "resource_id": 26,
+      "label": "Glacier Jade"
+    },
+    {
+      "slot": 0,
+      "resource_id": 27,
+      "label": "Orbit Ash"
+    },
+    {
+      "slot": 0,
+      "resource_id": 28,
+      "label": "Orbit Ice"
+    },
+    {
+      "slot": 0,
+      "resource_id": 30,
+      "label": "Orbit Mint"
+    },
+    {
+      "slot": 0,
+      "resource_id": 31,
+      "label": "Orbit Void"
+    },
+    {
+      "slot": 0,
+      "resource_id": 32,
+      "label": "Orbit Gold"
+    },
+    {
+      "slot": 0,
+      "resource_id": 33,
+      "label": "Orbit Rose"
+    },
+    {
+      "slot": 0,
+      "resource_id": 34,
+      "label": "Orbit Jade"
+    },
+    {
+      "slot": 0,
+      "resource_id": 35,
+      "label": "Warden Ash"
+    },
+    {
+      "slot": 0,
+      "resource_id": 36,
+      "label": "Warden Ice"
+    },
+    {
+      "slot": 0,
+      "resource_id": 37,
+      "label": "Warden Ruby"
+    },
+    {
+      "slot": 0,
+      "resource_id": 39,
+      "label": "Warden Void"
+    },
+    {
+      "slot": 0,
+      "resource_id": 40,
+      "label": "Warden Gold"
+    },
+    {
+      "slot": 0,
+      "resource_id": 41,
+      "label": "Warden Rose"
+    },
+    {
+      "slot": 0,
+      "resource_id": 42,
+      "label": "Warden Jade"
+    },
+    {
+      "slot": 0,
+      "resource_id": 43,
+      "label": "Spectre Ash"
+    },
+    {
+      "slot": 0,
+      "resource_id": 44,
+      "label": "Spectre Ice"
+    },
+    {
+      "slot": 0,
+      "resource_id": 45,
+      "label": "Spectre Ruby"
+    },
+    {
+      "slot": 0,
+      "resource_id": 46,
+      "label": "Spectre Mint"
+    },
+    {
+      "slot": 0,
+      "resource_id": 48,
+      "label": "Spectre Gold"
+    },
+    {
+      "slot": 0,
+      "resource_id": 49,
+      "label": "Spectre Rose"
+    },
+    {
+      "slot": 0,
+      "resource_id": 50,
+      "label": "Spectre Jade"
+    },
+    {
+      "slot": 0,
+      "resource_id": 51,
+      "label": "Rift Ash"
+    },
+    {
+      "slot": 0,
+      "resource_id": 52,
+      "label": "Rift Ice"
+    },
+    {
+      "slot": 0,
+      "resource_id": 53,
+      "label": "Rift Ruby"
+    },
+    {
+      "slot": 0,
+      "resource_id": 54,
+      "label": "Rift Mint"
+    },
+    {
+      "slot": 0,
+      "resource_id": 55,
+      "label": "Rift Void"
+    },
+    {
+      "slot": 0,
+      "resource_id": 57,
+      "label": "Rift Rose"
+    },
+    {
+      "slot": 0,
+      "resource_id": 58,
+      "label": "Rift Jade"
+    },
+    {
+      "slot": 0,
+      "resource_id": 59,
+      "label": "Apex Ash"
+    },
+    {
+      "slot": 0,
+      "resource_id": 60,
+      "label": "Apex Ice"
+    },
+    {
+      "slot": 0,
+      "resource_id": 61,
+      "label": "Apex Ruby"
+    },
+    {
+      "slot": 0,
+      "resource_id": 62,
+      "label": "Apex Mint"
+    },
+    {
+      "slot": 0,
+      "resource_id": 63,
+      "label": "Apex Void"
+    },
+    {
+      "slot": 0,
+      "resource_id": 64,
+      "label": "Apex Gold"
+    },
+    {
+      "slot": 0,
+      "resource_id": 66,
+      "label": "Apex Jade"
+    },
+    {
+      "slot": 0,
+      "resource_id": 67,
+      "label": "Nova Ash"
+    },
+    {
+      "slot": 0,
+      "resource_id": 68,
+      "label": "Nova Ice"
+    },
+    {
+      "slot": 0,
+      "resource_id": 69,
+      "label": "Nova Ruby"
+    },
+    {
+      "slot": 0,
+      "resource_id": 70,
+      "label": "Nova Mint"
+    },
+    {
+      "slot": 0,
+      "resource_id": 71,
+      "label": "Nova Void"
+    },
+    {
+      "slot": 0,
+      "resource_id": 72,
+      "label": "Nova Gold"
+    },
+    {
+      "slot": 0,
+      "resource_id": 73,
+      "label": "Nova Rose"
+    },
+    {
+      "slot": 0,
+      "resource_id": 76,
+      "label": "Vortex Ice"
+    },
+    {
+      "slot": 0,
+      "resource_id": 77,
+      "label": "Vortex Ruby"
+    },
+    {
+      "slot": 0,
+      "resource_id": 78,
+      "label": "Vortex Mint"
+    },
+    {
+      "slot": 0,
+      "resource_id": 79,
+      "label": "Vortex Void"
+    },
+    {
+      "slot": 0,
+      "resource_id": 80,
+      "label": "Vortex Gold"
+    },
+    {
+      "slot": 0,
+      "resource_id": 81,
+      "label": "Vortex Rose"
+    },
+    {
+      "slot": 0,
+      "resource_id": 82,
+      "label": "Vortex Jade"
+    },
+    {
+      "slot": 0,
+      "resource_id": 83,
+      "label": "Titan Ash"
+    },
+    {
+      "slot": 0,
+      "resource_id": 85,
+      "label": "Titan Ruby"
+    },
+    {
+      "slot": 0,
+      "resource_id": 86,
+      "label": "Titan Mint"
+    },
+    {
+      "slot": 0,
+      "resource_id": 87,
+      "label": "Titan Void"
+    },
+    {
+      "slot": 0,
+      "resource_id": 88,
+      "label": "Titan Gold"
+    },
+    {
+      "slot": 0,
+      "resource_id": 89,
+      "label": "Titan Rose"
+    },
+    {
+      "slot": 0,
+      "resource_id": 90,
+      "label": "Titan Jade"
+    },
+    {
+      "slot": 1,
+      "resource_id": 15,
+      "label": "Vector Ash"
+    },
+    {
+      "slot": 1,
+      "resource_id": 16,
+      "label": "Vector Ice"
+    },
+    {
+      "slot": 1,
+      "resource_id": 17,
+      "label": "Vector Ruby"
+    },
+    {
+      "slot": 1,
+      "resource_id": 19,
+      "label": "Vector Void"
+    },
+    {
+      "slot": 1,
+      "resource_id": 20,
+      "label": "Vector Gold"
+    },
+    {
+      "slot": 1,
+      "resource_id": 21,
+      "label": "Vector Rose"
+    },
+    {
+      "slot": 1,
+      "resource_id": 22,
+      "label": "Vector Jade"
+    },
+    {
+      "slot": 1,
+      "resource_id": 23,
+      "label": "Glacier Ash"
+    },
+    {
+      "slot": 1,
+      "resource_id": 24,
+      "label": "Glacier Ice"
+    },
+    {
+      "slot": 1,
+      "resource_id": 25,
+      "label": "Glacier Ruby"
+    },
+    {
+      "slot": 1,
+      "resource_id": 26,
+      "label": "Glacier Mint"
+    },
+    {
+      "slot": 1,
+      "resource_id": 28,
+      "label": "Glacier Gold"
+    },
+    {
+      "slot": 1,
+      "resource_id": 29,
+      "label": "Glacier Rose"
+    },
+    {
+      "slot": 1,
+      "resource_id": 30,
+      "label": "Glacier Jade"
+    },
+    {
+      "slot": 1,
+      "resource_id": 31,
+      "label": "Orbit Ash"
+    },
+    {
+      "slot": 1,
+      "resource_id": 32,
+      "label": "Orbit Ice"
+    },
+    {
+      "slot": 1,
+      "resource_id": 33,
+      "label": "Orbit Ruby"
+    },
+    {
+      "slot": 1,
+      "resource_id": 34,
+      "label": "Orbit Mint"
+    },
+    {
+      "slot": 1,
+      "resource_id": 35,
+      "label": "Orbit Void"
+    },
+    {
+      "slot": 1,
+      "resource_id": 37,
+      "label": "Orbit Rose"
+    },
+    {
+      "slot": 1,
+      "resource_id": 38,
+      "label": "Orbit Jade"
+    },
+    {
+      "slot": 1,
+      "resource_id": 39,
+      "label": "Warden Ash"
+    },
+    {
+      "slot": 1,
+      "resource_id": 40,
+      "label": "Warden Ice"
+    },
+    {
+      "slot": 1,
+      "resource_id": 41,
+      "label": "Warden Ruby"
+    },
+    {
+      "slot": 1,
+      "resource_id": 42,
+      "label": "Warden Mint"
+    },
+    {
+      "slot": 1,
+      "resource_id": 43,
+      "label": "Warden Void"
+    },
+    {
+      "slot": 1,
+      "resource_id": 44,
+      "label": "Warden Gold"
+    },
+    {
+      "slot": 1,
+      "resource_id": 46,
+      "label": "Warden Jade"
+    },
+    {
+      "slot": 1,
+      "resource_id": 47,
+      "label": "Spectre Ash"
+    },
+    {
+      "slot": 1,
+      "resource_id": 48,
+      "label": "Spectre Ice"
+    },
+    {
+      "slot": 1,
+      "resource_id": 49,
+      "label": "Spectre Ruby"
+    },
+    {
+      "slot": 1,
+      "resource_id": 50,
+      "label": "Spectre Mint"
+    },
+    {
+      "slot": 1,
+      "resource_id": 51,
+      "label": "Spectre Void"
+    },
+    {
+      "slot": 1,
+      "resource_id": 52,
+      "label": "Spectre Gold"
+    },
+    {
+      "slot": 1,
+      "resource_id": 53,
+      "label": "Spectre Rose"
+    },
+    {
+      "slot": 1,
+      "resource_id": 56,
+      "label": "Rift Ice"
+    },
+    {
+      "slot": 1,
+      "resource_id": 57,
+      "label": "Rift Ruby"
+    },
+    {
+      "slot": 1,
+      "resource_id": 58,
+      "label": "Rift Mint"
+    },
+    {
+      "slot": 1,
+      "resource_id": 59,
+      "label": "Rift Void"
+    },
+    {
+      "slot": 1,
+      "resource_id": 60,
+      "label": "Rift Gold"
+    },
+    {
+      "slot": 1,
+      "resource_id": 61,
+      "label": "Rift Rose"
+    },
+    {
+      "slot": 1,
+      "resource_id": 62,
+      "label": "Rift Jade"
+    },
+    {
+      "slot": 1,
+      "resource_id": 63,
+      "label": "Apex Ash"
+    },
+    {
+      "slot": 1,
+      "resource_id": 65,
+      "label": "Apex Ruby"
+    },
+    {
+      "slot": 1,
+      "resource_id": 66,
+      "label": "Apex Mint"
+    },
+    {
+      "slot": 1,
+      "resource_id": 67,
+      "label": "Apex Void"
+    },
+    {
+      "slot": 1,
+      "resource_id": 68,
+      "label": "Apex Gold"
+    },
+    {
+      "slot": 1,
+      "resource_id": 69,
+      "label": "Apex Rose"
+    },
+    {
+      "slot": 1,
+      "resource_id": 70,
+      "label": "Apex Jade"
+    },
+    {
+      "slot": 1,
+      "resource_id": 71,
+      "label": "Nova Ash"
+    },
+    {
+      "slot": 1,
+      "resource_id": 72,
+      "label": "Nova Ice"
+    },
+    {
+      "slot": 1,
+      "resource_id": 74,
+      "label": "Nova Mint"
+    },
+    {
+      "slot": 1,
+      "resource_id": 75,
+      "label": "Nova Void"
+    },
+    {
+      "slot": 1,
+      "resource_id": 76,
+      "label": "Nova Gold"
+    },
+    {
+      "slot": 1,
+      "resource_id": 77,
+      "label": "Nova Rose"
+    },
+    {
+      "slot": 1,
+      "resource_id": 78,
+      "label": "Nova Jade"
+    },
+    {
+      "slot": 1,
+      "resource_id": 79,
+      "label": "Vortex Ash"
+    },
+    {
+      "slot": 1,
+      "resource_id": 80,
+      "label": "Vortex Ice"
+    },
+    {
+      "slot": 1,
+      "resource_id": 81,
+      "label": "Vortex Ruby"
+    },
+    {
+      "slot": 1,
+      "resource_id": 83,
+      "label": "Vortex Void"
+    },
+    {
+      "slot": 1,
+      "resource_id": 84,
+      "label": "Vortex Gold"
+    },
+    {
+      "slot": 1,
+      "resource_id": 85,
+      "label": "Vortex Rose"
+    },
+    {
+      "slot": 1,
+      "resource_id": 86,
+      "label": "Vortex Jade"
+    },
+    {
+      "slot": 1,
+      "resource_id": 87,
+      "label": "Titan Ash"
+    },
+    {
+      "slot": 1,
+      "resource_id": 88,
+      "label": "Titan Ice"
+    },
+    {
+      "slot": 1,
+      "resource_id": 89,
+      "label": "Titan Ruby"
+    },
+    {
+      "slot": 1,
+      "resource_id": 90,
+      "label": "Titan Mint"
+    },
+    {
+      "slot": 1,
+      "resource_id": 92,
+      "label": "Titan Gold"
+    },
+    {
+      "slot": 1,
+      "resource_id": 93,
+      "label": "Titan Rose"
+    },
+    {
+      "slot": 1,
+      "resource_id": 94,
+      "label": "Titan Jade"
+    },
+    {
+      "slot": 8,
+      "resource_id": 5,
+      "label": "Vector Ash"
+    },
+    {
+      "slot": 8,
+      "resource_id": 6,
+      "label": "Vector Ice"
+    },
+    {
+      "slot": 8,
+      "resource_id": 7,
+      "label": "Vector Ruby"
+    },
+    {
+      "slot": 8,
+      "resource_id": 8,
+      "label": "Vector Mint"
+    },
+    {
+      "slot": 8,
+      "resource_id": 9,
+      "label": "Vector Void"
+    },
+    {
+      "slot": 8,
+      "resource_id": 11,
+      "label": "Vector Rose"
+    },
+    {
+      "slot": 8,
+      "resource_id": 12,
+      "label": "Vector Jade"
+    },
+    {
+      "slot": 8,
+      "resource_id": 13,
+      "label": "Glacier Ash"
+    },
+    {
+      "slot": 8,
+      "resource_id": 14,
+      "label": "Glacier Ice"
+    },
+    {
+      "slot": 8,
+      "resource_id": 15,
+      "label": "Glacier Ruby"
+    },
+    {
+      "slot": 8,
+      "resource_id": 16,
+      "label": "Glacier Mint"
+    },
+    {
+      "slot": 8,
+      "resource_id": 17,
+      "label": "Glacier Void"
+    },
+    {
+      "slot": 8,
+      "resource_id": 18,
+      "label": "Glacier Gold"
+    },
+    {
+      "slot": 8,
+      "resource_id": 20,
+      "label": "Glacier Jade"
+    },
+    {
+      "slot": 8,
+      "resource_id": 21,
+      "label": "Orbit Ash"
+    },
+    {
+      "slot": 8,
+      "resource_id": 22,
+      "label": "Orbit Ice"
+    },
+    {
+      "slot": 8,
+      "resource_id": 23,
+      "label": "Orbit Ruby"
+    },
+    {
+      "slot": 8,
+      "resource_id": 24,
+      "label": "Orbit Mint"
+    },
+    {
+      "slot": 8,
+      "resource_id": 25,
+      "label": "Orbit Void"
+    },
+    {
+      "slot": 8,
+      "resource_id": 26,
+      "label": "Orbit Gold"
+    },
+    {
+      "slot": 8,
+      "resource_id": 27,
+      "label": "Orbit Rose"
+    },
+    {
+      "slot": 8,
+      "resource_id": 30,
+      "label": "Warden Ice"
+    },
+    {
+      "slot": 8,
+      "resource_id": 31,
+      "label": "Warden Ruby"
+    },
+    {
+      "slot": 8,
+      "resource_id": 32,
+      "label": "Warden Mint"
+    },
+    {
+      "slot": 8,
+      "resource_id": 33,
+      "label": "Warden Void"
+    },
+    {
+      "slot": 8,
+      "resource_id": 34,
+      "label": "Warden Gold"
+    },
+    {
+      "slot": 8,
+      "resource_id": 35,
+      "label": "Warden Rose"
+    },
+    {
+      "slot": 8,
+      "resource_id": 36,
+      "label": "Warden Jade"
+    },
+    {
+      "slot": 8,
+      "resource_id": 37,
+      "label": "Spectre Ash"
+    },
+    {
+      "slot": 8,
+      "resource_id": 39,
+      "label": "Spectre Ruby"
+    },
+    {
+      "slot": 8,
+      "resource_id": 40,
+      "label": "Spectre Mint"
+    },
+    {
+      "slot": 8,
+      "resource_id": 41,
+      "label": "Spectre Void"
+    },
+    {
+      "slot": 8,
+      "resource_id": 42,
+      "label": "Spectre Gold"
+    },
+    {
+      "slot": 8,
+      "resource_id": 43,
+      "label": "Spectre Rose"
+    },
+    {
+      "slot": 8,
+      "resource_id": 44,
+      "label": "Spectre Jade"
+    },
+    {
+      "slot": 8,
+      "resource_id": 45,
+      "label": "Rift Ash"
+    },
+    {
+      "slot": 8,
+      "resource_id": 46,
+      "label": "Rift Ice"
+    },
+    {
+      "slot": 8,
+      "resource_id": 48,
+      "label": "Rift Mint"
+    },
+    {
+      "slot": 8,
+      "resource_id": 49,
+      "label": "Rift Void"
+    },
+    {
+      "slot": 8,
+      "resource_id": 50,
+      "label": "Rift Gold"
+    },
+    {
+      "slot": 8,
+      "resource_id": 51,
+      "label": "Rift Rose"
+    },
+    {
+      "slot": 8,
+      "resource_id": 52,
+      "label": "Rift Jade"
+    },
+    {
+      "slot": 8,
+      "resource_id": 53,
+      "label": "Apex Ash"
+    },
+    {
+      "slot": 8,
+      "resource_id": 54,
+      "label": "Apex Ice"
+    },
+    {
+      "slot": 8,
+      "resource_id": 55,
+      "label": "Apex Ruby"
+    },
+    {
+      "slot": 8,
+      "resource_id": 57,
+      "label": "Apex Void"
+    },
+    {
+      "slot": 8,
+      "resource_id": 58,
+      "label": "Apex Gold"
+    },
+    {
+      "slot": 8,
+      "resource_id": 59,
+      "label": "Apex Rose"
+    },
+    {
+      "slot": 8,
+      "resource_id": 60,
+      "label": "Apex Jade"
+    },
+    {
+      "slot": 8,
+      "resource_id": 61,
+      "label": "Nova Ash"
+    },
+    {
+      "slot": 8,
+      "resource_id": 62,
+      "label": "Nova Ice"
+    },
+    {
+      "slot": 8,
+      "resource_id": 63,
+      "label": "Nova Ruby"
+    },
+    {
+      "slot": 8,
+      "resource_id": 64,
+      "label": "Nova Mint"
+    },
+    {
+      "slot": 8,
+      "resource_id": 66,
+      "label": "Nova Gold"
+    },
+    {
+      "slot": 8,
+      "resource_id": 67,
+      "label": "Nova Rose"
+    },
+    {
+      "slot": 8,
+      "resource_id": 68,
+      "label": "Nova Jade"
+    },
+    {
+      "slot": 8,
+      "resource_id": 69,
+      "label": "Vortex Ash"
+    },
+    {
+      "slot": 8,
+      "resource_id": 70,
+      "label": "Vortex Ice"
+    },
+    {
+      "slot": 8,
+      "resource_id": 71,
+      "label": "Vortex Ruby"
+    },
+    {
+      "slot": 8,
+      "resource_id": 72,
+      "label": "Vortex Mint"
+    },
+    {
+      "slot": 8,
+      "resource_id": 73,
+      "label": "Vortex Void"
+    },
+    {
+      "slot": 8,
+      "resource_id": 75,
+      "label": "Vortex Rose"
+    },
+    {
+      "slot": 8,
+      "resource_id": 76,
+      "label": "Vortex Jade"
+    },
+    {
+      "slot": 8,
+      "resource_id": 77,
+      "label": "Titan Ash"
+    },
+    {
+      "slot": 8,
+      "resource_id": 78,
+      "label": "Titan Ice"
+    },
+    {
+      "slot": 8,
+      "resource_id": 79,
+      "label": "Titan Ruby"
+    },
+    {
+      "slot": 8,
+      "resource_id": 80,
+      "label": "Titan Mint"
+    },
+    {
+      "slot": 8,
+      "resource_id": 81,
+      "label": "Titan Void"
+    },
+    {
+      "slot": 8,
+      "resource_id": 82,
+      "label": "Titan Gold"
+    },
+    {
+      "slot": 8,
+      "resource_id": 84,
+      "label": "Titan Jade"
+    }
+  ]
+}

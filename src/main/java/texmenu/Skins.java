@@ -13,22 +13,7 @@ import net.minecraft.server.packs.repository.PackRepository;
 
 final class Skins {
     static final String[] SLOTS = Catalog.SLOT_KEYS;
-    private static final java.util.List<java.util.List<String>> NAMES = loadNames();
-
-    private static java.util.List<java.util.List<String>> loadNames() {
-        java.util.List<java.util.List<String>> list = new java.util.ArrayList<>();
-        for (int i = 0; i < SLOTS.length; i++) list.add(new java.util.ArrayList<>());
-        for (String line : read("/variants/index.txt").split("\n")) {
-            String[] p = line.trim().split("\\|", 3);
-            if (p.length != 3) continue;
-            int slot = Integer.parseInt(p[0]);
-            int index = Integer.parseInt(p[1]);
-            if (slot < 0 || slot >= SLOTS.length || index != list.get(slot).size())
-                throw new IllegalStateException("Invalid variant index: " + line);
-            list.get(slot).add(p[2]);
-        }
-        return list;
-    }
+    private static final VariantIndex INDEX = new VariantIndex(read("/variants/index.txt"), SLOTS.length);
 
     private static String read(String resource) {
         try (InputStream in = Skins.class.getResourceAsStream(resource)) {
@@ -42,7 +27,7 @@ final class Skins {
 
     static String name(int slot, int i) {
         if (localSword(slot, i)) return LocalSwordImports.name(slot);
-        return NAMES.get(slot).get(resourceIndex(slot, i));
+        return INDEX.name(slot, i, hiddenId(slot));
     }
     private static final Path CONFIG = FabricLoader.getInstance().getConfigDir().resolve("texturemenu.properties");
     private static final Properties CHOICE = new Properties();
@@ -77,12 +62,12 @@ final class Skins {
             CHOICE.setProperty(SLOTS[slot], "local");
     }
 
-    private static boolean secretHidden(int slot) {
-        return slot == 3 && !UiSettings.secretTotem && NAMES.get(slot).size() > Catalog.SECRET_TOTEM;
+    private static int hiddenId(int slot) {
+        return slot == 3 && !UiSettings.secretTotem ? Catalog.SECRET_TOTEM : -1;
     }
 
     private static int builtInCount(int slot) {
-        return NAMES.get(slot).size() - (secretHidden(slot) ? 1 : 0);
+        return INDEX.count(slot, hiddenId(slot));
     }
 
     static int count(int slot) {
@@ -96,7 +81,7 @@ final class Skins {
     /** Convert a visible card number to its unchanging resource ID. */
     static int resourceIndex(int slot, int index) {
         if (index < 0 || index >= builtInCount(slot)) return -1;
-        return secretHidden(slot) && index >= Catalog.SECRET_TOTEM ? index + 1 : index;
+        return INDEX.resourceId(slot, index, hiddenId(slot));
     }
 
     /** -1 means the ordinary texture, otherwise the visible card index. */
@@ -106,12 +91,7 @@ final class Skins {
         if ("local".equals(stored)) return LocalSwordImports.available(slot) ? builtInCount(slot) : -1;
         try {
             int raw = Integer.parseInt(stored);
-            if (raw < 0 || raw >= NAMES.get(slot).size()) return -1;
-            if (secretHidden(slot)) {
-                if (raw == Catalog.SECRET_TOTEM) return -1;
-                if (raw > Catalog.SECRET_TOTEM) raw--;
-            }
-            return raw;
+            return INDEX.visibleIndex(slot, raw, hiddenId(slot));
         } catch (NumberFormatException e) {
             return -1;
         }

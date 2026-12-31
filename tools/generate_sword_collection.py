@@ -62,7 +62,8 @@ def main():
     index=VAR/"index.txt"
     lines=index.read_text(encoding="utf-8").splitlines()
     existing={(int(line.split("|",2)[0]),line.split("|",2)[2]):int(line.split("|",2)[1]) for line in lines}
-    start={s:sum(line.startswith(f"{s}|") for line in lines) for s in (0,1,8)}
+    # Keep stable IDs even when the catalog is sparse. Only regenerate retained
+    # original designs; the full 240-variant collection is intentionally retired.
     items={0:["diamond_sword"],1:["netherite_sword"],8:["iron_sword","golden_sword","stone_sword","wooden_sword"]}
     for s in (0,1,8):
         for a,shape in enumerate(SHAPES):
@@ -71,8 +72,7 @@ def main():
                 if (s,name) in existing:
                     i=existing[s,name]
                 else:
-                    i=start[s]; start[s]+=1
-                    lines.append(f"{s}|{i}|{name}")
+                    continue
                 im,mask=sprite(shape,palette)
                 dest=VAR/str(s)/str(i); paths=[]
                 for item in items[s]:

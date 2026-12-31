@@ -1,0 +1,389 @@
+{
+  "added": [
+    {
+      "slot": 1,
+      "index": 95,
+      "label": "Orange PvP",
+      "source": "upload/orange_pvp_cpvp.zip",
+      "files": [
+        "assets/minecraft/textures/item/netherite_sword.png"
+      ]
+    },
+    {
+      "slot": 6,
+      "index": 11,
+      "label": "Orange PvP",
+      "source": "upload/orange_pvp_cpvp.zip",
+      "files": [
+        "assets/minecraft/textures/entity/equipment/humanoid/netherite.png",
+        "assets/minecraft/textures/entity/equipment/humanoid_leggings/netherite.png",
+        "assets/minecraft/textures/item/netherite_helmet.png",
+        "assets/minecraft/textures/item/netherite_chestplate.png",
+        "assets/minecraft/textures/item/netherite_leggings.png",
+        "assets/minecraft/textures/item/netherite_boots.png"
+      ]
+    },
+    {
+      "slot": 2,
+      "index": 9,
+      "label": "Orange PvP",
+      "source": "upload/orange_pvp_cpvp.zip",
+      "files": [
+        "assets/minecraft/textures/item/mace.png"
+      ]
+    },
+    {
+      "slot": 4,
+      "index": 10,
+      "label": "Orange PvP",
+      "source": "upload/orange_pvp_cpvp.zip",
+      "files": [
+        "assets/minecraft/textures/item/golden_apple.png"
+      ]
+    },
+    {
+      "slot": 15,
+      "index": 5,
+      "label": "Orange PvP",
+      "source": "upload/orange_pvp_cpvp.zip",
+      "files": [
+        "assets/minecraft/textures/item/ender_pearl.png"
+      ]
+    },
+    {
+      "slot": 19,
+      "index": 12,
+      "label": "Orange PvP",
+      "source": "upload/orange_pvp_cpvp.zip",
+      "files": [
+        "assets/minecraft/textures/item/golden_carrot.png"
+      ]
+    },
+    {
+      "slot": 22,
+      "index": 27,
+      "label": "Orange — иконка",
+      "source": "upload/orange_pvp_cpvp.zip",
+      "files": [
+        "assets/minecraft/textures/item/elytra.png",
+        "assets/minecraft/textures/item/elytra_broken.png"
+      ]
+    },
+    {
+      "slot": 23,
+      "index": 1,
+      "label": "Orange PvP",
+      "source": "upload/orange_pvp_cpvp.zip",
+      "files": [
+        "assets/minecraft/textures/entity/equipment/horse_body/netherite.png",
+        "assets/minecraft/textures/entity/equipment/nautilus_body/netherite.png",
+        "assets/minecraft/textures/item/netherite_horse_armor.png",
+        "assets/minecraft/textures/item/netherite_nautilus_armor.png"
+      ]
+    },
+    {
+      "slot": 25,
+      "index": 5,
+      "label": "Orange PvP",
+      "source": "upload/orange_pvp_cpvp.zip",
+      "files": [
+        "assets/minecraft/models/block/fire_floor1.json",
+        "assets/minecraft/models/block/fire_side1.json",
+        "assets/minecraft/models/block/fire_side_alt1.json",
+        "assets/minecraft/models/block/fire_up1.json",
+        "assets/minecraft/models/block/fire_up_alt1.json",
+        "assets/minecraft/textures/block/fire_1.png",
+        "assets/minecraft/textures/block/fire_1.png.mcmeta",
+        "assets/minecraft/textures/block/fire_1_placed.png",
+        "assets/minecraft/textures/block/fire_1_placed.png.mcmeta"
+      ]
+    },
+    {
+      "slot": 0,
+      "index": 91,
+      "label": "Zegarn PvP",
+      "source": "upload/§7§lPVP-zegarn (1.21.9-1.26).zip",
+      "files": [
+        "assets/minecraft/textures/item/diamond_sword.png"
+      ]
+    },
+    {
+      "slot": 1,
+      "index": 96,
+      "label": "Zegarn PvP",
+      "source": "upload/§7§lPVP-zegarn (1.21.9-1.26).zip",
+      "files": [
+        "assets/minecraft/textures/item/netherite_sword.png"
+      ]
+    },
+    {
+      "slot": 8,
+      "index": 85,
+      "label": "Zegarn PvP",
+      "source": "upload/§7§lPVP-zegarn (1.21.9-1.26).zip",
+      "files": [
+        "assets/minecraft/textures/item/iron_sword.png",
+        "assets/minecraft/textures/item/golden_sword.png",
+        "assets/minecraft/textures/item/copper_sword.png"
+      ]
+    },
+    {
+      "slot": 5,
+      "index": 12,
+      "label": "Zegarn PvP",
+      "source": "upload/§7§lPVP-zegarn (1.21.9-1.26).zip",
+      "files": [
+        "assets/minecraft/textures/entity/equipment/humanoid/diamond.png",
+        "assets/minecraft/textures/entity/equipment/humanoid_leggings/diamond.png",
+        "assets/minecraft/textures/item/diamond_helmet.png",
+        "assets/minecraft/textures/item/diamond_chestplate.png",
+        "assets/minecraft/textures/item/diamond_leggings.png",
+        "assets/minecraft/textures/item/diamond_boots.png"
+      ]
+    },
+    {
+      "slot": 6,
+      "index": 12,
+      "label": "Zegarn PvP",
+      "source": "upload/§7§lPVP-zegarn (1.21.9-1.26).zip",
+      "files": [
+        "assets/minecraft/textures/entity/equipment/humanoid/netherite.png",
+        "assets/minecraft/textures/entity/equipment/humanoid_leggings/netherite.png",
+        "assets/minecraft/textures/item/netherite_helmet.png",
+        "assets/minecraft/textures/item/netherite_chestplate.png",
+        "assets/minecraft/textures/item/netherite_leggings.png",
+        "assets/minecraft/textures/item/netherite_boots.png"
+      ]
+    },
+    {
+      "slot": 24,
+      "index": 4,
+      "label": "Zegarn PvP",
+      "source": "upload/§7§lPVP-zegarn (1.21.9-1.26).zip",
+      "files": [
+        "assets/minecraft/textures/entity/equipment/humanoid/iron.png",
+        "assets/minecraft/textures/entity/equipment/humanoid_leggings/iron.png",
+        "assets/minecraft/textures/item/iron_helmet.png",
+        "assets/minecraft/textures/item/iron_chestplate.png",
+        "assets/minecraft/textures/item/iron_leggings.png",
+        "assets/minecraft/textures/item/iron_boots.png",
+        "assets/minecraft/textures/entity/equipment/humanoid/gold.png",
+        "assets/minecraft/textures/entity/equipment/humanoid_leggings/gold.png",
+        "assets/minecraft/textures/item/golden_helmet.png",
+        "assets/minecraft/textures/item/golden_chestplate.png",
+        "assets/minecraft/textures/item/golden_leggings.png",
+        "assets/minecraft/textures/item/golden_boots.png",
+        "assets/minecraft/textures/entity/equipment/humanoid/chainmail.png",
+        "assets/minecraft/textures/entity/equipment/humanoid_leggings/chainmail.png",
+        "assets/minecraft/textures/entity/equipment/humanoid/leather.png",
+        "assets/minecraft/textures/entity/equipment/humanoid_leggings/leather.png",
+        "assets/minecraft/textures/entity/equipment/humanoid/leather_overlay.png",
+        "assets/minecraft/textures/entity/equipment/humanoid_leggings/leather_overlay.png",
+        "assets/minecraft/textures/entity/equipment/humanoid/copper.png",
+        "assets/minecraft/textures/entity/equipment/humanoid_leggings/copper.png",
+        "assets/minecraft/textures/item/copper_helmet.png",
+        "assets/minecraft/textures/item/copper_chestplate.png",
+        "assets/minecraft/textures/item/copper_leggings.png",
+        "assets/minecraft/textures/item/copper_boots.png"
+      ]
+    },
+    {
+      "slot": 3,
+      "index": 28,
+      "label": "Zegarn PvP",
+      "source": "upload/§7§lPVP-zegarn (1.21.9-1.26).zip",
+      "files": [
+        "assets/minecraft/textures/item/totem_of_undying.png"
+      ]
+    },
+    {
+      "slot": 4,
+      "index": 11,
+      "label": "Zegarn PvP",
+      "source": "upload/§7§lPVP-zegarn (1.21.9-1.26).zip",
+      "files": [
+        "assets/minecraft/textures/item/golden_apple.png"
+      ]
+    },
+    {
+      "slot": 15,
+      "index": 6,
+      "label": "Zegarn PvP",
+      "source": "upload/§7§lPVP-zegarn (1.21.9-1.26).zip",
+      "files": [
+        "assets/minecraft/textures/item/ender_pearl.png"
+      ]
+    },
+    {
+      "slot": 12,
+      "index": 5,
+      "label": "Zegarn PvP",
+      "source": "upload/§7§lPVP-zegarn (1.21.9-1.26).zip",
+      "files": [
+        "assets/minecraft/textures/item/bow.png",
+        "assets/minecraft/textures/item/bow_pulling_0.png",
+        "assets/minecraft/textures/item/bow_pulling_1.png",
+        "assets/minecraft/textures/item/bow_pulling_2.png",
+        "assets/minecraft/textures/item/arrow.png",
+        "assets/minecraft/textures/item/tipped_arrow_base.png",
+        "assets/minecraft/textures/item/tipped_arrow_head.png"
+      ]
+    },
+    {
+      "slot": 11,
+      "index": 5,
+      "label": "Zegarn PvP",
+      "source": "upload/§7§lPVP-zegarn (1.21.9-1.26).zip",
+      "files": [
+        "assets/minecraft/textures/entity/shield_base.png",
+        "assets/minecraft/textures/entity/shield_base_nopattern.png"
+      ]
+    },
+    {
+      "slot": 18,
+      "index": 5,
+      "label": "Zegarn PvP",
+      "source": "upload/§7§lPVP-zegarn (1.21.9-1.26).zip",
+      "files": [
+        "assets/minecraft/textures/gui/sprites/hud/crosshair.png"
+      ]
+    },
+    {
+      "slot": 22,
+      "index": 28,
+      "label": "Zegarn PvP",
+      "source": "upload/§7§lPVP-zegarn (1.21.9-1.26).zip",
+      "files": [
+        "assets/minecraft/textures/entity/equipment/wings/elytra.png",
+        "assets/minecraft/textures/item/elytra.png",
+        "assets/minecraft/textures/item/elytra_broken.png"
+      ]
+    },
+    {
+      "slot": 25,
+      "index": 6,
+      "label": "Zegarn PvP",
+      "source": "upload/§7§lPVP-zegarn (1.21.9-1.26).zip",
+      "files": [
+        "assets/minecraft/models/block/fire_floor1.json",
+        "assets/minecraft/models/block/fire_side1.json",
+        "assets/minecraft/models/block/fire_side_alt1.json",
+        "assets/minecraft/models/block/fire_up1.json",
+        "assets/minecraft/models/block/fire_up_alt1.json",
+        "assets/minecraft/textures/block/fire_1.png",
+        "assets/minecraft/textures/block/fire_1.png.mcmeta",
+        "assets/minecraft/textures/block/fire_2.png",
+        "assets/minecraft/textures/block/fire_2.png.mcmeta"
+      ]
+    },
+    {
+      "slot": 7,
+      "index": 8,
+      "label": "Zegarn — синие облака",
+      "source": "upload/§7§lPVP-zegarn (1.21.9-1.26).zip / cloud1.png",
+      "files": [
+        "assets/nuit/sky/menu.png"
+      ]
+    },
+    {
+      "slot": 7,
+      "index": 9,
+      "label": "Zegarn — тёмные облака",
+      "source": "upload/§7§lPVP-zegarn (1.21.9-1.26).zip / starfield03.png",
+      "files": [
+        "assets/nuit/sky/menu.png"
+      ]
+    }
+  ],
+  "duplicate": [],
+  "resized": [
+    {
+      "source": "assets/minecraft/textures/entity/equipment/humanoid/diamond.png",
+      "from": [
+        5120,
+        2560
+      ],
+      "to": [
+        512,
+        256
+      ]
+    },
+    {
+      "source": "assets/minecraft/textures/entity/equipment/humanoid/netherite.png",
+      "from": [
+        5120,
+        2560
+      ],
+      "to": [
+        512,
+        256
+      ]
+    },
+    {
+      "source": "assets/minecraft/textures/entity/equipment/humanoid/iron.png",
+      "from": [
+        5120,
+        2560
+      ],
+      "to": [
+        512,
+        256
+      ]
+    },
+    {
+      "source": "assets/minecraft/textures/entity/equipment/humanoid/gold.png",
+      "from": [
+        5120,
+        2560
+      ],
+      "to": [
+        512,
+        256
+      ]
+    },
+    {
+      "source": "assets/minecraft/textures/entity/equipment/humanoid/copper.png",
+      "from": [
+        5120,
+        2560
+      ],
+      "to": [
+        512,
+        256
+      ]
+    },
+    {
+      "source": "assets/minecraft/textures/item/totem_of_undying.png",
+      "from": [
+        1024,
+        1024
+      ],
+      "to": [
+        256,
+        256
+      ]
+    },
+    {
+      "source": "assets/minecraft/textures/item/golden_apple.png",
+      "from": [
+        512,
+        512
+      ],
+      "to": [
+        256,
+        256
+      ]
+    },
+    {
+      "source": "assets/minecraft/textures/item/ender_pearl.png",
+      "from": [
+        512,
+        512
+      ],
+      "to": [
+        256,
+        256
+      ]
+    }
+  ]
+}

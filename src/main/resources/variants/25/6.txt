@@ -1,0 +1,9 @@
+assets/minecraft/models/block/fire_floor1.json
+assets/minecraft/models/block/fire_side1.json
+assets/minecraft/models/block/fire_side_alt1.json
+assets/minecraft/models/block/fire_up1.json
+assets/minecraft/models/block/fire_up_alt1.json
+assets/minecraft/textures/block/fire_1.png
+assets/minecraft/textures/block/fire_1.png.mcmeta
+assets/minecraft/textures/block/fire_2.png
+assets/minecraft/textures/block/fire_2.png.mcmeta
