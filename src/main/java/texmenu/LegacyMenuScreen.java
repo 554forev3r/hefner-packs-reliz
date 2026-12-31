@@ -116,6 +116,6 @@ public class LegacyMenuScreen extends Screen {
         }
         return false;
     }
-    @Override public void onClose(){super.onClose();if(changed||Skins.needsRefresh())Skins.apply(minecraft);}
+    @Override public void onClose(){UiSounds.closeMenu(minecraft);super.onClose();if(changed||Skins.needsRefresh())Skins.apply(minecraft);}
     @Override public boolean isPauseScreen(){return false;}
 }

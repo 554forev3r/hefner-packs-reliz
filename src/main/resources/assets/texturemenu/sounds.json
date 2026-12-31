@@ -1,1 +1,38 @@
-{"ui.open":{"sounds":[{"name":"texturemenu:ui/open","stream":false,"volume":0.8}]}}
+{
+  "ui.open": {
+    "sounds": [
+      {
+        "name": "texturemenu:ui/open",
+        "stream": false,
+        "volume": 0.8
+      }
+    ]
+  },
+  "ui.close": {
+    "sounds": [
+      {
+        "name": "texturemenu:ui/close",
+        "stream": false,
+        "volume": 0.75
+      }
+    ]
+  },
+  "ui.settings_open": {
+    "sounds": [
+      {
+        "name": "texturemenu:ui/settings_open",
+        "stream": false,
+        "volume": 0.75
+      }
+    ]
+  },
+  "ui.settings_close": {
+    "sounds": [
+      {
+        "name": "texturemenu:ui/settings_close",
+        "stream": false,
+        "volume": 0.75
+      }
+    ]
+  }
+}

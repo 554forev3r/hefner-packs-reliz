@@ -417,7 +417,7 @@ public class MenuScreen extends Screen {
         round(g,0,0,W,H,UiSettings.radius,0xB5080610);
         outline(g,145,99,290,125,12,accent(),0xFF181127);
         title(g,"Hefner packs",164,116,1.6f,accent());
-        label(g,"Версия 1.3.5 RC3 • Minecraft 1.21.11",164,143,WHITE);
+        label(g,"Версия 1.3.5 RC5 • Minecraft 1.21.11",164,143,WHITE);
         label(g,"Fabric • Открыть меню: Right Shift",164,159,MUTED);
         button(g,251,187,78,22,"Закрыть",true);
     }
@@ -432,6 +432,13 @@ public class MenuScreen extends Screen {
         }
     }
 
+    private void setSettings(boolean open) {
+        if(settings==open)return;
+        settings=open;
+        if(!open){dragging=-1;UiSettings.save();}
+        UiSounds.settingsChanged(minecraft,open);
+    }
+
     @Override public boolean mouseClicked(MouseButtonEvent event,boolean doubleClick) {
         if(!motion.ready())return true;
         if(event.button()!=0)return false;
@@ -439,11 +446,11 @@ public class MenuScreen extends Screen {
         if(info){if(inside(x,y,251,187,78,22)||!inside(x,y,145,99,290,125))info=false;return true;}
         if(clickEasterEgg(x,y))return true;
         if(inside(x,y,544,8,28,28)){onClose();return true;}
-        if(inside(x,y,434,8,28,28)){settings=!settings;if(!settings)UiSettings.save();return true;}
+        if(inside(x,y,434,8,28,28)){setSettings(!settings);return true;}
         if(inside(x,y,473,8,28,28)){info=true;return true;}
         if(x>=8&&x<98){
             int target=sidebar.hit(y,SIDE_TOP);
-            if(target>=0){if(settings)UiSettings.save();settings=false;switchTab(target);return true;}
+            if(target>=0){setSettings(false);switchTab(target);return true;}
         }
         if(settings){
             int[] rows={77,99,143,213};
@@ -455,7 +462,7 @@ public class MenuScreen extends Screen {
             if(inside(x,y,LEFT+12,257,167,20)){UiSettings.reset();status("Сброшено");return true;}
             if(inside(x,y,LEFT+184,257,169,20)){status(UiSettings.save()?"Сохранено":"Ошибка записи");return true;}
             if(inside(x,y,LEFT+12,281,167,20)){info=true;return true;}
-            if(inside(x,y,LEFT+184,281,169,20)){UiSettings.classic=true;UiSettings.save();minecraft.setScreen(new LegacyMenuScreen(changed));return true;}
+            if(inside(x,y,LEFT+184,281,169,20)){UiSettings.classic=true;setSettings(false);minecraft.setScreen(new LegacyMenuScreen(changed));return true;}
             return false;
         }
         CatalogScroll.Hit hit=catalogScroll.hit(tab,x,y,CONTENT_TOP,LEFT+12,69,65,49,RIGHT-87,73);
@@ -484,8 +491,8 @@ public class MenuScreen extends Screen {
     }
     @Override public void onClose(){
         if(info){info=false;return;}
-        if(settings){settings=false;dragging=-1;UiSettings.save();return;}
-        UiSettings.save();super.onClose();if(changed||Skins.needsRefresh())Skins.apply(minecraft);
+        if(settings){setSettings(false);return;}
+        UiSettings.save();UiSounds.closeMenu(minecraft);super.onClose();if(changed||Skins.needsRefresh())Skins.apply(minecraft);
     }
     @Override public boolean isPauseScreen(){return false;}
 }

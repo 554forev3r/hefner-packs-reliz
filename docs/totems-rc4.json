@@ -1,0 +1,90 @@
+[
+  {
+    "id": 10,
+    "name": "Photo Totem 1",
+    "source": "generated_images/exec-41c5cac9-384b-4a36-b2d8-6ebb2f1fa7a9.png",
+    "assets": [
+      "assets/minecraft/textures/item/totem_of_undying.png"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Photo Totem 2",
+    "source": "generated_images/exec-de070190-611c-4442-9533-3f218136e223.png",
+    "assets": [
+      "assets/minecraft/textures/item/totem_of_undying.png"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "T2x2",
+    "source": "upload/T2x2 Totem RELEASE(1).zip",
+    "assets": [
+      "assets/minecraft/textures/item/totem_of_undying.png"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Hello Kitty",
+    "source": "upload/hello_kitty_totem.zip",
+    "assets": [
+      "assets/minecraft/textures/item/totem_of_undying.png",
+      "assets/minecraft/textures/item/totem_of_undying.png.mcmeta"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Omni-Man",
+    "source": "upload/Omni-Man_Totem_V1_1.zip",
+    "assets": [
+      "assets/minecraft/textures/item/totem_of_undying.png"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Teddy",
+    "source": "upload/§lTeddy Totems.zip",
+    "assets": [
+      "assets/minecraft/textures/item/teddy_totem.png",
+      "assets/minecraft/models/item/totem_of_undying.json",
+      "assets/minecraft/items/totem_of_undying.json"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Narek",
+    "source": "upload/narek(1).zip",
+    "assets": [
+      "assets/minecraft/textures/item/totem_of_undying.png"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Arctic Cruz",
+    "source": "upload/Arctic´s Totem of Undying (cruz).zip",
+    "assets": [
+      "assets/minecraft/textures/item/cruz/cruz.png",
+      "assets/minecraft/models/item/totem_of_undying.json",
+      "assets/minecraft/items/totem_of_undying.json"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Blue Flame",
+    "source": "generated_images/exec-0e65c028-319d-46fe-9f28-d18cc2a90718.png",
+    "assets": [
+      "assets/minecraft/textures/item/totem_of_undying.png"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "TA Emote",
+    "source": "upload/ta-totem-7tv-emote-renamed(1).zip",
+    "assets": [
+      "assets/minecraft/textures/item/totem_of_undying.png",
+      "assets/minecraft/textures/item/totem_of_undying.png.mcmeta",
+      "assets/minecraft/models/item/totem_of_undying.json",
+      "assets/minecraft/items/totem_of_undying.json"
+    ]
+  }
+]

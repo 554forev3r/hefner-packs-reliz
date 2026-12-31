@@ -1,0 +1,3 @@
+assets/minecraft/textures/item/cruz/cruz.png
+assets/minecraft/models/item/totem_of_undying.json
+assets/minecraft/items/totem_of_undying.json
