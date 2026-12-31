@@ -240,7 +240,7 @@ public class MenuScreen extends Screen {
         label(g,fit(name+" - "+Catalog.role(name),LEFT-16),10,43,MUTED);
         title(g,settings?"Настройки":TABS[tab],LEFT+12,9,1.65f,WHITE);
         if(settings)label(g,fit(name+" - "+Catalog.role(name),260),LEFT+12,29,MUTED);
-        else {
+        else if(tab!=0) {
             int[] groups=Catalog.TAB_SLOTS[tab];
             int w=Math.min(107,(RIGHT-LEFT-26-(groups.length-1)*4)/groups.length);
             for(int j=0;j<groups.length;j++){
@@ -326,8 +326,9 @@ public class MenuScreen extends Screen {
     }
     private void drawRight(GuiGraphics g) {
         if(settings){
-            art(g,"emblem",RIGHT+49,81,84,84,126,126);
-            center(g,"Hefner Packs",RIGHT+(W-RIGHT)/2,175,accent());
+            center(g,"Настрой оформление",RIGHT+(W-RIGHT)/2,105,accent());
+            center(g,"Шрифт и цвета",RIGHT+(W-RIGHT)/2,126,WHITE);
+            center(g,"Hefner Packs • 1.3.6",RIGHT+(W-RIGHT)/2,158,MUTED);
             return;
         }
         int cx=PX+PW/2;
@@ -453,7 +454,7 @@ public class MenuScreen extends Screen {
             treeLights=!treeLights;return true;
         }
         if(inside(x,y,CLOUD_X,8,28,28)){snowBoost=!snowBoost;return true;}
-        if(inside(x,y,8,5,106,43)||settings&&inside(x,y,RIGHT+49,81,84,84)){
+        if(inside(x,y,8,5,106,43)||false){
             if(!UiSettings.secretTotem&&++logoClicks>=5){
                 UiSettings.secretTotem=true;UiSettings.save();if(tab==2)chooseFocus(tab);unlockUntil=System.currentTimeMillis()+3000;
             }
@@ -488,26 +489,27 @@ public class MenuScreen extends Screen {
         round(g,SX+SW+11,117,40,17,8,UiSettings.glow?shade(.7f):shade(.22f));
         round(g,SX+SW+(UiSettings.glow?34:14),119,13,13,6,WHITE);
         slider(g,143,"Интенсивность снегопада",UiSettings.snow,0,100,"%");
-        group(g,170,61,"●  Внешний вид");
-        label(g,"Цветовая тема",LEFT+16,191,WHITE);
+        group(g,170,105,"●  Внешний вид");
+        label(g,"Цветовая тема",LEFT+16,190,WHITE);
         for(int i=0;i<UiSettings.COLORS.length;i++){
-            int x=SX+i*18;
-            outline(g,x,187,15,15,4,UiSettings.theme==i?WHITE:shade(.45f),UiSettings.COLORS[i]);
+            int x=SX+(i%6)*21, y=185+(i/6)*20;
+            outline(g,x,y,17,17,4,UiSettings.theme==i?WHITE:shade(.45f),UiSettings.COLORS[i]);
         }
-        center(g,UiSettings.THEMES[UiSettings.theme],SX+116,190,WHITE);
-        slider(g,213,"Скругление рамок",UiSettings.radius,0,20,"px");
-        group(g,235,77,"Дополнительно");
-        button(g,LEFT+12,257,167,20,"Сброс настроек",false);
-        button(g,LEFT+184,257,169,20,"Сохранить настройки",true);
-        button(g,LEFT+12,281,167,20,"Информация о версии",false);
-        button(g,LEFT+184,281,169,20,"Вернуть стандартный вид",false);
+        label(g,UiSettings.THEMES[UiSettings.theme],SX+135,199,accent());
+        label(g,"Шрифт",LEFT+16,232,WHITE);
+        button(g,SX,226,153,19,UiSettings.FONTS[UiSettings.fontStyle]+"  >",false);
+        slider(g,251,"Скругление рамок",UiSettings.radius,0,20,"px");
+        button(g,LEFT+12,278,167,20,"Сброс настроек",false);
+        button(g,LEFT+184,278,169,20,"Сохранить настройки",true);
+        button(g,LEFT+12,302,167,20,"Информация о версии",false);
+        button(g,LEFT+184,302,169,20,"Стандартный вид",false);
         if(System.currentTimeMillis()<statusUntil) center(g,status,RIGHT+(W-RIGHT)/2,204,accent());
     }
     private void drawInfo(GuiGraphics g) {
         round(g,0,0,W,H,UiSettings.radius,0xB5080610);
         outline(g,145,99,290,125,12,accent(),0xFF181127);
         title(g,"Hefner packs",164,116,1.6f,accent());
-        label(g,"Версия 1.3.5 RC7.1 • Minecraft 1.21.11",164,143,WHITE);
+        label(g,"Версия 1.3.6 • Minecraft 1.21.11",164,143,WHITE);
         label(g,"Fabric • Открыть меню: Right Shift",164,159,MUTED);
         button(g,251,187,78,22,"Закрыть",true);
     }
@@ -543,21 +545,22 @@ public class MenuScreen extends Screen {
             if(target>=0){setSettings(false);switchTab(target);return true;}
         }
         if(settings){
-            int[] rows={77,99,143,213};
+            int[] rows={77,99,143,251};
             for(int i=0;i<rows.length;i++)if(inside(x,y,SX-7,rows[i]-4,SW+14,22)){
                 dragScale=scale();dragging=i;setSlider(i,x);return true;
             }
             if(inside(x,y,SX+SW+11,117,40,17)){UiSettings.glow=!UiSettings.glow;return true;}
-            for(int i=0;i<UiSettings.COLORS.length;i++)if(inside(x,y,SX+i*18,187,15,15)){UiSettings.theme=i;return true;}
-            if(inside(x,y,LEFT+12,257,167,20)){UiSettings.reset();status("Сброшено");return true;}
-            if(inside(x,y,LEFT+184,257,169,20)){status(UiSettings.save()?"Сохранено":"Ошибка записи");return true;}
-            if(inside(x,y,LEFT+12,281,167,20)){info=true;return true;}
-            if(inside(x,y,LEFT+184,281,169,20)){UiSettings.classic=true;setSettings(false);minecraft.setScreen(new LegacyMenuScreen(changed));return true;}
+            for(int i=0;i<UiSettings.COLORS.length;i++)if(inside(x,y,SX+(i%6)*21,185+(i/6)*20,17,17)){UiSettings.theme=i;return true;}
+            if(inside(x,y,SX,226,153,19)){UiSettings.fontStyle=(UiSettings.fontStyle+1)%UiSettings.FONTS.length;return true;}
+            if(inside(x,y,LEFT+12,278,167,20)){UiSettings.reset();status("Сброшено");return true;}
+            if(inside(x,y,LEFT+184,278,169,20)){status(UiSettings.save()?"Сохранено":"Ошибка записи");return true;}
+            if(inside(x,y,LEFT+12,302,167,20)){info=true;return true;}
+            if(inside(x,y,LEFT+184,302,169,20)){UiSettings.classic=true;setSettings(false);minecraft.setScreen(new LegacyMenuScreen(changed));return true;}
             return false;
         }
         int[] groups=Catalog.TAB_SLOTS[tab];
         int w=Math.min(107,(RIGHT-LEFT-26-(groups.length-1)*4)/groups.length);
-        for(int j=0;j<groups.length;j++)if(inside(x,y,LEFT+12+j*(w+4),36,w,18)){
+        for(int j=0;tab!=0&&j<groups.length;j++)if(inside(x,y,LEFT+12+j*(w+4),36,w,18)){
             int slot=groups[j];catalogScroll.jump(tab,slot);focus(slot,Skins.chosen(slot));return true;
         }
         if(canColor()){
