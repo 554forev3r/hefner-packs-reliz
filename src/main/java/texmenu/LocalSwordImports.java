@@ -112,14 +112,16 @@ final class LocalSwordImports {
     static String name(int slot){return GROUPS.get(slot).label();}
     static byte[] preview(int slot){return GROUPS.get(slot).sprites().values().iterator().next().firstFrame();}
     static int width(int slot){return GROUPS.get(slot).sprites().values().iterator().next().width();}
-    static void write(int slot,Path pack)throws IOException{
+    static void write(int slot,Path pack,int[] colors)throws IOException{
         Group group=GROUPS.get(slot);
         if(group==null)throw new IOException("Local sword import not available");
         Path dir=pack.resolve("assets/minecraft/textures/item");
         Files.createDirectories(dir);
         for(var e:group.sprites().entrySet()){
             Path png=dir.resolve(e.getKey()+".png");
-            Files.write(png,e.getValue().png());
+            if(TextureColors.any(colors))try(InputStream in=new ByteArrayInputStream(e.getValue().png())){
+                TextureColors.writeRecolored(in,png,null,png.toString(),slot,colors);
+            }else Files.write(png,e.getValue().png());
             Path meta=dir.resolve(e.getKey()+".png.mcmeta");
             if(e.getValue().animation()!=null)Files.write(meta,e.getValue().animation());
             else Files.deleteIfExists(meta);

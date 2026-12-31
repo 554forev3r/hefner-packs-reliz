@@ -507,7 +507,7 @@ public class MenuScreen extends Screen {
         round(g,0,0,W,H,UiSettings.radius,0xB5080610);
         outline(g,145,99,290,125,12,accent(),0xFF181127);
         title(g,"Hefner packs",164,116,1.6f,accent());
-        label(g,"Версия 1.3.5 RC7 • Minecraft 1.21.11",164,143,WHITE);
+        label(g,"Версия 1.3.5 RC7.1 • Minecraft 1.21.11",164,143,WHITE);
         label(g,"Fabric • Открыть меню: Right Shift",164,159,MUTED);
         button(g,251,187,78,22,"Закрыть",true);
     }

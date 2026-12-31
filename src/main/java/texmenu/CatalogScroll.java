@@ -36,6 +36,7 @@ final class CatalogScroll {
         groups=List.copyOf(next);total=Math.max(0,y-GAP);totalCount=countAll;
         offset=clamp(offset);target=clamp(target);
     }
+    void jump(int tab,int slot){layout(tab);for(Group g:groups)if(g.slot()==slot){target=clamp(g.top());offset=target;break;}}
     int max(){return Math.max(0,total-viewport);}
     private float clamp(float value){return Math.max(0,Math.min(max(),value));}
     void wheel(int tab,double delta){layout(tab);if(Double.isFinite(delta))target=clamp(target-(float)delta*rowStep*.9f);}
