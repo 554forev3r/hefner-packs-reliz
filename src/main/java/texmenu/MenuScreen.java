@@ -123,8 +123,7 @@ public class MenuScreen extends Screen {
         g.blit(RenderPipelines.GUI_TEXTURED,id,x,y,0,0,w,h,sourceW,sourceH,sourceW,sourceH);
     }
     private void skin(GuiGraphics g,int slot,int index,int x,int y,int size) {
-        Identifier id=Identifier.fromNamespaceAndPath("texturemenu","textures/gui/skins/"+slot+"_"+index+".png");
-        g.blit(RenderPipelines.GUI_TEXTURED,id,x,y,0,0,size,size,32,32,32,32);
+        VariantPreview.draw(g,minecraft,slot,index,x,y,size);
     }
 
     @Override public void render(GuiGraphics g,int mx,int my,float delta) {
@@ -229,15 +228,21 @@ public class MenuScreen extends Screen {
         int count=Skins.count(slot);
         variantPage=Math.min(variantPage,Catalog.variantPages(slot,PAGE_SIZE)-1);
         int start=variantPage*PAGE_SIZE;
+        boolean modelCards=false;
         for(int i=start;i<Math.min(count,start+PAGE_SIZE);i++){
             int cell=i-start,x=tileX(cell),y=tileY(cell);
             boolean selected=Skins.chosen(slot)==i;
             outline(g,x,y,65,49,Math.min(UiSettings.radius,9),selected?accent():shade(.28f),selected?shade(.63f):hover(x,y,65,49)?shade(.22f):0xEB100D1D);
-            skin(g,slot,i,x+14,y+1,36);
+            String detail=VariantPreview.detail(slot,i);
+            modelCards|=VariantPreview.modelOnly(slot,i);
+            int previewSize=detail.isEmpty()?36:25;
+            skin(g,slot,i,x+(65-previewSize)/2,y+1,previewSize);
             String name=Skins.name(slot,i);
             if(name.equals("Akame")) name="Акаме"; else if(name.equals("Haimiya")) name="Намия";
-            center(g,fit(name,61),x+32,y+38,WHITE);
+            center(g,fit(name,61),x+32,y+(detail.isEmpty()?38:28),WHITE);
+            if(!detail.isEmpty())center(g,detail,x+32,y+38,selected?WHITE:MUTED);
         }
+        if(modelCards && count<=5)label(g,"× — масштаб модели в руке; текстура обычная",LEFT+12,HEADER+85,MUTED);
         if(count==0)label(g,"Вариантов пока нет",LEFT+12,HEADER+42,MUTED);
         int pages=Catalog.variantPages(slot,PAGE_SIZE);
         if(pages>1){
@@ -391,7 +396,7 @@ public class MenuScreen extends Screen {
         round(g,0,0,W,H,UiSettings.radius,0xB5080610);
         outline(g,145,99,290,125,12,accent(),0xFF181127);
         title(g,"Hefner packs",164,116,1.6f,accent());
-        label(g,"Версия 1.3.2 • Minecraft 1.21.11",164,143,WHITE);
+        label(g,"Версия 1.3.4 • Minecraft 1.21.11",164,143,WHITE);
         label(g,"Fabric • Открыть меню: Right Shift",164,159,MUTED);
         button(g,251,187,78,22,"Закрыть",true);
     }

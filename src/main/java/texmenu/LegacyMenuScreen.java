@@ -3,9 +3,7 @@ package texmenu;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.input.MouseButtonEvent;
-import net.minecraft.client.renderer.RenderPipelines;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.Identifier;
 
 /** Compact alternative: the same continuous category list, without changing saved selections. */
 public class LegacyMenuScreen extends Screen {
@@ -67,15 +65,20 @@ public class LegacyMenuScreen extends Screen {
         else for(int i=0;i<slots.length;i++)button(g,LEFT+11+i*chipWidth(),33,chipWidth()-3,18,Catalog.SLOT_LABELS[slots[i]],i==section);
         int slot=selectedSlot(),count=Skins.count(slot),pages=Catalog.variantPages(slot,PAGE_SIZE);
         page=Math.min(page,pages-1);int start=page*PAGE_SIZE;
+        boolean modelCards=false;
         for(int i=start;i<Math.min(count,start+PAGE_SIZE);i++){
             int cell=i-start,tx=tileX(cell),ty=tileY(cell);
             boolean selected=Skins.chosen(slot)==i,hover=inside(mx,my,tx,ty,58,43);
             g.fill(tx,ty,tx+58,ty+43,selected?0xFF3A2560:hover?0xFF261D36:0xFF19131F);
             if(selected)g.fill(tx,ty+42,tx+58,ty+43,0xFFB98CFF);
-            Identifier id=Identifier.fromNamespaceAndPath("texturemenu","textures/gui/skins/"+slot+"_"+i+".png");
-            g.blit(RenderPipelines.GUI_TEXTURED,id,tx+15,ty+1,0,0,28,28,32,32,32,32);
-            center(g,fit(Skins.name(slot,i),55),tx+29,ty+31,0xFFD8D0E8);
+            String detail=VariantPreview.detail(slot,i);
+            modelCards|=VariantPreview.modelOnly(slot,i);
+            int previewSize=detail.isEmpty()?28:19;
+            VariantPreview.draw(g,minecraft,slot,i,tx+(58-previewSize)/2,ty+1,previewSize);
+            center(g,fit(Skins.name(slot,i),55),tx+29,ty+(detail.isEmpty()?31:21),0xFFD8D0E8);
+            if(!detail.isEmpty())center(g,detail,tx+29,ty+32,0xFFBEB2D4);
         }
+        if(modelCards && count<=5)label(g,"× — масштаб в руке; текстура обычная",LEFT+11,105,0xFFBEB2D4);
         if(pages>1){
             button(g,LEFT+10,H-24,20,18,"<",false);button(g,LEFT+73,H-24,20,18,">",false);
             center(g,(page+1)+"/"+pages,LEFT+51,H-19,0xFFB98CFF);
