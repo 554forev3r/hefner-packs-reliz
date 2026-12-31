@@ -1,0 +1,7 @@
+assets/minecraft/items/trident.json
+assets/minecraft/optifine/cem/hefner_revamp.png
+assets/minecraft/optifine/cem/trident.jem
+assets/minecraft/textures/item/trident.png
+assets/texturemenu/models/item/tridents/revamp.json
+assets/texturemenu/models/item/tridents/revamp_icon.json
+assets/texturemenu/textures/item/tridents/revamp_atlas.png

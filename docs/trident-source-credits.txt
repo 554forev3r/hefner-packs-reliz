@@ -1,0 +1,20 @@
+RC7 Trident collection — source ZIPs directly supplied by the user.
+Original author names below are the attribution strings available inside those packages.
+
+hornets tride- I mean Needle.zip — ybcc (pack description)
+Crimson_Trident.zip — source archive (no explicit author in pack.mcmeta)
+Trident Revamp.zip — ikili_kartal (pack description)
+Christmas_Sugarcane_Trident_v0.2.zip — source archive (Blockbench model credit)
+Heavenly_Trident.zip — source archive (no explicit author in pack.mcmeta)
+Torrezx-Brezee_trident.zip — Torrezx (pack description)
+Ocean-Trident.zip — see unmodified Ocean-Trident-CREDITS.txt (model by @hasu0222, CC BY, pack author's additional artwork and animation).
+Phantomguard_Trident.zip — source archive (no explicit author in pack.mcmeta)
+Harpoon Over Trident.zip — source archive (Blockbench model credit)
+evaspear-1-6.zip — Made in NERV (pack description)
+trident trail.zip — I_Black_Demon_I / hill_jiaotatizi (pack description); incompatible effect, not included.
+
+Adaptations: RC7 adds current Java item definitions or converts supplied static CEM
+cuboids and UVs to Java item models, relocates CEM texture references to avoid
+incompatible vanilla projectile UVs, prepares preview icons and approximate
+per-region tint masks. No external model or texture was downloaded.
+No redistribution license is assumed for archives without explicit license metadata.

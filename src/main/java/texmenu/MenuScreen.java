@@ -7,10 +7,13 @@ import net.minecraft.client.renderer.RenderPipelines;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import java.util.Random;
+import java.awt.Color;
+import java.awt.image.BufferedImage;
+import java.util.Arrays;
 
 public class MenuScreen extends Screen {
-    private static final int W = 580, H = 324;
-    private static final int LEFT = 106, RIGHT = 474, HEADER = 45;
+    private static final int W = 660, H = 360;
+    private static final int LEFT = 120, RIGHT = 477, HEADER = 59;
     private static final int WHITE = 0xFFF5F0FF, MUTED = 0xFFBEB2D4;
     private static final String[] TABS = Catalog.TABS;
     private static final int SNOW_NORMAL = 280, SNOW_MAX = 420;
@@ -33,12 +36,21 @@ public class MenuScreen extends Screen {
     }
 
     private static int tab = 0;
-    private static final int SIDE_TOP=8, SIDE_HEIGHT=199;
+    private static final int SIDE_TOP=55, SIDE_HEIGHT=198;
     private final SidebarScroll sidebar=new SidebarScroll(TABS.length,SIDE_HEIGHT,tab);
     private final OpenMotion motion=new OpenMotion();
-    private static final int CONTENT_TOP=HEADER+5, CONTENT_BOTTOM=H-40, CARD_STEP=50;
+    private static final int CONTENT_TOP=HEADER+5, CONTENT_BOTTOM=H-39, CARD_STEP=62;
     private final CatalogScroll catalogScroll=new CatalogScroll(CONTENT_BOTTOM-CONTENT_TOP,CARD_STEP);
     private boolean changed, settings, info;
+    private int focusSlot=Catalog.TAB_SLOTS[tab][0], focusIndex=-1, colorPart=0;
+    private int cacheSlot=-1,cacheIndex=-1;
+    private float hueOverride=-1;
+    private int[] cacheColors;
+    private BufferedImage colorPreview;
+    private static final int PX=RIGHT+12, PW=W-RIGHT-24;
+    private static final int COLOR_Y=222, COLOR_H=38, HUE_Y=267;
+    private static final int COL_STEP=67, CARD_W=63, CARD_H=59;
+    private static final int CLOUD_X=W-110, GEAR_X=W-76, CLOSE_X=W-36, INFO_X=W-144;
     private boolean signShown, treeLights, snowBoost;
     private long signChanged, snowballStarted, giftUntil, unlockUntil;
     private float signFrom;
@@ -55,6 +67,31 @@ public class MenuScreen extends Screen {
     public MenuScreen(boolean changed) {
         super(Component.literal("Hefner packs"));
         this.changed = changed;
+        chooseFocus(tab);
+    }
+    private void chooseFocus(int t) {
+        focusSlot=Catalog.TAB_SLOTS[t][0];focusIndex=Skins.chosen(focusSlot);
+        for(int slot:Catalog.TAB_SLOTS[t])if(Skins.chosen(slot)>=0){focusSlot=slot;focusIndex=Skins.chosen(slot);break;}
+        colorPart=0;hueOverride=-1;cacheSlot=-1;
+    }
+    private void focus(int slot,int index) {
+        focusSlot=slot;focusIndex=index;colorPart=0;hueOverride=-1;cacheSlot=-1;
+    }
+    private boolean canColor(){return TextureColors.eligible(focusSlot,focusIndex);}
+    private int[] focusedColors(){return Skins.colors(focusSlot,focusIndex);}
+    private float[] hsv(int[] c){
+        int rgb=c[colorPart]<0?TextureColors.DEFAULTS[colorPart]:c[colorPart];
+        float[] v=Color.RGBtoHSB(rgb>>>16&255,rgb>>>8&255,rgb&255,null);
+        if(hueOverride>=0)v[0]=hueOverride;return v;
+    }
+    private void editColor(int mode,int x,int y){
+        if(!canColor())return;
+        float[] v=hsv(focusedColors());
+        float t=Math.max(0,Math.min(1,(x-PX)/(float)(PW-1)));
+        if(mode==4){v[1]=t;v[2]=1-Math.max(0,Math.min(1,(y-COLOR_Y)/(float)(COLOR_H-1)));}
+        else hueOverride=v[0]=Math.min(.9999f,t);
+        Skins.color(focusSlot,focusIndex,colorPart,Color.HSBtoRGB(v[0],v[1],v[2])&0xffffff);
+        changed=true;
     }
 
     private float scale() {
@@ -153,16 +190,16 @@ public class MenuScreen extends Screen {
         round(g,0,0,W,H,radius,alpha(0xFF100C22,(int)(UiSettings.opacity*2.55f)));
         drawSnow(g);
         g.fill(LEFT,0,LEFT+1,H,alpha(accent(),85));
-        g.fill(LEFT,HEADER, W-1,HEADER+1,alpha(accent(),75));
-        if (!settings) g.fill(RIGHT,HEADER,RIGHT+1,H-18,alpha(accent(),75));
+        g.fill(LEFT,HEADER, RIGHT,HEADER+1,alpha(accent(),75));
+        if (!settings) g.fill(RIGHT,42,RIGHT+1,H-8,alpha(accent(),75));
         art(g,"snowbank",2,H-19,W-4,18,1160,38);
         drawHeader(g);
         drawSidebar(g);
         if (settings) drawSettings(g); else drawCatalog(g);
         drawRight(g);
-        art(g,"tree",7,H-105,76,100,152,200);
-        art(g,"snowman",71,H-43,28,38,62,74);
-        art(g,"snowman",W-36,H-41,31,37,62,74);
+        art(g,"tree",5,H-105,68,100,152,200);
+        art(g,"snowman",64,H-43,26,38,62,74);
+        art(g,"snowman",91,H-41,24,37,62,74);
         drawEasterEggs(g);
         border(g,0,0,W,H,radius,alpha(accent(),220));
         if (info) drawInfo(g);
@@ -196,34 +233,46 @@ public class MenuScreen extends Screen {
     }
 
     private void drawHeader(GuiGraphics g) {
-        title(g,"Hefner packs",LEFT+12,9,1.7f,accent());
+        art(g,"emblem",9,6,37,37,126,126);
+        title(g,"Hefner",48,10,1.35f,accent());
+        label(g,"PACKS",49,26,MUTED);
         String name=minecraft!=null?minecraft.getUser().getName():"";
-        label(g,settings?"Настройки":name+" - "+Catalog.role(name),LEFT+12,29,MUTED);
-        outline(g,393,8,28,28,14,snowBoost?accent():shade(.32f),hover(393,8,28,28)?shade(.38f):0xFF161027);
-        art(g,"cloud",395,10,24,23,52,48);
-        iconButton(g,434,8,"gear",settings);
-        iconButton(g,473,8,"info",info);
-        iconButton(g,544,8,"close",false);
+        label(g,fit(name+" - "+Catalog.role(name),LEFT-16),10,43,MUTED);
+        title(g,settings?"Настройки":TABS[tab],LEFT+12,9,1.65f,WHITE);
+        if(settings)label(g,fit(name+" - "+Catalog.role(name),260),LEFT+12,29,MUTED);
+        else {
+            int[] groups=Catalog.TAB_SLOTS[tab];
+            int w=Math.min(107,(RIGHT-LEFT-26-(groups.length-1)*4)/groups.length);
+            for(int j=0;j<groups.length;j++){
+                int slot=groups[j],x=LEFT+12+j*(w+4);
+                button(g,x,36,w,18,fit(Catalog.SLOT_LABELS[slot],w-6),slot==focusSlot);
+            }
+        }
+        outline(g,CLOUD_X,8,28,28,14,snowBoost?accent():shade(.32f),hover(CLOUD_X,8,28,28)?shade(.38f):0xFF161027);
+        art(g,"cloud",CLOUD_X+2,10,24,23,52,48);
+        iconButton(g,GEAR_X,8,"gear",settings);
+        iconButton(g,INFO_X,8,"info",info);
+        iconButton(g,CLOSE_X,8,"close",false);
     }
     private void iconButton(GuiGraphics g,int x,int y,String icon,boolean selected) {
         outline(g,x,y,28,28,14,selected?accent():shade(.32f),selected||hover(x,y,28,28)?shade(.38f):0xFF161027);
         art(g,icon,x+4,y+4,20,20,40,40);
     }
     private void drawSidebar(GuiGraphics g) {
-        g.enableScissor(8,SIDE_TOP,104,SIDE_TOP+SIDE_HEIGHT);
+        g.enableScissor(8,SIDE_TOP,LEFT-5,SIDE_TOP+SIDE_HEIGHT);
         try{
             for(int t=0;t<TABS.length;t++){
                 int y=sidebar.rowY(t,SIDE_TOP);
                 if(y+28<=SIDE_TOP||y>=SIDE_TOP+SIDE_HEIGHT)continue;
                 boolean active=!settings&&t==tab;
-                boolean hovered=mouseY>=SIDE_TOP&&mouseY<SIDE_TOP+SIDE_HEIGHT&&hover(8,y,90,28);
-                if(active||hovered)outline(g,8,y,90,28,8,active?accent():shade(.32f),active?shade(.66f):shade(.2f));
+                boolean hovered=mouseY>=SIDE_TOP&&mouseY<SIDE_TOP+SIDE_HEIGHT&&hover(8,y,LEFT-20,28);
+                if(active||hovered)outline(g,8,y,LEFT-20,28,8,active?accent():shade(.32f),active?shade(.66f):shade(.2f));
                 CategoryIcons.draw(g,minecraft,t,15,y+3,22);
-                label(g,fit(TABS[t],54),43,y+9,WHITE);
+                label(g,fit(TABS[t],LEFT-49),43,y+9,WHITE);
             }
         }finally{g.disableScissor();}
-        round(g,100,SIDE_TOP,3,SIDE_HEIGHT,1,shade(.21f));
-        round(g,100,sidebar.thumbY(SIDE_TOP),3,sidebar.thumbHeight(),1,alpha(accent(),185));
+        round(g,LEFT-8,SIDE_TOP,3,SIDE_HEIGHT,1,shade(.21f));
+        round(g,LEFT-8,sidebar.thumbY(SIDE_TOP),3,sidebar.thumbHeight(),1,alpha(accent(),185));
     }
 
     private String fit(String value,int maxWidth){
@@ -233,7 +282,7 @@ public class MenuScreen extends Screen {
         return result+"…";
     }
     private void switchTab(int t){
-        tab=t;catalogScroll.reset(t);
+        tab=t;catalogScroll.reset(t);chooseFocus(t);
     }
     private void drawCatalog(GuiGraphics g) {
         g.enableScissor(LEFT+9,CONTENT_TOP,RIGHT-10,CONTENT_BOTTOM);
@@ -248,19 +297,20 @@ public class MenuScreen extends Screen {
                 if(group.count()==0 && catalogScroll.visible(headerY+CatalogScroll.HEADER,20,CONTENT_TOP))
                     label(g,"Вариантов пока нет",LEFT+12,headerY+CatalogScroll.HEADER+4,MUTED);
                 for(int i=0;i<group.count();i++){
-                    int x=LEFT+12+(i%CatalogScroll.COLUMNS)*69;
+                    int x=LEFT+12+(i%CatalogScroll.COLUMNS)*COL_STEP;
                     int y=catalogScroll.y(CONTENT_TOP,group.cardTop(i,CARD_STEP));
-                    if(!catalogScroll.visible(y,49,CONTENT_TOP))continue;
+                    if(!catalogScroll.visible(y,CARD_H,CONTENT_TOP))continue;
                     boolean selected=Skins.chosen(slot)==i;
-                    boolean hovered=mouseY>=CONTENT_TOP&&mouseY<CONTENT_BOTTOM&&hover(x,y,65,49);
-                    outline(g,x,y,65,49,Math.min(UiSettings.radius,9),selected?accent():shade(.28f),selected?shade(.63f):hovered?shade(.22f):0xEB100D1D);
+                    boolean hovered=mouseY>=CONTENT_TOP&&mouseY<CONTENT_BOTTOM&&hover(x,y,CARD_W,CARD_H);
+                    outline(g,x,y,CARD_W,CARD_H,Math.min(UiSettings.radius,7),selected?accent():shade(.28f),selected?shade(.42f):hovered?shade(.22f):0xEB100D1D);
+                    if(selected)round(g,x+4,y+4,5,5,2,accent());
                     String detail=VariantPreview.detail(slot,i);
-                    int previewSize=detail.isEmpty()?36:25;
-                    skin(g,slot,i,x+(65-previewSize)/2,y+1,previewSize);
+                    int previewSize=detail.isEmpty()?43:29;
+                    skin(g,slot,i,x+(CARD_W-previewSize)/2,y+2,previewSize);
                     String name=Skins.name(slot,i);
                     if(name.equals("Akame"))name="Акаме";else if(name.equals("Haimiya"))name="Намия";
-                    center(g,fit(name,61),x+32,y+(detail.isEmpty()?38:28),WHITE);
-                    if(!detail.isEmpty())center(g,detail,x+32,y+38,selected?WHITE:MUTED);
+                    center(g,fit(name,CARD_W-4),x+CARD_W/2,y+(detail.isEmpty()?46:34),WHITE);
+                    if(!detail.isEmpty())center(g,detail,x+CARD_W/2,y+46,selected?WHITE:MUTED);
                 }
                 int noteY=catalogScroll.y(CONTENT_TOP,group.noteTop());
                 if(group.note()&&catalogScroll.visible(noteY,14,CONTENT_TOP))
@@ -271,22 +321,62 @@ public class MenuScreen extends Screen {
             round(g,RIGHT-7,CONTENT_TOP,3,CONTENT_BOTTOM-CONTENT_TOP,1,shade(.21f));
             round(g,RIGHT-7,catalogScroll.thumbY(CONTENT_TOP),3,catalogScroll.thumbHeight(),1,alpha(accent(),185));
         }
-        label(g,"Вариантов: "+catalogScroll.count(),LEFT+12,H-29,MUTED);
-        button(g,RIGHT-69,H-36,63,22,"Готово",true);
+        label(g,"Вариантов: "+catalogScroll.count(),LEFT+12,H-27,MUTED);
+        
     }
     private void drawRight(GuiGraphics g) {
-        int x=RIGHT+7;
-        art(g,"emblem",x+17,settings?66:78,63,63,126,126);
-        if(!settings){
-            center(g,"Hefner packs",x+46,151,accent());
-            g.fill(x+8,165,W-10,166,alpha(accent(),130));
-            center(g,"Лучшие паки",x+46,177,WHITE);
-            center(g,"для твоего",x+46,189,WHITE);
-            center(g,"комфорта!",x+46,201,WHITE);
-            g.fill(x+8,216,W-10,217,alpha(accent(),130));
-            center(g,"Made with love",x+46,231,accent());
-            center(g,"by sosonut554",x+46,243,accent());
-            center(g,"♥",x+46,255,accent());
+        if(settings){
+            art(g,"emblem",RIGHT+49,81,84,84,126,126);
+            center(g,"Hefner Packs",RIGHT+(W-RIGHT)/2,175,accent());
+            return;
+        }
+        int cx=PX+PW/2;
+        outline(g,PX,43,PW,149,9,shade(.28f),0xD9100D1D);
+        label(g,"Предпросмотр",PX+8,50,MUTED);
+        // Paint a subtle backlight underneath the selected sprite, not behind the controls.
+        for(int i=0;i<5;i++)round(g,cx-46+i*7,63+i*7,92-i*14,92-i*14,45-i*7,alpha(accent(),12+i*3));
+        int[] colors=focusedColors();
+        if(focusIndex<0){CategoryIcons.draw(g,minecraft,tab,cx-48,62,96);}
+        else if(canColor()&&TextureColors.any(colors)){
+            if(cacheSlot!=focusSlot||cacheIndex!=focusIndex||!Arrays.equals(cacheColors,colors)){
+                cacheSlot=focusSlot;cacheIndex=focusIndex;cacheColors=colors.clone();
+                try{colorPreview=TextureColors.preview(focusSlot,focusIndex,colors);}catch(Exception e){colorPreview=null;}
+            }
+            if(colorPreview==null)skin(g,focusSlot,focusIndex,cx-48,62,96);
+            else drawPixels(g,colorPreview,cx-48,62,3);
+        }else skin(g,focusSlot,focusIndex,cx-48,62,96);
+        String name=focusIndex<0?"Обычная текстура":Skins.name(focusSlot,focusIndex);
+        center(g,fit(name,PW-12),cx,163,WHITE);
+        center(g,TextureColors.importedTrident(focusSlot,focusIndex)?"Бросок: EMF + ETF":fit(Catalog.SLOT_LABELS[focusSlot],PW-12),cx,177,MUTED);
+        if(canColor()){
+            String[] names=focusSlot==27?new String[]{"Зубцы","Древко","Тени"}:new String[]{"Клинок","Рукоять","Тени"};
+            int w=(PW-8)/3;
+            for(int j=0;j<3;j++)button(g,PX+j*(w+4),199,w,18,names[j],colorPart==j);
+            float[] v=hsv(colors);
+            // Saturation/value field and independent hue strip, both clickable and draggable.
+            for(int yy=0;yy<COLOR_H;yy+=3)for(int xx=0;xx<PW;xx+=4){
+                int c=Color.HSBtoRGB(v[0],xx/(float)(PW-1),1-yy/(float)(COLOR_H-1));
+                g.fill(PX+xx,COLOR_Y+yy,PX+Math.min(PW,xx+4),COLOR_Y+Math.min(COLOR_H,yy+3),c);
+            }
+            int px=PX+Math.min(PW-1,Math.round(v[1]*(PW-1))),py=COLOR_Y+Math.round((1-v[2])*(COLOR_H-1));
+            border(g,px-3,py-3,7,7,3,WHITE);
+            for(int xx=0;xx<PW;xx+=2)g.fill(PX+xx,HUE_Y,PX+Math.min(PW,xx+2),HUE_Y+7,Color.HSBtoRGB(xx/(float)(PW-1),1,1));
+            int hx=PX+Math.round(v[0]*(PW-1));border(g,hx-2,HUE_Y-2,5,11,2,WHITE);
+            int rgb=colors[colorPart]<0?Color.HSBtoRGB(v[0],v[1],v[2])&0xffffff:colors[colorPart];
+            round(g,PX,283,13,13,3,0xff000000|rgb);
+            label(g,colors[colorPart]<0?"Цвет не задан":String.format("#%06X",rgb),PX+18,286,MUTED);
+            button(g,PX,302,PW,18,"Сбросить цвета",false);
+        }else if(focusIndex>=0&&focusSlot==27){
+            center(g,"Вариант модели",cx,216,MUTED);
+        }
+        button(g,PX,H-34,PW,24,"Применить",true);
+    }
+    private static void drawPixels(GuiGraphics g,BufferedImage im,int x,int y,int scale){
+        for(int row=0;row<im.getHeight();row++)for(int col=0;col<im.getWidth();){
+            int c=im.getRGB(col,row),end=col+1;
+            while(end<im.getWidth()&&im.getRGB(end,row)==c)end++;
+            if((c>>>24)!=0)g.fill(x+col*scale,y+row*scale,x+end*scale,y+(row+1)*scale,c);
+            col=end;
         }
     }
     private void scaledCenter(GuiGraphics g,String text,int x,int y,int maxWidth,int color) {
@@ -300,7 +390,7 @@ public class MenuScreen extends Screen {
     }
     private void drawEasterEggs(GuiGraphics g){
         // Stone, carved inscription and snow cap, all inside the existing winter window.
-        int x=496,y=H-44;
+        int x=RIGHT-48,y=H-40;
         g.fill(x-2,y+35,x+40,y+38,0xFF332B50);
         g.fill(x+2,y+5,x+36,y+35,0xFF55566B);
         g.fill(x+5,y+2,x+33,y+35,0xFF9495AB);
@@ -315,25 +405,25 @@ public class MenuScreen extends Screen {
         if(sign>.01f){
             int sy=H-41-Math.round(22*sign);
             int a=Math.round(255*sign);
-            g.fill(W-23,sy+14,W-20,sy+29,alpha(0xFF6D432D,a));
-            outline(g,W-81,sy,74,18,3,alpha(0xFFD6AF75,a),alpha(0xFF563D34,a));
-            scaledCenter(g,"sosonut554",W-44,sy+5,66,alpha(WHITE,a));
+            g.fill(LEFT-20,sy+14,LEFT-17,sy+29,alpha(0xFF6D432D,a));
+            outline(g,LEFT-81,sy,74,18,3,alpha(0xFFD6AF75,a),alpha(0xFF563D34,a));
+            scaledCenter(g,"sosonut554",LEFT-44,sy+5,66,alpha(WHITE,a));
         }else if(hover(x-2,y,42,38)){
-            outline(g,W-100,H-65,91,18,5,shade(.42f),0xFF20162E);
-            center(g,"Помним 2023",W-54,H-60,WHITE);
+            outline(g,RIGHT-100,H-64,91,18,5,shade(.42f),0xFF20162E);
+            center(g,"Помним 2023",RIGHT-54,H-59,WHITE);
         }
         if(treeLights){
             int[][] lights={{44,228},{35,246},{52,250},{25,265},{58,269},{37,281},{20,288},{60,286}};
             int[] colors={0xFFFFDD55,0xFFFF5989,0xFF8CFFBD,0xFFC993FF};
             for(int i=0;i<lights.length;i++){
-                int lx=lights[i][0],ly=lights[i][1],c=colors[i%colors.length];
+                int lx=lights[i][0],ly=lights[i][1]+H-324,c=colors[i%colors.length];
                 round(g,lx-4,ly-4,9,9,4,alpha(c,80));round(g,lx-2,ly-2,5,5,2,c);
             }
         }
         float ball=(System.nanoTime()-snowballStarted)/650_000_000f;
         if(snowballStarted!=0&&ball>=0&&ball<1){
             int tx=Math.max(9,Math.min(W-9,mouseX)),ty=Math.max(9,Math.min(H-9,mouseY));
-            int bx=Math.round(82+(tx-82)*ball),by=Math.max(5,Math.round(290+(ty-290)*ball-(float)Math.sin(ball*Math.PI)*40));
+            int bx=Math.round(77+(tx-77)*ball),by=Math.max(5,Math.round((H-34)+(ty-(H-34))*ball-(float)Math.sin(ball*Math.PI)*40));
             round(g,bx-4,by-4,9,9,4,0xFFFAF8FF);g.fill(bx-2,by+2,bx+3,by+4,0xFFCBC1E8);
         }
         long now=System.currentTimeMillis();
@@ -349,23 +439,23 @@ public class MenuScreen extends Screen {
         }
     }
     private boolean clickEasterEgg(int x,int y){
-        if(inside(x,y,W-36,H-41,31,37)){
+        if(inside(x,y,91,H-41,24,37)){
             signFrom=signProgress();signShown=!signShown;signChanged=System.nanoTime();return true;
         }
-        if(inside(x,y,69,H-43,30,38)){
+        if(inside(x,y,64,H-43,26,38)){
             snowballStarted=System.nanoTime();return true;
         }
         if(inside(x,y,15,H-28,53,24)){
             giftTotem=random.nextInt(4);giftCaption=random.nextInt(GIFT_CAPTIONS.length);
             giftUntil=System.currentTimeMillis()+2600;return true;
         }
-        if(inside(x,y,5,H-115,96,87)){
+        if(inside(x,y,5,H-105,65,77)){
             treeLights=!treeLights;return true;
         }
-        if(inside(x,y,393,8,28,28)){snowBoost=!snowBoost;return true;}
-        if(inside(x,y,LEFT+12,9,180,18)||inside(x,y,RIGHT+24,settings?66:78,63,63)){
+        if(inside(x,y,CLOUD_X,8,28,28)){snowBoost=!snowBoost;return true;}
+        if(inside(x,y,8,5,106,43)||settings&&inside(x,y,RIGHT+49,81,84,84)){
             if(!UiSettings.secretTotem&&++logoClicks>=5){
-                UiSettings.secretTotem=true;UiSettings.save();unlockUntil=System.currentTimeMillis()+3000;
+                UiSettings.secretTotem=true;UiSettings.save();if(tab==2)chooseFocus(tab);unlockUntil=System.currentTimeMillis()+3000;
             }
             return true;
         }
@@ -411,13 +501,13 @@ public class MenuScreen extends Screen {
         button(g,LEFT+184,257,169,20,"Сохранить настройки",true);
         button(g,LEFT+12,281,167,20,"Информация о версии",false);
         button(g,LEFT+184,281,169,20,"Вернуть стандартный вид",false);
-        if(System.currentTimeMillis()<statusUntil) center(g,status,RIGHT+50,164,accent());
+        if(System.currentTimeMillis()<statusUntil) center(g,status,RIGHT+(W-RIGHT)/2,204,accent());
     }
     private void drawInfo(GuiGraphics g) {
         round(g,0,0,W,H,UiSettings.radius,0xB5080610);
         outline(g,145,99,290,125,12,accent(),0xFF181127);
         title(g,"Hefner packs",164,116,1.6f,accent());
-        label(g,"Версия 1.3.5 RC5 • Minecraft 1.21.11",164,143,WHITE);
+        label(g,"Версия 1.3.5 RC7 • Minecraft 1.21.11",164,143,WHITE);
         label(g,"Fabric • Открыть меню: Right Shift",164,159,MUTED);
         button(g,251,187,78,22,"Закрыть",true);
     }
@@ -445,10 +535,10 @@ public class MenuScreen extends Screen {
         int x=localX(event.x()),y=localY(event.y());
         if(info){if(inside(x,y,251,187,78,22)||!inside(x,y,145,99,290,125))info=false;return true;}
         if(clickEasterEgg(x,y))return true;
-        if(inside(x,y,544,8,28,28)){onClose();return true;}
-        if(inside(x,y,434,8,28,28)){setSettings(!settings);return true;}
-        if(inside(x,y,473,8,28,28)){info=true;return true;}
-        if(x>=8&&x<98){
+        if(inside(x,y,CLOSE_X,8,28,28)){onClose();return true;}
+        if(inside(x,y,GEAR_X,8,28,28)){setSettings(!settings);return true;}
+        if(inside(x,y,INFO_X,8,28,28)){info=true;return true;}
+        if(x>=8&&x<LEFT-12){
             int target=sidebar.hit(y,SIDE_TOP);
             if(target>=0){setSettings(false);switchTab(target);return true;}
         }
@@ -465,15 +555,28 @@ public class MenuScreen extends Screen {
             if(inside(x,y,LEFT+184,281,169,20)){UiSettings.classic=true;setSettings(false);minecraft.setScreen(new LegacyMenuScreen(changed));return true;}
             return false;
         }
-        CatalogScroll.Hit hit=catalogScroll.hit(tab,x,y,CONTENT_TOP,LEFT+12,69,65,49,RIGHT-87,73);
-        if(hit!=null){Skins.choose(hit.slot(),hit.index());changed=true;return true;}
-        if(inside(x,y,RIGHT-69,H-36,63,22)){onClose();return true;}
+        int[] groups=Catalog.TAB_SLOTS[tab];
+        int w=Math.min(107,(RIGHT-LEFT-26-(groups.length-1)*4)/groups.length);
+        for(int j=0;j<groups.length;j++)if(inside(x,y,LEFT+12+j*(w+4),36,w,18)){
+            int slot=groups[j];catalogScroll.jump(tab,slot);focus(slot,Skins.chosen(slot));return true;
+        }
+        if(canColor()){
+            int cw=(PW-8)/3;
+            for(int j=0;j<3;j++)if(inside(x,y,PX+j*(cw+4),199,cw,18)){colorPart=j;hueOverride=-1;return true;}
+            if(inside(x,y,PX,COLOR_Y,PW,COLOR_H)||inside(x,y,PX,HUE_Y-3,PW,13)){
+                dragScale=scale();dragging=y<COLOR_Y+COLOR_H?4:5;editColor(dragging,x,y);return true;
+            }
+            if(inside(x,y,PX,302,PW,18)){Skins.resetColors(focusSlot,focusIndex);hueOverride=-1;changed=true;return true;}
+        }
+        CatalogScroll.Hit hit=catalogScroll.hit(tab,x,y,CONTENT_TOP,LEFT+12,COL_STEP,CARD_W,CARD_H,RIGHT-87,73);
+        if(hit!=null){Skins.choose(hit.slot(),hit.index());focus(hit.slot(),hit.index());changed=true;return true;}
+        if(inside(x,y,PX,H-34,PW,24)){onClose();return true;}
         return false;
     }
     @Override public boolean mouseScrolled(double mx,double my,double horizontal,double vertical){
         if(!motion.ready()||info)return true;
         int x=localX(mx),y=localY(my);
-        if(inside(x,y,8,SIDE_TOP,96,SIDE_HEIGHT)){
+        if(inside(x,y,8,SIDE_TOP,LEFT-12,SIDE_HEIGHT)){
             sidebar.scroll(vertical);return true;
         }
         if(!settings&&inside(x,y,LEFT,HEADER,RIGHT-LEFT,H-HEADER)){
@@ -483,7 +586,7 @@ public class MenuScreen extends Screen {
         return false;
     }
     @Override public boolean mouseDragged(MouseButtonEvent event,double dx,double dy) {
-        if(dragging>=0&&event.button()==0){setSlider(dragging,localX(event.x()));return true;}
+        if(dragging>=0&&event.button()==0){if(dragging>=4)editColor(dragging,localX(event.x()),localY(event.y()));else setSlider(dragging,localX(event.x()));return true;}
         return false;
     }
     @Override public boolean mouseReleased(MouseButtonEvent event) {

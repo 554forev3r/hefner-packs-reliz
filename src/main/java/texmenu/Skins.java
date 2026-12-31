@@ -115,6 +115,26 @@ final class Skins {
         CHOICE.setProperty("variant_format", "2");
     }
 
+    private static String colorKey(int slot,int skin,int part) {
+        return "color."+SLOTS[slot]+"."+(localSword(slot,skin)?"local":resourceIndex(slot,skin))+"."+part;
+    }
+    static int[] colors(int slot,int skin) {
+        int[] result={-1,-1,-1};
+        if(skin<0)return result;
+        for(int p=0;p<3;p++)try{result[p]=Integer.parseInt(CHOICE.getProperty(colorKey(slot,skin,p),"-1"));}
+        catch(NumberFormatException ignored){}
+        for(int p=0;p<3;p++)if(result[p]<-1||result[p]>0xffffff)result[p]=-1;
+        return result;
+    }
+    static void color(int slot,int skin,int part,int rgb) {
+        if(!TextureColors.eligible(slot,skin)||part<0||part>=3)return;
+        String key=colorKey(slot,skin,part);
+        if(rgb<0)CHOICE.remove(key);else CHOICE.setProperty(key,Integer.toString(rgb&0xffffff));
+    }
+    static void resetColors(int slot,int skin) {
+        for(int p=0;p<3;p++)color(slot,skin,p,-1);
+    }
+
     static boolean needsRefresh() {
         for (int slot=0; slot<SLOTS.length; slot++)
             if ((!Catalog.visibleSlot(slot) || slot==0 || slot==1 || slot==8 || slot==3) && chosen(slot)==-1 && !"-1".equals(CHOICE.getProperty(SLOTS[slot], "-1"))) return true;
@@ -142,7 +162,10 @@ final class Skins {
             for (int slot = 0; slot < SLOTS.length; slot++) {
                 int skin = chosen(slot);
                 if (skin < 0) continue;
-                if(localSword(slot,skin)){LocalSwordImports.write(slot,pack);continue;}
+                int[] colors=colors(slot,skin);
+                boolean recolor=TextureColors.eligible(slot,skin)&&TextureColors.any(colors);
+                if(localSword(slot,skin)){LocalSwordImports.write(slot,pack,colors);continue;}
+                java.awt.image.BufferedImage mask=recolor&&!TextureColors.importedTrident(slot,skin)?TextureColors.mask(slot,skin):null;
                 String base = "/variants/" + slot + "/" + resourceIndex(slot, skin);
                 for (String line : read(base + ".txt").split("\n")) {
                     if (line.isBlank()) continue;
@@ -151,7 +174,11 @@ final class Skins {
                     Files.createDirectories(file.getParent());
                     try (InputStream in = Skins.class.getResourceAsStream(base + "/" + line.trim())) {
                         if (in == null) throw new java.io.IOException("Missing asset: " + base + "/" + line.trim());
-                        Files.copy(in, file, StandardCopyOption.REPLACE_EXISTING);
+                        if(recolor&&line.trim().endsWith(".png")){
+                            java.awt.image.BufferedImage assetMask=TextureColors.importedTrident(slot,skin)?TextureColors.assetMask(slot,skin,line.trim()):mask;
+                            TextureColors.writeRecolored(in,file,assetMask,line.trim(),slot,colors);
+                        }
+                        else Files.copy(in, file, StandardCopyOption.REPLACE_EXISTING);
                     }
                 }
             }

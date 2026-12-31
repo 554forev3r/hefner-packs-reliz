@@ -1,0 +1,8 @@
+assets/minecraft/items/trident.json
+assets/minecraft/models/item/trident.json
+assets/minecraft/optifine/cem/hefner_phantomguard.png
+assets/minecraft/optifine/cem/hefner_phantomguard_e.png
+assets/minecraft/optifine/cem/trident.jem
+assets/minecraft/optifine/emissive.properties
+assets/minecraft/textures/item/phantomguard_partisan.png
+assets/minecraft/textures/item/phantomguard_partisan_e.png

@@ -1,0 +1,7 @@
+assets/minecraft/items/trident.json
+assets/minecraft/models/item/trident.json
+assets/minecraft/optifine/cem/hefner_heavenly.png
+assets/minecraft/optifine/cem/hefner_heavenly_e.png
+assets/minecraft/optifine/cem/trident.jem
+assets/minecraft/optifine/emissive.properties
+assets/minecraft/textures/item/heavenly_partisan.png

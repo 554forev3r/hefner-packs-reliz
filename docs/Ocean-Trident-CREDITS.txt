@@ -1,0 +1,22 @@
+Ocean Polar Soul Sword - trident replacement resource pack
+
+MODEL CREDIT
+"Ocean Polar Soul Sword" by @hasu0222 - https://blockbenchworkshop.com/model/hasu0222/ocean-polar-soul-sword
+Licensed under CC BY (Creative Commons Attribution): https://creativecommons.org/licenses/by/4.0/
+Source: Blockbench Workshop (uploader's statement; not independently verified by the site).
+
+CHANGES MADE TO THE ORIGINAL (required by CC BY)
+- Adapted as a Java item model that replaces the vanilla trident.
+- Updated the Trident's Prongs and the vines cubes - remade it to be compatible with enchantment outlines mods
+- Added an animated glow/aura layer (hand-drawn animation texture).
+
+Everything above that is NOT the original model (animated glow art, pack setup) is by the pack author.
+
+REQUIREMENTS
+- Minecraft Java 1.21.11 - 26.3.
+- Entity Model Features (EMF) + Entity Texture Features (ETF): only needed for custom thrown-trident rendering.
+
+THROWN TRIDENT (EMF): assets/minecraft/optifine/cem/trident.jem + soulsword_trident.png are generated from the same model (no glow layer, sized to match the vanilla trident).
+PUNCHY: assets/minecraft/punchy/compat/ocean_spear.json holds the first-person transforms for Punchy.
+
+Generative AI was used to learn how to build the project. AI Guidance taken for generating JEM file for thrown trident of EMF.

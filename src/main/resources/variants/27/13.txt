@@ -1,0 +1,12 @@
+assets/minecraft/items/trident.json
+assets/minecraft/optifine/cem/hefner_eva.png
+assets/minecraft/optifine/cem/hefner_eva.png.mcmeta
+assets/minecraft/optifine/cem/trident.jem
+assets/minecraft/optifine/emissive.properties
+assets/minecraft/textures/entity/trident_riptide.png
+assets/minecraft/textures/entity/trident_riptide_e.png
+assets/minecraft/textures/item/trident.png
+assets/texturemenu/models/item/tridents/eva.json
+assets/texturemenu/models/item/tridents/eva_icon.json
+assets/texturemenu/textures/item/tridents/eva_atlas.png
+assets/texturemenu/textures/item/tridents/eva_atlas.png.mcmeta

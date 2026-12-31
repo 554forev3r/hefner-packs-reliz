@@ -1,0 +1,7 @@
+assets/minecraft/items/trident.json
+assets/minecraft/optifine/cem/hefner_needle.png
+assets/minecraft/optifine/cem/trident.jem
+assets/minecraft/textures/item/trident.png
+assets/texturemenu/models/item/tridents/needle.json
+assets/texturemenu/models/item/tridents/needle_icon.json
+assets/texturemenu/textures/item/tridents/needle_atlas.png

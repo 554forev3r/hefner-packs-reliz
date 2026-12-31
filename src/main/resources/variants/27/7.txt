@@ -1,0 +1,8 @@
+assets/minecraft/items/trident.json
+assets/minecraft/optifine/cem/hefner_cane.png
+assets/minecraft/optifine/cem/trident.jem
+assets/minecraft/optifine/emissive.properties
+assets/minecraft/textures/item/trident.png
+assets/texturemenu/models/item/tridents/cane.json
+assets/texturemenu/models/item/tridents/cane_icon.json
+assets/texturemenu/textures/item/tridents/cane_atlas.png

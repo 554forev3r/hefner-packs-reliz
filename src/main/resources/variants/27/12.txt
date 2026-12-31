@@ -1,0 +1,7 @@
+assets/minecraft/items/trident.json
+assets/minecraft/optifine/cem/hefner_harpoon.png
+assets/minecraft/optifine/cem/trident.jem
+assets/minecraft/textures/item/trident.png
+assets/texturemenu/models/item/tridents/harpoon.json
+assets/texturemenu/models/item/tridents/harpoon_icon.json
+assets/texturemenu/textures/item/tridents/harpoon_atlas.png

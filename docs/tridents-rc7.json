@@ -1,0 +1,92 @@
+[
+  {
+    "id": 4,
+    "name": "Hornet Needle",
+    "source": "hornets tride- I mean Needle.zip",
+    "converted_cem": true,
+    "elements": 9,
+    "item_model": true,
+    "thrown_requires_emf": true
+  },
+  {
+    "id": 5,
+    "name": "Crimson Lance",
+    "source": "Crimson_Trident.zip",
+    "converted_cem": false,
+    "elements": 168,
+    "item_model": true,
+    "thrown_requires_emf": true
+  },
+  {
+    "id": 6,
+    "name": "Trident Revamp",
+    "source": "Trident Revamp.zip",
+    "converted_cem": true,
+    "elements": 46,
+    "item_model": true,
+    "thrown_requires_emf": true
+  },
+  {
+    "id": 7,
+    "name": "Christmas Cane",
+    "source": "Christmas_Sugarcane_Trident_v0.2.zip",
+    "converted_cem": true,
+    "elements": 14,
+    "item_model": true,
+    "thrown_requires_emf": true
+  },
+  {
+    "id": 8,
+    "name": "Heavenly Partisan",
+    "source": "Heavenly_Trident.zip",
+    "converted_cem": false,
+    "elements": 313,
+    "item_model": true,
+    "thrown_requires_emf": true
+  },
+  {
+    "id": 9,
+    "name": "Breeze Trident",
+    "source": "Torrezx-Brezee_trident.zip",
+    "converted_cem": true,
+    "elements": 16,
+    "item_model": true,
+    "thrown_requires_emf": true
+  },
+  {
+    "id": 10,
+    "name": "Ocean Polar",
+    "source": "Ocean-Trident.zip",
+    "converted_cem": false,
+    "elements": 173,
+    "item_model": true,
+    "thrown_requires_emf": true
+  },
+  {
+    "id": 11,
+    "name": "Phantomguard",
+    "source": "Phantomguard_Trident.zip",
+    "converted_cem": false,
+    "elements": 131,
+    "item_model": true,
+    "thrown_requires_emf": true
+  },
+  {
+    "id": 12,
+    "name": "Harpoon",
+    "source": "Harpoon Over Trident.zip",
+    "converted_cem": true,
+    "elements": 44,
+    "item_model": true,
+    "thrown_requires_emf": true
+  },
+  {
+    "id": 13,
+    "name": "Eva Spear",
+    "source": "evaspear-1-6.zip",
+    "converted_cem": true,
+    "elements": 56,
+    "item_model": true,
+    "thrown_requires_emf": true
+  }
+]

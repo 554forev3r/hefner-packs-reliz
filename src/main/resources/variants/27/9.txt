@@ -1,0 +1,11 @@
+assets/minecraft/items/trident.json
+assets/minecraft/optifine/cem/hefner_breeze.png
+assets/minecraft/optifine/cem/hefner_breeze_e.png
+assets/minecraft/optifine/cem/trident.jem
+assets/minecraft/optifine/emissive.properties
+assets/minecraft/textures/item/trident.png
+assets/minecraft/textures/item/trident_e.png
+assets/texturemenu/models/item/tridents/breeze.json
+assets/texturemenu/models/item/tridents/breeze_icon.json
+assets/texturemenu/textures/item/tridents/breeze_atlas.png
+assets/texturemenu/textures/item/tridents/breeze_atlas_e.png

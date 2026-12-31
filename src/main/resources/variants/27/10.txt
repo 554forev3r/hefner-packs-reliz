@@ -1,0 +1,8 @@
+assets/minecraft/items/trident.json
+assets/minecraft/optifine/cem/hefner_ocean.png
+assets/minecraft/optifine/cem/trident.jem
+assets/minecraft/punchy/compat/ocean_spear.json
+assets/soulsword/models/item/ocean-polar-soul-sword.json
+assets/soulsword/textures/item/soul_sword.png
+assets/soulsword/textures/item/soul_sword_animation.png
+assets/soulsword/textures/item/soul_sword_animation.png.mcmeta

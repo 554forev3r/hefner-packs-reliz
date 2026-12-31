@@ -1,0 +1,7 @@
+assets/minecraft/items/trident.json
+assets/minecraft/models/item/trident.json
+assets/minecraft/optifine/cem/hefner_crimson.png
+assets/minecraft/optifine/cem/hefner_crimson_e.png
+assets/minecraft/optifine/cem/trident.jem
+assets/minecraft/optifine/emissive.properties
+assets/minecraft/textures/item/crimson_lance.png
