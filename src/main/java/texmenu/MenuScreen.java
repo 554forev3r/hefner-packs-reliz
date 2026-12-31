@@ -325,12 +325,7 @@ public class MenuScreen extends Screen {
         
     }
     private void drawRight(GuiGraphics g) {
-        if(settings){
-            center(g,"Настрой оформление",RIGHT+(W-RIGHT)/2,105,accent());
-            center(g,"Шрифт и цвета",RIGHT+(W-RIGHT)/2,126,WHITE);
-            center(g,"Hefner Packs • 1.3.6",RIGHT+(W-RIGHT)/2,158,MUTED);
-            return;
-        }
+        if(settings)return;
         int cx=PX+PW/2;
         outline(g,PX,43,PW,149,9,shade(.28f),0xD9100D1D);
         label(g,"Предпросмотр",PX+8,50,MUTED);
@@ -481,41 +476,56 @@ public class MenuScreen extends Screen {
         outline(g,SX+SW+10,y-3,43,18,6,shade(.34f),0xFF161027);
         center(g,value+suffix,SX+SW+31,y+2,WHITE);
     }
+    // Settings span the full content width; the catalog preview is hidden here.
+    private static final int SET_X=393, SET_SW=170;
+    private void settingsGroup(GuiGraphics g,int y,int h,String heading){
+        outline(g,LEFT+5,y,W-LEFT-18,h,10,shade(.36f),alpha(0xFF100C21,185));
+        label(g,heading,LEFT+15,y+7,accent());
+    }
+    private void settingsSlider(GuiGraphics g,int y,String name,int value,int min,int max,String suffix){
+        label(g,name,LEFT+16,y+1,WHITE);
+        int pos=SET_X+Math.round((value-min)/(float)(max-min)*SET_SW);
+        round(g,SET_X,y+3,SET_SW,6,3,shade(.23f));
+        if(pos>SET_X)round(g,SET_X,y+3,pos-SET_X,6,3,accent());
+        round(g,pos-5,y,10,12,5,accent());
+        outline(g,SET_X+SET_SW+12,y-3,48,18,6,shade(.34f),0xFF161027);
+        center(g,value+suffix,SET_X+SET_SW+36,y+2,WHITE);
+    }
     private void drawSettings(GuiGraphics g) {
-        group(g,50,116,"●  Основные настройки");
-        slider(g,77,"Прозрачность интерфейса",UiSettings.opacity,50,100,"%");
-        slider(g,99,"Размер меню",UiSettings.size,75,120,"%");
+        settingsGroup(g,50,116,"●  Основные настройки");
+        settingsSlider(g,77,"Прозрачность интерфейса",UiSettings.opacity,50,100,"%");
+        settingsSlider(g,99,"Размер меню",UiSettings.size,75,120,"%");
         label(g,"Свечение",LEFT+16,123,WHITE);
-        round(g,SX+SW+11,117,40,17,8,UiSettings.glow?shade(.7f):shade(.22f));
-        round(g,SX+SW+(UiSettings.glow?34:14),119,13,13,6,WHITE);
-        slider(g,143,"Интенсивность снегопада",UiSettings.snow,0,100,"%");
-        group(g,170,105,"●  Внешний вид");
-        label(g,"Цветовая тема",LEFT+16,190,WHITE);
+        round(g,SET_X+SET_SW+16,117,40,17,8,UiSettings.glow?shade(.7f):shade(.22f));
+        round(g,SET_X+SET_SW+(UiSettings.glow?39:19),119,13,13,6,WHITE);
+        settingsSlider(g,143,"Интенсивность снегопада",UiSettings.snow,0,100,"%");
+        settingsGroup(g,172,112,"●  Внешний вид");
+        label(g,"Цветовая тема",LEFT+16,193,WHITE);
         for(int i=0;i<UiSettings.COLORS.length;i++){
-            int x=SX+(i%6)*21, y=185+(i/6)*20;
-            outline(g,x,y,17,17,4,UiSettings.theme==i?WHITE:shade(.45f),UiSettings.COLORS[i]);
+            int x=SET_X+(i%6)*24, y=187+(i/6)*21;
+            outline(g,x,y,19,18,4,UiSettings.theme==i?WHITE:shade(.45f),UiSettings.COLORS[i]);
         }
-        label(g,UiSettings.THEMES[UiSettings.theme],SX+135,199,accent());
-        label(g,"Шрифт",LEFT+16,232,WHITE);
-        button(g,SX,226,153,19,UiSettings.FONTS[UiSettings.fontStyle]+"  >",false);
-        slider(g,251,"Скругление рамок",UiSettings.radius,0,20,"px");
-        button(g,LEFT+12,278,167,20,"Сброс настроек",false);
-        button(g,LEFT+184,278,169,20,"Сохранить настройки",true);
-        button(g,LEFT+12,302,167,20,"Информация о версии",false);
-        button(g,LEFT+184,302,169,20,"Стандартный вид",false);
-        if(System.currentTimeMillis()<statusUntil) center(g,status,RIGHT+(W-RIGHT)/2,204,accent());
+        label(g,UiSettings.THEMES[UiSettings.theme],SET_X+160,200,accent());
+        label(g,"Шрифт",LEFT+16,237,WHITE);
+        button(g,SET_X,231,217,19,UiSettings.FONTS[UiSettings.fontStyle]+"  >",false);
+        settingsSlider(g,260,"Скругление рамок",UiSettings.radius,0,20,"px");
+        button(g,LEFT+12,292,237,20,"Сброс настроек",false);
+        button(g,LEFT+255,292,245,20,"Сохранить настройки",true);
+        button(g,LEFT+12,316,237,20,"Информация о версии",false);
+        button(g,LEFT+255,316,245,20,"Стандартный вид",false);
+        if(System.currentTimeMillis()<statusUntil)center(g,status,LEFT+(W-LEFT)/2,342,accent());
     }
     private void drawInfo(GuiGraphics g) {
         round(g,0,0,W,H,UiSettings.radius,0xB5080610);
         outline(g,145,99,290,125,12,accent(),0xFF181127);
         title(g,"Hefner packs",164,116,1.6f,accent());
-        label(g,"Версия 1.3.6 • Minecraft 1.21.11",164,143,WHITE);
+        label(g,"Версия 1.3.7 • Minecraft 1.21.11",164,143,WHITE);
         label(g,"Fabric • Открыть меню: Right Shift",164,159,MUTED);
         button(g,251,187,78,22,"Закрыть",true);
     }
     private void status(String value) { status=value;statusUntil=System.currentTimeMillis()+2500; }
     private void setSlider(int index,int x) {
-        float p=Math.max(0,Math.min(1,(x-SX)/(float)SW));
+        float p=Math.max(0,Math.min(1,(x-SET_X)/(float)SET_SW));
         switch(index) {
             case 0 -> UiSettings.opacity=50+Math.round(p*50);
             case 1 -> UiSettings.size=75+Math.round(p*45);
@@ -545,17 +555,17 @@ public class MenuScreen extends Screen {
             if(target>=0){setSettings(false);switchTab(target);return true;}
         }
         if(settings){
-            int[] rows={77,99,143,251};
-            for(int i=0;i<rows.length;i++)if(inside(x,y,SX-7,rows[i]-4,SW+14,22)){
+            int[] rows={77,99,143,260};
+            for(int i=0;i<rows.length;i++)if(inside(x,y,SET_X-7,rows[i]-4,SET_SW+14,22)){
                 dragScale=scale();dragging=i;setSlider(i,x);return true;
             }
-            if(inside(x,y,SX+SW+11,117,40,17)){UiSettings.glow=!UiSettings.glow;return true;}
-            for(int i=0;i<UiSettings.COLORS.length;i++)if(inside(x,y,SX+(i%6)*21,185+(i/6)*20,17,17)){UiSettings.theme=i;return true;}
-            if(inside(x,y,SX,226,153,19)){UiSettings.fontStyle=(UiSettings.fontStyle+1)%UiSettings.FONTS.length;return true;}
-            if(inside(x,y,LEFT+12,278,167,20)){UiSettings.reset();status("Сброшено");return true;}
-            if(inside(x,y,LEFT+184,278,169,20)){status(UiSettings.save()?"Сохранено":"Ошибка записи");return true;}
-            if(inside(x,y,LEFT+12,302,167,20)){info=true;return true;}
-            if(inside(x,y,LEFT+184,302,169,20)){UiSettings.classic=true;setSettings(false);minecraft.setScreen(new LegacyMenuScreen(changed));return true;}
+            if(inside(x,y,SET_X+SET_SW+16,117,40,17)){UiSettings.glow=!UiSettings.glow;return true;}
+            for(int i=0;i<UiSettings.COLORS.length;i++)if(inside(x,y,SET_X+(i%6)*24,187+(i/6)*21,19,18)){UiSettings.theme=i;return true;}
+            if(inside(x,y,SET_X,231,217,19)){UiSettings.fontStyle=(UiSettings.fontStyle+1)%UiSettings.FONTS.length;return true;}
+            if(inside(x,y,LEFT+12,292,237,20)){UiSettings.reset();status("Сброшено");return true;}
+            if(inside(x,y,LEFT+255,292,245,20)){status(UiSettings.save()?"Сохранено":"Ошибка записи");return true;}
+            if(inside(x,y,LEFT+12,316,237,20)){info=true;return true;}
+            if(inside(x,y,LEFT+255,316,245,20)){UiSettings.classic=true;setSettings(false);minecraft.setScreen(new LegacyMenuScreen(changed));return true;}
             return false;
         }
         int[] groups=Catalog.TAB_SLOTS[tab];
