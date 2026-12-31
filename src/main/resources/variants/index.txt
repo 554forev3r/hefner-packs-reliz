@@ -111,7 +111,6 @@
 12|2|Frost
 15|2|Frost
 18|2|Frost Dot
-19|2|Frost
 22|1|Frost
 25|2|Frost
 27|1|Frost
@@ -129,7 +128,6 @@
 12|3|Nebula
 15|3|Nebula
 18|3|Nebula Corners
-19|3|Nebula
 22|2|Nebula
 25|3|Nebula
 27|2|Nebula
@@ -147,7 +145,6 @@
 12|4|Ember
 15|4|Ember
 18|4|Ember Diamond
-19|4|Ember
 22|3|Ember
 25|4|Ember
 27|3|Ember
