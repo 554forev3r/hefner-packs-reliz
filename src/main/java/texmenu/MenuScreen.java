@@ -385,18 +385,6 @@ public class MenuScreen extends Screen {
         return signFrom+((signShown?1f:0f)-signFrom)*t*t*(3-2*t);
     }
     private void drawEasterEggs(GuiGraphics g){
-        // Stone, carved inscription and snow cap, all inside the existing winter window.
-        int x=RIGHT-48,y=H-40;
-        g.fill(x-2,y+35,x+40,y+38,0xFF332B50);
-        g.fill(x+2,y+5,x+36,y+35,0xFF55566B);
-        g.fill(x+5,y+2,x+33,y+35,0xFF9495AB);
-        g.fill(x+7,y+5,x+31,y+34,0xFFB9BACA);
-        g.fill(x+3,y+2,x+35,y+5,0xFFF5F1FF);
-        g.fill(x+8,y,x+30,y+3,0xFFD9D9FA);
-        g.fill(x-1,y+34,x+39,y+37,0xFFE6E3FB);
-        scaledCenter(g,"Fun Time",x+19,y+8,31,0xFF292A3D);
-        scaledCenter(g,"2023",x+19,y+17,30,0xFF292A3D);
-        scaledCenter(g,"RIP",x+19,y+25,30,0xFF292A3D);
         float sign=signProgress();
         if(sign>.01f){
             int sy=H-41-Math.round(22*sign);
@@ -404,9 +392,6 @@ public class MenuScreen extends Screen {
             g.fill(LEFT-20,sy+14,LEFT-17,sy+29,alpha(0xFF6D432D,a));
             outline(g,LEFT-81,sy,74,18,3,alpha(0xFFD6AF75,a),alpha(0xFF563D34,a));
             scaledCenter(g,"sosonut554",LEFT-44,sy+5,66,alpha(WHITE,a));
-        }else if(hover(x-2,y,42,38)){
-            outline(g,RIGHT-100,H-64,91,18,5,shade(.42f),0xFF20162E);
-            center(g,"Помним 2023",RIGHT-54,H-59,WHITE);
         }
         if(treeLights){
             int[][] lights={{44,228},{35,246},{52,250},{25,265},{58,269},{37,281},{20,288},{60,286}};
@@ -423,12 +408,6 @@ public class MenuScreen extends Screen {
             round(g,bx-4,by-4,9,9,4,0xFFFAF8FF);g.fill(bx-2,by+2,bx+3,by+4,0xFFCBC1E8);
         }
         long now=System.currentTimeMillis();
-        if(now<giftUntil){
-            outline(g,111,H-87,180,47,7,accent(),0xFF211833);
-            skin(g,3,giftTotem,116,H-83,36);
-            label(g,fit(GIFT_CAPTIONS[giftCaption],132),155,H-76,WHITE);
-            label(g,fit(Skins.name(3,giftTotem),128),155,H-63,MUTED);
-        }
         if(now<unlockUntil){
             outline(g,190,48,222,24,7,accent(),0xFF20122F);
             center(g,"Открыт секретный тотем!",301,56,WHITE);
@@ -440,10 +419,6 @@ public class MenuScreen extends Screen {
         }
         if(inside(x,y,64,H-43,26,38)){
             snowballStarted=System.nanoTime();return true;
-        }
-        if(inside(x,y,15,H-28,53,24)){
-            giftTotem=random.nextInt(4);giftCaption=random.nextInt(GIFT_CAPTIONS.length);
-            giftUntil=System.currentTimeMillis()+2600;return true;
         }
         if(inside(x,y,5,H-105,65,77)){
             treeLights=!treeLights;return true;
